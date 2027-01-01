@@ -1,0 +1,274 @@
+{
+  "env": {
+    "url": "http://127.0.0.1:5181/#skip",
+    "viewport": "1280x720",
+    "drivable_seconds": 17.9
+  },
+  "points": {
+    "P1_default": {
+      "mode": 1,
+      "userMode": null,
+      "fov": 25,
+      "near": 0.1,
+      "camPos": [
+        57.07290267311045,
+        16.86143830124246,
+        55.369152062758886
+      ],
+      "vehPos": [
+        39.52898025512695,
+        0.9221827983856201,
+        37.82522964477539
+      ],
+      "cam_distance": 29.49,
+      "cam_height_delta": 15.939,
+      "dot_forward_camToVeh": -0.7151,
+      "spherical_radius": 29.998108760437784,
+      "quat_norm": 1.0,
+      "all_finite": true,
+      "screenshot": "t3-1-default.png"
+    },
+    "P2_chase": {
+      "mode": 3,
+      "userMode": 3,
+      "fov": 55,
+      "near": 0.1,
+      "camPos": [
+        35.33081395791753,
+        3.125523343324565,
+        39.63227135458038
+      ],
+      "vehPos": [
+        39.52898025512695,
+        0.9233095645904541,
+        37.82522964477539
+      ],
+      "expected_eye": [
+        35.3308,
+        3.1233,
+        39.6323
+      ],
+      "eye_error_m": 0.0022,
+      "eye_error_vs_anchor_m": 0.0,
+      "chase_yaw": 0.23052629828639173,
+      "yawInit": true,
+      "zoomBase": 0.5,
+      "chase_scale": 1.0,
+      "quat_norm": 1.0,
+      "all_finite": true,
+      "hints_seen_during_switch": [
+        "CameraPress V to switch views"
+      ],
+      "screenshot": "t3-2-chase.png",
+      "hint_dom_texts_all_session": [
+        "CameraPress V to switch views"
+      ]
+    },
+    "P3_turn_follow": {
+      "turn_A": {
+        "key": "a",
+        "reached_30deg": true,
+        "delta_heading_deg": 33.09,
+        "frames": 11,
+        "min_dot_instant": 0.7252,
+        "final_dot_after_settle": 0.8141,
+        "final_heading_delta_deg": 34.09,
+        "screenshot_after_settle": "t3-3-turn_A.png",
+        "trace_tail": [
+          {
+            "frame": 75,
+            "deltaHeadingDeg": 17.33,
+            "dot": 0.844,
+            "speed": 3.467,
+            "camY": 3.113,
+            "vehPos": [
+              40.415,
+              0.912,
+              37.698
+            ]
+          },
+          {
+            "frame": 76,
+            "deltaHeadingDeg": 21.09,
+            "dot": 0.8558,
+            "speed": 3.906,
+            "camY": 3.112,
+            "vehPos": [
+              40.664,
+              0.911,
+              37.623
+            ]
+          },
+          {
+            "frame": 77,
+            "deltaHeadingDeg": 24.97,
+            "dot": 0.8582,
+            "speed": 4.316,
+            "camY": 3.111,
+            "vehPos": [
+              40.935,
+              0.91,
+              37.527
+            ]
+          },
+          {
+            "frame": 78,
+            "deltaHeadingDeg": 28.97,
+            "dot": 0.8494,
+            "speed": 4.703,
+            "camY": 3.11,
+            "vehPos": [
+              41.225,
+              0.909,
+              37.406
+            ]
+          },
+          {
+            "frame": 79,
+            "deltaHeadingDeg": 33.09,
+            "dot": 0.828,
+            "speed": 5.072,
+            "camY": 3.11,
+            "vehPos": [
+              41.528,
+              0.909,
+              37.257
+            ]
+          }
+        ]
+      },
+      "turn_D": {
+        "key": "d",
+        "reached_30deg": true,
+        "delta_heading_deg": 33.12,
+        "frames": 10,
+        "min_dot_instant": 0.8021,
+        "final_dot_after_settle": 0.7847,
+        "final_heading_delta_deg": 34.07,
+        "screenshot_after_settle": "t3-3-turn_D.png",
+        "trace_tail": [
+          {
+            "frame": 103,
+            "deltaHeadingDeg": 17.32,
+            "dot": 0.8702,
+            "speed": 3.521,
+            "camY": 3.12,
+            "vehPos": [
+              45.592,
+              0.92,
+              35.972
+            ]
+          },
+          {
+            "frame": 104,
+            "deltaHeadingDeg": 21.06,
+            "dot": 0.873,
+            "speed": 3.951,
+            "camY": 3.119,
+            "vehPos": [
+              45.852,
+              0.919,
+              36.012
+            ]
+          },
+          {
+            "frame": 105,
+            "deltaHeadingDeg": 24.95,
+            "dot": 0.8662,
+            "speed": 4.353,
+            "camY": 3.118,
+            "vehPos": [
+              46.136,
+              0.917,
+              36.071
+            ]
+          },
+          {
+            "frame": 106,
+            "deltaHeadingDeg": 28.97,
+            "dot": 0.8481,
+            "speed": 4.738,
+            "camY": 3.117,
+            "vehPos": [
+              46.442,
+              0.915,
+              36.153
+            ]
+          },
+          {
+            "frame": 107,
+            "deltaHeadingDeg": 33.12,
+            "dot": 0.8173,
+            "speed": 5.105,
+            "camY": 3.115,
+            "vehPos": [
+              46.765,
+              0.914,
+              36.26
+            ]
+          }
+        ]
+      }
+    },
+    "P4_back_default": {
+      "mode": 1,
+      "userMode": 1,
+      "fov": 25,
+      "near": 0.1,
+      "camPos": [
+        67.71894416868004,
+        16.862501333099996,
+        54.68862894069572
+      ],
+      "vehPos": [
+        50.172061920166016,
+        0.9125250577926636,
+        37.14336013793945
+      ],
+      "cam_distance": 29.498,
+      "cam_height_delta": 15.95,
+      "dist_to_P1_camPos": 10.6678,
+      "height_diff_vs_P1": 0.0011,
+      "quat_norm": 1.0,
+      "all_finite": true,
+      "screenshot": "t3-4-back-default.png"
+    },
+    "P5_drive": {
+      "moved_m": 10.38,
+      "frames": 27,
+      "min_camY": 16.863,
+      "max_step_m": 1.006,
+      "any_nan_or_nonfinite": false,
+      "end_speed": 8.648337165903811,
+      "end_mode": 1,
+      "screenshot": "t3-5-drive.png"
+    }
+  },
+  "frames_total": 0,
+  "summary": {
+    "frames_sampled": 121,
+    "quat_norm_min": 1.0,
+    "quat_norm_max": 1.0,
+    "nonfinite_sample_frames": [],
+    "console_errors": 0,
+    "console_error_samples": [],
+    "pageerrors": 0,
+    "pageerror_samples": [],
+    "warning_count": 13,
+    "warnings_unique_sample": [
+      "%c\n██████%c╗%c ██████%c╗%c ██%c╗%c   ██%c╗%c███%c╗%c   ██%c╗%c ██████%c╗%c ██%c╗%c███████%c╗%c                   \n██%c╔══%c██%c╗%c██%c╔══%c██%c╗%c██%c║%c   ██%c║%c████%c╗%c  ██%c║%c██%c╔═══%c██%c╗╚═╝%c██%c╔════╝%c                   \n██████%c╔╝%c██████%c╔╝%c██%c║%c   ██%c║%c██%c╔%c██%c╗%c ██%c║%c██%c║%c   ██%c║%c   ███████%c╗%c                   \n██%c╔══%c██%c╗%c██%c╔══%c██%c╗%c██%c║%c   ██%c║%c██%c║╚%c██%c╗%c██%c║%c██%c║%c   ██%c║%c   %c╚════%c██%c║%c                   \n██████%c╔╝%c██%c║%c  ██%c║╚%c██████%c╔╝%c██%c║%c %c╚%c████%c║╚%c██████%c╔╝%c   ███████%c║%c                   \n%c╚═════╝%c %c╚═╝%c  %c╚═╝%c %c╚═════╝%c %c╚═╝%c  %c╚═══╝%c %c╚═════╝%c    %c╚══════╝%c                   \n                                                                       \n██████%c╗%c  ██████%c╗%c ██████%c╗%c ████████%c╗%c███████%c╗%c ██████%c╗%c ██%c╗%c     ██%c╗%c ██████%c╗%c \n██%c╔══%c██%c╗%c██%c╔═══%c██%c╗%c██%c╔══%c██%c╗╚══%c██%c╔══╝%c██%c╔════╝%c██%c╔═══%c██%c╗%c██%c║%c     ██%c║%c██%c╔═══%c██%c╗%c\n██████%c╔╝%c██%c║%c   ██%c║%c██████%c╔╝%c   ██%c║%c   █████%c╗%c  ██%c║%c   ██%c║%c██%c║%c     ██%c║%c██%c║%c   ██%c║%c\n██%c╔═══╝%c ██%c║%c   ██%c║%c██%c╔══%c██%c╗%c   ██%c║%c   ██%c╔══╝%c  ██%c║%c   ██%c║%c██%c║%c     ██%c║%c██%c║%c   ██%c║%c\n██%c║%c     %c╚%c██████%c╔╝%c██%c║%c  ██%c║%c   ██%c║%c   ██%c║%c     %c╚%c██████%c╔╝%c███████%c╗%c██%c║╚%c██████%c╔╝%c\n%c╚═╝%c      %c╚═════╝%c %c╚═╝%c  %c╚═╝%c   %c╚═╝%c   %c╚═╝%c      %c╚═════╝%c %c╚══════╝╚═╝%c %c╚═════╝%c \n\n%c╔═%c Intro %c═══════════════╗%c\n%c║%c Thank you for visiting my portfolio, you sneaky developer!\n%c║%c If you are curious about the stack and how I built this project, here’s everything you need to know.\n%c╚═══════════════════════╝%c\n\n%c╔═%c Socials %c═══════════════╗%c\n%c║%c Mail           ⇒ simon.bruno.77@gmail.com\n%c║%c X              ⇒ https://x.com/bruno_simon\n%c║%c BlueSKy        ⇒ https://bsky.app/profile/bruno-simon.bsky.social\n%c║%c Discord public ⇒ https://discord.com/channels/769928116701233152/1445064878384480288\n%c║%c Discord PM     ⇒ https://discord.com/users/202907325722263553\n%c║%c Youtube        ⇒ https://www.youtube.com/@BrunoSimon\n%c║%c Twitch         ⇒ https://www.twitch.tv/bruno_simon_dev\n%c║%c GitHub         ⇒ https://github.com/brunosimon\n%c║%c LinkedIn       ⇒ https://www.linkedin.com/in/simonbruno77/\n%c╚═══════════════════════╝%c\n\n%c╔═%c Debug %c═══════════════╗%c\n%c║%c You can access the debug mode by adding #debug at the end of the URL and reloading.\n%c║%c Press [V] to toggle the free camera.\n%c╚═══════════════════════╝%c\n\n%c╔═%c Three.js %c════════════╗%c\n%c║%c Three.js is the library I’m using to render this 3D world (release: 187)\n%c║%c https://threejs.org/\n%c║%c It was created by mr.doob (https://x.com/mrdoob, https://github.com/mrdoob),\n%c║%c followed by hundreds of awesome developers,\n%c║%c one of which being Sunag (https://x.com/sea3dformat, https://github.com/sunag) who added TSL,\n%c║%c enabling the use of both WebGL and WebGPU, making this portfolio possible.\n%c╚═══════════════════════╝%c\n\n%c╔═%c Three.js Journey %c════╗%c\n%c║%c If you want to learn Three.js, I got you covered with this huge course.\n%c║%c https://threejs-journey.com/\n%c║%c It contains everything you need to start building awesome stuff with Three.js (and much more).\n%c╚═══════════════════════╝%c\n\n%c╔═%c Devlogs %c═════════════╗%c\n%c║%c I’ve been making devlogs since the very start of this portfolio\n%c║%c and you can find them all on my Youtube channel.\n%c║%c https://www.youtube.com/@BrunoSimon\n%c╚═══════════════════════╝%c\n\n%c╔═%c Source code %c═════════╗%c\n%c║%c The code is available on GitHub under MIT license. Even the Blender files are there, so have fun!\n%c║%c https://github.com/brunosimon/folio-2025\n%c║%c For security reasons, I’m not sharing the server code, but the portfolio works without it.\n%c╚═══════════════════════╝%c\n\n%c╔═%c Musics %c══════════════╗%c\n%c║%c The music you hear was made especially for this portfolio by the awesome Kounine (Linktree).\n%c║%c https://linktr.ee/Kounine\n%c║%c They are now under CC0 license, meaning you can do whatever you want with them!\n%c║%c Download them here.\n%c║%c https://github.com/brunosimon/folio-2025/tree/main/static/sounds/musics\n%c╚═══════════════════════╝%c\n\n%c╔═%c Some more links %c═════╗%c\n%c║%c Rapier (Physics library)  ⇒ https://rapier.rs/\n%c║%c Howler.js (Audio library) ⇒ https://howlerjs.com/\n%c║%c Amatic SC (Fonts)         ⇒ https://fonts.google.com/specimen/Amatic+SC\n%c║%c Nunito (Fonts).           ⇒ https://fonts.google.com/specimen/Nunito?query=Nunito\n%c╚═══════════════════════╝%c\n color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace; color: #D66FFF; font: 400 1em monospace; color: #ffffff; font: 400 1em monospace;",
+      "No available adapters.",
+      "THREE.WebGPURenderer: WebGPU is not available, running under WebGL2 backend.",
+      "The resource http://127.0.0.1:5181/behindTheScene/stars.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+      "The resource http://127.0.0.1:5181/intro/sound.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+      "The resource http://127.0.0.1:5181/palette.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+      "The resource http://127.0.0.1:5181/respawns/respawnsReferences-compressed.glb was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+      "[vite] connected.",
+      "[vite] connecting..."
+    ],
+    "hints_seen_with_first_frame": {
+      "CameraPress V to switch views": 6,
+      "Behind the carPress V to go back": 157
+    }
+  }
+}

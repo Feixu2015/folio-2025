@@ -1,0 +1,22 @@
+{
+  "env": {
+    "dev_server": "npm run dev (vite 8.3.5, :5173), VITE_GAME_PUBLIC=1",
+    "browser": "Chromium headless (Playwright chromium-1217)",
+    "graphics": "SwiftShader software WebGL2, 1280x720 DPR1, ~0.6 FPS",
+    "drivable_wait_s": {"run1_skip": 62.9, "run2_noskip_click_enter": 77.3, "part3_skip": 12.9}
+  },
+  "chase_idle": {"mode": 1, "camera_fov": 25, "camera_near": 0.1, "driver_fov": 75, "driver_near": 0.05, "proj_m00": 2.5372735333099077, "proj_m11": 4.510708503662058},
+  "cockpit_after_transition": {"mode": 3, "userMode": 3, "transition_frames": 37, "t_end": 1.03, "anchor_err_m": 0.0, "camera_pos": [39.090884463696796, 1.8624870008102252, 37.72240919605454], "camera_fov_rendered": 25, "camera_near_rendered": 0.1, "driver_fov_unused": 75, "driver_near_unused": 0.05, "proj_m11": 4.510708503662058},
+  "cockpit_after_drive": {"proj_m11": 4.510708503662058, "note": "rendered projection unchanged while driving in cockpit"},
+  "back_to_chase": {"mode": 1, "userMode": 1, "transition_frames": 32, "camera_pos": [57.07238987545704, 16.860945452164135, 55.368639265105486]},
+  "double_press": {"after_first_V": {"mode": 3, "active": true, "t": 0.273}, "after_second_V": {"mode": 3, "active": true, "t": 0.333}, "settle_mode": 3, "final_toggle_back_mode": 1},
+  "drive_cockpit_run1": {"samples": 44, "min_vehicle_y": 0.539, "max_step_m": 0.867},
+  "hint_text": "Cockpit view\nPress V to go back to the chase camera",
+  "controls_tables": {
+    "mouse-keyboard": "WASD or ARROWS Move around SHIFT Boost CTRL LEFT or B Brake SPACE Jump ENTER Interact M Map L Mute T Post a whisper R Respawn NUM KEYS/NUM PAD Activate hydraulics LEFT CLICK (DRAG) Move camera V Change camera H Honk",
+    "touch": "One finger Move the car Two fingers Move camera / zoom Tap (on the car) Jump Camera button Change camera",
+    "gamepad": "Boost Jump Brake Interact / Exit L2 Accelerate R2 Backward accelerate L1 / R1 Hydraulics Joystick Left Turn wheels Joystick Left (press) Honk Joystick Right Move camera Joystick Right (press) Zoom in/out Select Reset Select + Cross Change camera Start Pause"
+  },
+  "touch": {"real_tap_mode_change": "1 -> 1 (no synthetic touch pointer)", "forced_touch_vis": {"container_display": "block", "active": true, "viewToggle_visible": true, "html_class": "is-mode-touch"}, "camera_button_click": "mode 1 -> 3 (userMode 3)", "camera_button_click_back": "mode 3 -> 1 (userMode 1)"},
+  "menu_overlap": {"menu_current_before_click": "home", "playwright_click_controls": "timeout (notification intercepts)", "menu_current_after_click": "home", "dom_click_controls": "controls"}
+}

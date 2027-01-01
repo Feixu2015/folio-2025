@@ -10,20 +10,67 @@ import { alea } from 'seedrandom'
 import { LineGeometry } from 'three/examples/jsm/lines/LineGeometry.js'
 import { Line2 } from 'three/examples/jsm/lines/webgpu/Line2.js'
 
+import {
+    MODE_DEFAULT,
+    MODE_FREE,
+    MODE_CHASE,
+    computeChaseEye,
+    computeChaseLookTarget,
+    chaseDistanceScale,
+    wrapAngle,
+    extractYaw,
+    followYaw,
+    dampAlpha,
+    evaluateTransition,
+    clampAboveGround,
+} from './utilities/chaseCameraMath.js'
+
+// Pure chase-camera helpers, re-exported for API/test compatibility.
+export {
+    MODE_DEFAULT,
+    MODE_FREE,
+    MODE_CHASE,
+    computeChaseEye,
+    computeChaseLookTarget,
+    chaseDistanceScale,
+    wrapAngle,
+    extractYaw,
+    followYaw,
+    dampAlpha,
+    evaluateTransition,
+    clampAboveGround,
+}
+
 CameraControls.install( { THREE: THREE } )
 
 const rng = new alea('speedLines')
 
+// Projection parameters per camera mode. The render camera always carries one
+// of these two sets; they are applied (and refreshed) at the final camera layer.
+const DEFAULT_FOV = 25
+const DEFAULT_NEAR = 0.1
+const CHASE_FOV = 55
+const CHASE_NEAR = 0.1
+const GAMEPAD_L3_HOLD = 0.4           // seconds, long-press L3 => toggle view
+
+
 export class View
 {
-    static MODE_DEFAULT = 1
-    static MODE_FREE = 2
+    static MODE_DEFAULT = MODE_DEFAULT
+    static MODE_FREE = MODE_FREE
+    static MODE_CHASE = MODE_CHASE
 
     constructor(idealRatio = 1920 / 1080)
     {
         this.game = Game.getInstance()
-        
+
         this.mode = View.MODE_DEFAULT
+        this.userMode = null               // last mode explicitly chosen by the player (protects CHASE from area overrides)
+        this.viewToggleVisible = false     // touch button visibility cache
+        this.l3Time = 0                    // gamepad L3 hold timer (view toggle)
+        this.l3Fired = false
+        this.guideShown = false            // one-time "how to switch view" hint
+        this.defaultHintShown = false      // one-time "back to the far view" hint
         this.position = new THREE.Vector3()
         this.delta = new THREE.Vector3()
         this.idealRatio = idealRatio
@@ -44,11 +91,12 @@ export class View
                     {
                         default: View.MODE_DEFAULT,
                         free: View.MODE_FREE,
+                        chase: View.MODE_CHASE,
                     }
                 }
-            ).on('change', () => 
+            ).on('change', () =>
             {
-                this.setMode(this.mode)
+                this.setMode(this.mode, true)
             })
         }
 
@@ -57,6 +105,7 @@ export class View
         this.setSpherical()
         this.setRoll()
         this.setCameras()
+        this.setChase()
         this.setOptimalArea()
         this.setFree()
         this.setCinematic()
@@ -80,37 +129,199 @@ export class View
             this.throttleResize()
         }, 1)
 
-        // Toggle
-        if(this.game.debug.active)
-        {
-            this.game.inputs.addActions([
-                { name: 'viewToggle', categories: [], keys: [ 'Keyboard.KeyV' ] }
-            ])
+        // Toggle (available outside debug, in both wandering and racing filters)
+        this.game.inputs.addActions([
+            { name: 'viewToggle', categories: [ 'wandering', 'racing' ], keys: [ 'Keyboard.KeyV' ] }
+        ])
 
-            this.game.inputs.events.on('viewToggle', (action) =>
+        this.game.inputs.events.on('viewToggle', (action) =>
+        {
+            if(action.active)
             {
-                if(action.active)
-                {
-                    this.toggleMode()
-                }
-            })
-        }
+                this.toggleMode()
+            }
+        })
+
+        // Touch button
+        this.game.inputs.interactiveButtons.events.on('viewToggle', () =>
+        {
+            this.toggleMode()
+        })
     }
 
     toggleMode()
     {
-        this.setMode(this.mode === View.MODE_FREE ? View.MODE_DEFAULT : View.MODE_FREE)
+        // Frozen while a transition is running or a cinematic is playing
+        if(this.transition.active || this.cinematic.active)
+            return
+
+        // Production policy: default view <-> behind-the-car chase view.
+        // MODE_FREE stays reachable through the debug panel only.
+        this.setMode(this.mode === View.MODE_CHASE ? View.MODE_DEFAULT : View.MODE_CHASE, true)
     }
 
-    setMode(mode)
+    setMode(mode, user = false)
     {
+        // A system/area switch (user === false) must not silently override an
+        // explicit player choice of the chase view.
+        if(! user && this.userMode === View.MODE_CHASE && mode !== View.MODE_CHASE)
+            return
+
+        const previousMode = this.mode
         this.mode = mode
 
-        this.focusPoint.smoothedPosition.copy(this.focusPoint.position)
+        if(user)
+            this.userMode = mode
+
+        if(previousMode === mode)
+            return
 
         this.freeMode.enabled = this.mode === View.MODE_FREE
         this.freeMode.setTarget(this.focusPoint.position.x, this.focusPoint.position.y, this.focusPoint.position.z)
         this.freeMode.setPosition(this.camera.position.x, this.camera.position.y, this.camera.position.z)
+
+        // The snap exists to leave the free camera instantly; it makes no sense
+        // for the rigid chase anchor, so it is skipped when entering CHASE.
+        if(this.mode !== View.MODE_CHASE)
+            this.focusPoint.smoothedPosition.copy(this.focusPoint.position)
+
+        if(this.mode === View.MODE_CHASE)
+        {
+            // Enter on the current heading so the camera starts behind the car
+            // instead of snapping to a fixed world angle.
+            const vehicle = this.game.physicalVehicle
+            this.chase.yaw = extractYaw(vehicle.forward, this.chase.yaw)
+            this.chase.yawInit = true
+            this.chase.smoothedAnchor.copy(vehicle.position)
+
+            // Third-person zoom state must not leak into the chase distance
+            this.zoom.toggle = 0
+            this.zoom.toggleLast = - 1
+            this.showChaseHint()
+        }
+        else if(previousMode === View.MODE_CHASE && this.mode === View.MODE_DEFAULT)
+        {
+            this.showDefaultHint()
+        }
+
+        this.startTransition()
+    }
+
+    startTransition()
+    {
+        this.transition.active = true
+        this.transition.t = 0
+        this.transition.fromPos.copy(this.camera.position)
+        this.transition.fromQuat.copy(this.camera.quaternion)
+        // Snapshot the projection so the transition can interpolate it too.
+        this.transition.fromFov = this.camera.fov
+        this.transition.fromNear = this.camera.near
+    }
+
+    // Projection parameters the render camera must carry for a given mode.
+    cameraProjection(mode)
+    {
+        if(mode === View.MODE_CHASE)
+            return { fov: this.chase.fov, near: this.chase.near }
+
+        return { fov: DEFAULT_FOV, near: DEFAULT_NEAR }
+    }
+
+    // Apply the active mode's projection to the render camera. During a
+    // transition the FOV/near are interpolated from the snapshot towards the
+    // target; once idle (or at t >= 1) the exact target values are written,
+    // which guarantees no drift in the final projection matrix.
+    applyCameraProjection()
+    {
+        const target = this.cameraProjection(this.mode)
+        let fov = target.fov
+        let near = target.near
+
+        if(this.transition.active)
+        {
+            const t = clamp(this.transition.t, 0, 1)
+            const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(- 2 * t + 2, 3) / 2
+            fov = lerp(this.transition.fromFov, target.fov, eased)
+            near = lerp(this.transition.fromNear, target.near, eased)
+        }
+
+        if(this.camera.fov !== fov || this.camera.near !== near)
+        {
+            this.camera.fov = fov
+            this.camera.near = near
+            this.camera.updateProjectionMatrix()
+        }
+    }
+
+    // Platform-aware wording for "how to toggle the view". Notifications are
+    // English by convention; the verb matches the current input device.
+    viewTogglePhrase()
+    {
+        if(this.game.inputs.mode === Inputs.MODE_TOUCH)
+            return 'Tap Camera'
+
+        if(this.game.inputs.mode === Inputs.MODE_GAMEPAD)
+            return 'Hold L3'
+
+        return 'Press V'
+    }
+
+    // Short, verb-first wording shared by the toggle notifications (no internal
+    // camera jargon). Notifications are English by convention.
+    showChaseHint()
+    {
+        if(this.chase.hintShown)
+            return
+
+        this.chase.hintShown = true
+
+        const html = /* html */`
+            <div class="top">
+                <div class="title">Behind the car<br />${this.viewTogglePhrase()} to go back</div>
+            </div>
+        `
+
+        this.game.notifications.show(html, '', 4, null, 'chaseView')
+    }
+
+    showDefaultHint()
+    {
+        if(this.defaultHintShown)
+            return
+
+        this.defaultHintShown = true
+
+        const html = /* html */`
+            <div class="top">
+                <div class="title">Far view<br />${this.viewTogglePhrase()} to switch views</div>
+            </div>
+        `
+
+        this.game.notifications.show(html, '', 4, null, 'defaultView')
+    }
+
+    // BVC-05: one-time proactive hint shown the first time the player reaches
+    // a drivable state (inputs filter 'wandering' is added when the intro ends).
+    // Gated on the same filter used for the touch button, so it never fires
+    // during the intro or while a menu / modal owns the inputs.
+    updateWanderingGuide()
+    {
+        if(this.guideShown)
+            return
+
+        // Drivable states (same gate as the touch Camera button).
+        if(! this.game.inputs.filters.has('wandering') && ! this.game.inputs.filters.has('racing'))
+            return
+
+        this.guideShown = true
+
+        const html = /* html */`
+            <div class="top">
+                <div class="title">Camera<br />${this.viewTogglePhrase()} to switch views</div>
+            </div>
+        `
+
+        this.game.notifications.show(html, '', 5, null, 'viewToggleGuide')
     }
 
     setFocusPoint()
@@ -300,12 +511,26 @@ export class View
 
         this.game.inputs.events.on('zoom', (action) =>
         {
+            if(this.transition.active)
+                return
+
+            // Behind-the-car: the wheel adjusts the chase distance.
+            if(this.mode === View.MODE_CHASE)
+            {
+                this.chase.zoomBase -= action.value * this.zoom.sensitivity
+                this.chase.zoomBase = clamp(this.chase.zoomBase, 0, 1)
+                return
+            }
+
             this.zoom.baseRatio -= action.value * this.zoom.sensitivity
             this.zoom.baseRatio = clamp(this.zoom.baseRatio, 0, 1)
         })
 
         this.game.inputs.events.on('zoomToggle', (action) =>
         {
+            if(this.transition.active)
+                return
+
             if(action.active)
             {
                 this.zoom.toggle -= this.zoom.toggleLast
@@ -391,13 +616,20 @@ export class View
 
     setCameras()
     {
-        this.camera = new THREE.PerspectiveCamera(25, this.game.viewport.ratio, 0.1, 200)
+        this.camera = new THREE.PerspectiveCamera(DEFAULT_FOV, this.game.viewport.ratio, DEFAULT_NEAR, 200)
         this.camera.position.setFromSphericalCoords(this.spherical.radius.current, this.spherical.phi, this.spherical.theta)
 
         this.defaultCamera = this.camera.clone()
         this.freeCamera = this.camera.clone()
 
-        this.game.scene.add(this.camera, this.defaultCamera, this.freeCamera)
+        // Chase camera keeps its own FOV / near plane so switching back to the
+        // default view never has to restore parameters.
+        this.chaseCamera = this.camera.clone()
+        this.chaseCamera.fov = CHASE_FOV
+        this.chaseCamera.near = CHASE_NEAR
+        this.chaseCamera.updateProjectionMatrix()
+
+        this.game.scene.add(this.camera, this.defaultCamera, this.freeCamera, this.chaseCamera)
 
         this.cameraHelper = new THREE.CameraHelper(this.defaultCamera)
         this.cameraHelper.visible = false
@@ -408,6 +640,154 @@ export class View
         {
             this.debugPanel.addBinding(this.cameraHelper, 'visible', { label: 'cameraHelper' })
         }
+    }
+
+    setChase()
+    {
+        this.chase = {}
+        // Camera anchor in the vehicle frame, rotated by yaw only (+X front,
+        // +Y up, +Z right). Values derived from the default.glb bounding box.
+        // `chase.yaw` is an azimuth (atan2(z, x)); chaseCameraMath.js owns the
+        // rotation convention shared with extractYaw()/followYaw().
+        this.chase.offset = new THREE.Vector3(- 4.5, 2.2, 0.8)
+        this.chase.targetForward = 1.0              // look target distance ahead of the anchor (m)
+        this.chase.targetHeight = 0.2               // look target height above the anchor (m)
+        this.chase.fov = CHASE_FOV
+        this.chase.near = CHASE_NEAR
+        this.chase.arcHeightEnter = 1.2             // transition arc height when entering CHASE (m)
+        this.chase.arcHeightExit = 1.8              // transition arc height when leaving CHASE (m)
+        this.chase.yawK = 6                         // yaw damping coefficient (1/s)
+        this.chase.posSmoothing = 20                // anchor damping (1/s), filters suspension jitter
+        this.chase.groundMargin = 0.4               // clampAboveGround margin
+        this.chase.zoomBase = 0.5                   // 0..1, larger = closer (mapped by chaseDistanceScale)
+        this.chase.hintShown = false
+
+        this.chase.yaw = 0
+        this.chase.yawInit = false
+        this.chase.smoothedAnchor = new THREE.Vector3()
+        this.chase.smoothedQuaternion = new THREE.Quaternion()
+
+        this.transition = {}
+        this.transition.active = false
+        this.transition.t = 0
+        this.transition.duration = 0.55
+        this.transition.fromPos = new THREE.Vector3()
+        this.transition.fromQuat = new THREE.Quaternion()
+        this.transition.fromFov = DEFAULT_FOV      // projection snapshot at transition start
+        this.transition.fromNear = DEFAULT_NEAR
+
+        if(this.game.debug.active)
+        {
+            const chaseDebugPanel = this.debugPanel.addFolder({
+                title: 'Chase',
+                expanded: false,
+            })
+            chaseDebugPanel.addBinding(this.chase.offset, 'x', { label: 'offset x', min: - 7, max: - 3, step: 0.01 })
+            chaseDebugPanel.addBinding(this.chase.offset, 'y', { label: 'offset y', min: 1.6, max: 3.2, step: 0.01 })
+            chaseDebugPanel.addBinding(this.chase.offset, 'z', { label: 'offset z', min: - 1.2, max: 1.2, step: 0.01 })
+            chaseDebugPanel.addBinding(this.chase, 'targetForward', { min: 0, max: 3, step: 0.01 })
+            chaseDebugPanel.addBinding(this.chase, 'targetHeight', { min: - 0.2, max: 0.8, step: 0.01 })
+            chaseDebugPanel.addBinding(this.chase, 'fov', { min: 45, max: 65, step: 0.1 })
+            chaseDebugPanel.addBinding(this.chase, 'zoomBase', { label: 'zoom', min: 0, max: 1, step: 0.005 })
+            chaseDebugPanel.addBinding(this.chase, 'yawK', { min: 3, max: 12, step: 0.1 })
+            chaseDebugPanel.addBinding(this.chase, 'posSmoothing', { min: 0, max: 40, step: 0.5 })
+        }
+    }
+
+    updateChaseCamera()
+    {
+        const vehicle = this.game.physicalVehicle
+        const delta = this.game.ticker.delta
+
+        // Anchor: damp the vehicle position so suspension jitter never reaches
+        // the camera; yaw does the actual "stay behind the car" work.
+        // posSmoothing = 0 means rigid (no lag).
+        const alphaPos = this.chase.posSmoothing > 0
+            ? dampAlpha(this.chase.posSmoothing, delta)
+            : 1
+        this.chase.smoothedAnchor.lerp(vehicle.position, alphaPos)
+
+        // Yaw: shortest-arc damped follow of the car's heading. The yaw is an
+        // azimuth (atan2(z, x)); pitch/roll are deliberately ignored, so a
+        // flipped car cannot tumble the view.
+        const targetYaw = extractYaw(vehicle.forward, this.chase.yaw)
+        this.chase.yaw = followYaw(this.chase.yaw, targetYaw, this.chase.yawK, delta)
+
+        const scale = chaseDistanceScale(this.chase.zoomBase)
+        const eye = computeChaseEye(this.chase.offset, this.chase.smoothedAnchor, this.chase.yaw, scale)
+        const grounded = clampAboveGround(eye, 0, this.chase.groundMargin)
+
+        const target = computeChaseLookTarget(
+            this.chase.smoothedAnchor,
+            this.chase.yaw,
+            this.chase.targetForward,
+            this.chase.targetHeight
+        )
+
+        const up = new THREE.Vector3(0, 1, 0)
+        const matrix = new THREE.Matrix4().lookAt(grounded, target, up)
+        const quaternion = new THREE.Quaternion().setFromRotationMatrix(matrix)
+        this.chase.smoothedQuaternion.slerp(quaternion, alphaPos)
+
+        this.chaseCamera.position.copy(grounded)
+        this.chaseCamera.quaternion.copy(this.chase.smoothedQuaternion)
+    }
+
+    updateTransition(delta)
+    {
+        this.transition.t += delta / this.transition.duration
+        const t = Math.min(1, this.transition.t)
+
+        const arcHeight = this.mode === View.MODE_CHASE
+            ? this.chase.arcHeightEnter
+            : this.chase.arcHeightExit
+
+        const result = evaluateTransition(
+            t,
+            this.transition.fromPos,
+            this.transition.fromQuat,
+            this.camera.position,
+            this.camera.quaternion,
+            arcHeight
+        )
+
+        this.camera.position.copy(result.position)
+        this.camera.quaternion.copy(result.quaternion)
+
+        if(this.transition.t >= 1)
+            this.transition.active = false
+    }
+
+    // BVC-02: view toggle on gamepad is a long-press of L3 (>= 0.4 s).
+    // L3's only existing binding is "honk" (Player.js), so the sole side
+    // effect is a single honk at press; respawn / interact are never touched.
+    updateGamepadL3(delta)
+    {
+        const pressed = Boolean(this.game.inputs.gamepad?.buttons?.l3?.pressed)
+
+        if(! pressed || this.transition.active || this.cinematic.active)
+        {
+            this.l3Time = 0
+            this.l3Fired = false
+            return
+        }
+
+        this.l3Time += delta
+        if(this.l3Time >= GAMEPAD_L3_HOLD && ! this.l3Fired)
+        {
+            this.l3Fired = true
+            this.toggleMode()
+        }
+    }
+
+    updateTouchButton()
+    {
+        const shouldShow = this.game.inputs.filters.has('wandering') || this.game.inputs.filters.has('racing')
+        if(shouldShow === this.viewToggleVisible)
+            return
+
+        this.viewToggleVisible = shouldShow
+        this.game.inputs.interactiveButtons[shouldShow ? 'addItems' : 'removeItems']([ 'viewToggle' ])
     }
 
     setFree()
@@ -574,6 +954,9 @@ export class View
 
         this.freeCamera.aspect = this.game.viewport.width / this.game.viewport.height
         this.freeCamera.updateProjectionMatrix()
+
+        this.chaseCamera.aspect = this.game.viewport.width / this.game.viewport.height
+        this.chaseCamera.updateProjectionMatrix()
     }
 
     throttleResize()
@@ -589,29 +972,39 @@ export class View
 
         this.game.inputs.events.on('viewMapPointer', (action) =>
         {
-            if(this.mode === View.MODE_DEFAULT)
+            if(this.mode === View.MODE_DEFAULT || this.mode === View.MODE_CHASE)
             {
                 // Focus point
                 if(action.active)
                 {
-                    // Map
-                    if(this.game.inputs.pointer.mode === Pointer.MODE_MOUSE || this.game.inputs.pointer.touches.length >= 2)
+                    // Map (default view only: the chase camera follows the car,
+                    // so dragging the world has no meaning there)
+                    if(this.mode === View.MODE_DEFAULT && (this.game.inputs.pointer.mode === Pointer.MODE_MOUSE || this.game.inputs.pointer.touches.length >= 2))
                     {
                         this.focusPoint.isTracking = false
-                        
-                        const mapMovement = new THREE.Vector2(this.game.inputs.pointer.delta.x, this.game.inputs.pointer.delta.y)                    
+
+                        const mapMovement = new THREE.Vector2(this.game.inputs.pointer.delta.x, this.game.inputs.pointer.delta.y)
                         mapMovement.rotateAround(new THREE.Vector2(), -this.spherical.theta)
 
                         const smallestSide = Math.min(this.game.viewport.width, this.game.viewport.height)
                         mapMovement.multiplyScalar(10 / smallestSide)
-                        
+
                         this.focusPoint.position.x -= mapMovement.x * 2
                         this.focusPoint.position.z -= mapMovement.y * 2
                     }
 
-                    // Pinch
-                    this.zoom.baseRatio += this.game.inputs.pointer.pinch.distanceDelta * 0.005
-                    this.zoom.baseRatio = clamp(this.zoom.baseRatio, 0, 1)
+                    // Pinch zoom: default view adjusts its radius, chase view
+                    // adjusts the chase distance (never the focus point).
+                    if(this.mode === View.MODE_CHASE)
+                    {
+                        this.chase.zoomBase += this.game.inputs.pointer.pinch.distanceDelta * 0.005
+                        this.chase.zoomBase = clamp(this.chase.zoomBase, 0, 1)
+                    }
+                    else
+                    {
+                        this.zoom.baseRatio += this.game.inputs.pointer.pinch.distanceDelta * 0.005
+                        this.zoom.baseRatio = clamp(this.zoom.baseRatio, 0, 1)
+                    }
                 }
             }
         })
@@ -619,6 +1012,11 @@ export class View
 
     update()
     {
+        // Cockpit-related inputs / UI state
+        this.updateGamepadL3(this.game.ticker.delta)
+        this.updateTouchButton()
+        this.updateWanderingGuide()
+
         // Gamepad Joystick map controls
         if(this.mode === View.MODE_DEFAULT && this.game.inputs.gamepad.joysticks.right.active && !this.cinematic.active)
         {
@@ -702,6 +1100,14 @@ export class View
             this.zoom.smoothedRatio = lerp(this.zoom.smoothedRatio, this.zoom.ratio, this.game.ticker.delta * 10)
         }
 
+        // Chase mode: gamepad r3 drives the chase distance instead of the
+        // default view's spherical radius.
+        if(this.mode === View.MODE_CHASE && this.zoom.toggle !== 0)
+        {
+            this.chase.zoomBase += this.zoom.toggle * 0.01
+            this.chase.zoomBase = clamp(this.chase.zoomBase, 0, 1)
+        }
+
         // Radius
         const radiusMax = this.spherical.radius.edges.max + this.ratioOverflow * this.spherical.radius.nonIdealRatioOffset
         this.spherical.radius.current = lerp(this.spherical.radius.edges.min, radiusMax, 1 - this.zoom.smoothedRatio)
@@ -718,22 +1124,35 @@ export class View
         this.defaultCamera.rotation.set(0, 0, 0)
         this.defaultCamera.lookAt(this.focusPoint.smoothedPosition)
 
-        this.roll.velocity = - this.roll.value * this.roll.pullStrength * this.game.ticker.deltaScaled
-        this.roll.speed += this.roll.velocity
-        this.roll.value += this.roll.speed * this.game.ticker.deltaScaled
-        this.roll.speed *= 1 - this.roll.damping * this.game.ticker.deltaScaled
+        // Roll spring: only meaningful for the default view. Every other mode
+        // (chase / free) keeps roll at zero because those cameras carry no
+        // vehicle-attitude roll.
+        if(this.mode === View.MODE_DEFAULT && ! this.transition.active)
+        {
+            this.roll.velocity = - this.roll.value * this.roll.pullStrength * this.game.ticker.deltaScaled
+            this.roll.speed += this.roll.velocity
+            this.roll.value += this.roll.speed * this.game.ticker.deltaScaled
+            this.roll.speed *= 1 - this.roll.damping * this.game.ticker.deltaScaled
+        }
+        else
+        {
+            this.roll.value = 0
+            this.roll.velocity = 0
+            this.roll.speed = 0
+        }
         this.defaultCamera.rotation.z += this.roll.value
 
-        // Cinematic
+        // Cinematic base transform (applied later, at the final camera layer,
+        // so it also works while the chase camera is active)
+        let cinematicWeight = 0
         if(this.cinematic.progress > 0)
         {
             this.cinematic.dummy.position.copy(this.cinematic.position)
             this.cinematic.dummy.lookAt(this.cinematic.target)
-            this.defaultCamera.position.lerp(this.cinematic.dummy.position, this.cinematic.progress)
-            this.defaultCamera.quaternion.slerp(this.cinematic.dummy.quaternion, this.cinematic.progress)
+            cinematicWeight = this.cinematic.progress
         }
 
-        // Apply to final camera
+        // Mode cameras
         if(this.mode === View.MODE_DEFAULT)
         {
             this.camera.position.copy(this.defaultCamera.position)
@@ -745,11 +1164,34 @@ export class View
             this.camera.position.copy(this.freeCamera.position)
             this.camera.quaternion.copy(this.freeCamera.quaternion)
         }
+        else if(this.mode === View.MODE_CHASE)
+        {
+            this.updateChaseCamera()
+            this.camera.position.copy(this.chaseCamera.position)
+            this.camera.quaternion.copy(this.chaseCamera.quaternion)
+        }
+
+        // Transition overrides the mode output, from the actual camera position
+        // towards the live endpoint of the target mode
+        if(this.transition.active)
+            this.updateTransition(this.game.ticker.delta)
+
+        // Cinematic lifted to the final camera layer
+        if(cinematicWeight > 0 && ! this.transition.active)
+        {
+            this.camera.position.lerp(this.cinematic.dummy.position, cinematicWeight)
+            this.camera.quaternion.slerp(this.cinematic.dummy.quaternion, cinematicWeight)
+        }
+
+        // BVC-01: the render camera must actually carry the active mode's FOV /
+        // near plane (the chaseCamera values were previously never applied).
+        this.applyCameraProjection()
 
         // Cameras matrices
         this.camera.updateMatrixWorld()
         this.defaultCamera.updateMatrixWorld()
         this.freeCamera.updateMatrixWorld()
+        this.chaseCamera.updateMatrixWorld()
         
         // Optimal area
         if(this.optimalArea.needsUpdate)
@@ -784,6 +1226,9 @@ export class View
         this.speedLines.clipSpaceTarget.value.copy(this.speedLines.worldTarget)
         this.speedLines.clipSpaceTarget.value.project(this.camera)
 
-        this.speedLines.smoothedStrength.value = lerp(this.speedLines.smoothedStrength.value, this.speedLines.strength, this.game.ticker.delta * 2)
+        // Speed lines run at full strength in every mode (previously halved in
+        // the cockpit; the chase view is their classic use case).
+        const targetSpeedLinesStrength = this.speedLines.strength
+        this.speedLines.smoothedStrength.value = lerp(this.speedLines.smoothedStrength.value, targetSpeedLinesStrength, this.game.ticker.delta * 2)
     }
 }

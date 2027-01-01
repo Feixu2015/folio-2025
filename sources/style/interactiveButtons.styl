@@ -63,6 +63,27 @@
                     padding-left 3.5vw
                     padding-right 3.5vw
 
+        // BVC-06: make the camera toggle readable against bright scenery.
+        // Same design language as .button (rounded rect, translucent dark fill,
+        // white border) but sized for the bottom touch bar.
+        button.viewToggle
+            min-width 118px
+            padding-left 22px
+            padding-right 22px
+            background radial-gradient(ellipse at top left, rgba(37, 31, 43, 0.94), rgba(29, 23, 33, 0.94))
+            border 1px solid alpha(#ffffff, 0.8)
+            border-radius 8px
+            font-size 40px
+            line-height 1.2
+            color #ffffff
+            text-shadow 0 1px 3px rgba(0, 0, 0, 0.45)
+
+            @media only screen and (max-width 520px)
+                min-width 92px
+                padding-left 16px
+                padding-right 16px
+                font-size 30px
+
         .previous
             &::after
                 content ''

@@ -1,0 +1,12674 @@
+[
+ {
+  "frame": 0,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   51.673,
+   11.672,
+   49.969
+  ],
+  "defPos": [
+   51.673,
+   11.672,
+   49.969
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.896,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 20.765,
+  "speed": 0.04
+ },
+ {
+  "frame": 2,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   51.622,
+   11.623,
+   49.918
+  ],
+  "defPos": [
+   51.622,
+   11.623,
+   49.918
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.901,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 20.678,
+  "speed": 0.03
+ },
+ {
+  "frame": 4,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   51.783,
+   11.778,
+   50.08
+  ],
+  "defPos": [
+   51.783,
+   11.778,
+   50.08
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.921,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 20.954,
+  "speed": 0.38
+ },
+ {
+  "frame": 5,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   52.433,
+   12.403,
+   50.73
+  ],
+  "defPos": [
+   52.433,
+   12.403,
+   50.73
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.94,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 22.065,
+  "speed": 0.28
+ },
+ {
+  "frame": 6,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   53.747,
+   13.665,
+   52.043
+  ],
+  "defPos": [
+   53.747,
+   13.665,
+   52.043
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.945,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 24.311,
+  "speed": 0.07
+ },
+ {
+  "frame": 8,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   55.595,
+   15.441,
+   53.891
+  ],
+  "defPos": [
+   55.595,
+   15.441,
+   53.891
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.94,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 27.471,
+  "speed": 0.05
+ },
+ {
+  "frame": 10,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.048,
+   15.876,
+   54.344
+  ],
+  "defPos": [
+   56.048,
+   15.876,
+   54.344
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.954,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 28.245,
+  "speed": 0.27
+ },
+ {
+  "frame": 11,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.39,
+   16.205,
+   54.686
+  ],
+  "defPos": [
+   56.39,
+   16.205,
+   54.686
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.964,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 28.83,
+  "speed": 0.14
+ },
+ {
+  "frame": 12,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.618,
+   16.424,
+   54.914
+  ],
+  "defPos": [
+   56.618,
+   16.424,
+   54.914
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.962,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.22,
+  "speed": 0.02
+ },
+ {
+  "frame": 13,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.77,
+   16.57,
+   55.066
+  ],
+  "defPos": [
+   56.77,
+   16.57,
+   55.066
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.957,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.48,
+  "speed": 0.07
+ },
+ {
+  "frame": 14,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.871,
+   16.668,
+   55.168
+  ],
+  "defPos": [
+   56.871,
+   16.668,
+   55.168
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.952,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.653,
+  "speed": 0.08
+ },
+ {
+  "frame": 15,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.939,
+   16.733,
+   55.235
+  ],
+  "defPos": [
+   56.939,
+   16.733,
+   55.235
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.946,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.769,
+  "speed": 0.08
+ },
+ {
+  "frame": 16,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.984,
+   16.776,
+   55.28
+  ],
+  "defPos": [
+   56.984,
+   16.776,
+   55.28
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.942,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.846,
+  "speed": 0.07
+ },
+ {
+  "frame": 17,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.014,
+   16.805,
+   55.31
+  ],
+  "defPos": [
+   57.014,
+   16.805,
+   55.31
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.937,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.897,
+  "speed": 0.06
+ },
+ {
+  "frame": 18,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.034,
+   16.824,
+   55.33
+  ],
+  "defPos": [
+   57.034,
+   16.824,
+   55.33
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.934,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.932,
+  "speed": 0.05
+ },
+ {
+  "frame": 19,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.047,
+   16.837,
+   55.344
+  ],
+  "defPos": [
+   57.047,
+   16.837,
+   55.344
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.931,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.954,
+  "speed": 0.05
+ },
+ {
+  "frame": 20,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.056,
+   16.845,
+   55.352
+  ],
+  "defPos": [
+   57.056,
+   16.845,
+   55.352
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.928,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.97,
+  "speed": 0.04
+ },
+ {
+  "frame": 21,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.062,
+   16.851,
+   55.358
+  ],
+  "defPos": [
+   57.062,
+   16.851,
+   55.358
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.926,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.98,
+  "speed": 0.03
+ },
+ {
+  "frame": 22,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.066,
+   16.855,
+   55.362
+  ],
+  "defPos": [
+   57.066,
+   16.855,
+   55.362
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.924,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.986,
+  "speed": 0.03
+ },
+ {
+  "frame": 23,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.069,
+   16.857,
+   55.365
+  ],
+  "defPos": [
+   57.069,
+   16.857,
+   55.365
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.922,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.991,
+  "speed": 0.02
+ },
+ {
+  "frame": 24,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.07,
+   16.859,
+   55.367
+  ],
+  "defPos": [
+   57.07,
+   16.859,
+   55.367
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.921,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.994,
+  "speed": 0.02
+ },
+ {
+  "frame": 25,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.072,
+   16.86,
+   55.368
+  ],
+  "defPos": [
+   57.072,
+   16.86,
+   55.368
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.92,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.996,
+  "speed": 0.02
+ },
+ {
+  "frame": 26,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.072,
+   16.861,
+   55.369
+  ],
+  "defPos": [
+   57.072,
+   16.861,
+   55.369
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.919,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.997,
+  "speed": 0.02
+ },
+ {
+  "frame": 27,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.073,
+   16.862,
+   55.369
+  ],
+  "defPos": [
+   57.073,
+   16.862,
+   55.369
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.918,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.998,
+  "speed": 0.01
+ },
+ {
+  "frame": 28,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.073,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.073,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.917,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.999,
+  "speed": 0.01
+ },
+ {
+  "frame": 29,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.916,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.999,
+  "speed": 0.01
+ },
+ {
+  "frame": 30,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.916,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 29.999,
+  "speed": 0.01
+ },
+ {
+  "frame": 31,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.915,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 32,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.915,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 33,
+  "mode": 1,
+  "transActive": false,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   0,
+   0,
+   0
+  ],
+  "vehPos": [
+   39.529,
+   0.915,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 34,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   12.282,
+   11.804,
+   12.282
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 35,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.061,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   57.055,
+   17.077,
+   55.356
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.114,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 36,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.121,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   56.919,
+   17.21,
+   55.258
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.114,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 38,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.242,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   55.835,
+   16.907,
+   54.473
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.114,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.914,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.913,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 41,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.424,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   50.433,
+   13.829,
+   50.563
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.113,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.913,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.913,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 43,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.515,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   45.244,
+   10.581,
+   46.807
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.115,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.915,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.92,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.2
+ },
+ {
+  "frame": 44,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.576,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.972,
+   8.485,
+   44.439
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.122,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.922,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.929,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.14
+ },
+ {
+  "frame": 45,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.636,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   39.513,
+   6.86,
+   42.659
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.126,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.926,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.931,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 46,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.697,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   37.751,
+   5.634,
+   41.384
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.128,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.928,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.929,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 48,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.818,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.854,
+   4.106,
+   40.011
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.127,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.927,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.926,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 50,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.879,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.485,
+   3.675,
+   39.744
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.132,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.932,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.942,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.3
+ },
+ {
+  "frame": 51,
+  "mode": 3,
+  "transActive": true,
+  "transT": 0.94,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.35,
+   3.382,
+   39.646
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.143,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.943,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.954,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.19
+ },
+ {
+  "frame": 52,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.331,
+   3.149,
+   39.632
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.149,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.949,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.955,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 52,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.331,
+   3.149,
+   39.632
+  ],
+  "defPos": [
+   57.074,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.331,
+   3.149,
+   39.632
+  ],
+  "chaseYaw": 0.2305,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.529,
+   0.949,
+   37.825
+  ],
+  "vehPos": [
+   39.529,
+   0.955,
+   37.825
+  ],
+  "fwd": [
+   0.974,
+   -0.0,
+   0.228
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 53,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.332,
+   3.15,
+   39.618
+  ],
+  "defPos": [
+   57.079,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.332,
+   3.15,
+   39.618
+  ],
+  "chaseYaw": 0.2271,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.537,
+   0.95,
+   37.825
+  ],
+  "vehPos": [
+   39.545,
+   0.951,
+   37.825
+  ],
+  "fwd": [
+   0.977,
+   0.03,
+   0.21
+  ],
+  "sphRadius": 30,
+  "speed": 0.25
+ },
+ {
+  "frame": 54,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.352,
+   3.149,
+   39.588
+  ],
+  "defPos": [
+   57.102,
+   16.862,
+   55.371
+  ],
+  "chasePos": [
+   35.352,
+   3.149,
+   39.588
+  ],
+  "chaseYaw": 0.2198,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.569,
+   0.949,
+   37.826
+  ],
+  "vehPos": [
+   39.603,
+   0.947,
+   37.827
+  ],
+  "fwd": [
+   0.981,
+   0.048,
+   0.186
+  ],
+  "sphRadius": 30,
+  "speed": 0.87
+ },
+ {
+  "frame": 55,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.392,
+   3.146,
+   39.534
+  ],
+  "defPos": [
+   57.149,
+   16.862,
+   55.37
+  ],
+  "chasePos": [
+   35.392,
+   3.146,
+   39.534
+  ],
+  "chaseYaw": 0.2073,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.631,
+   0.946,
+   37.825
+  ],
+  "vehPos": [
+   39.697,
+   0.943,
+   37.824
+  ],
+  "fwd": [
+   0.986,
+   0.065,
+   0.15
+  ],
+  "sphRadius": 30,
+  "speed": 1.41
+ },
+ {
+  "frame": 56,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.457,
+   3.142,
+   39.451
+  ],
+  "defPos": [
+   57.223,
+   16.862,
+   55.366
+  ],
+  "chasePos": [
+   35.457,
+   3.142,
+   39.451
+  ],
+  "chaseYaw": 0.1891,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.726,
+   0.942,
+   37.819
+  ],
+  "vehPos": [
+   39.827,
+   0.938,
+   37.813
+  ],
+  "fwd": [
+   0.991,
+   0.079,
+   0.106
+  ],
+  "sphRadius": 30,
+  "speed": 1.96
+ },
+ {
+  "frame": 57,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.546,
+   3.138,
+   39.331
+  ],
+  "defPos": [
+   57.327,
+   16.862,
+   55.356
+  ],
+  "chasePos": [
+   35.546,
+   3.138,
+   39.331
+  ],
+  "chaseYaw": 0.1643,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   39.855,
+   0.938,
+   37.805
+  ],
+  "vehPos": [
+   39.99,
+   0.933,
+   37.791
+  ],
+  "fwd": [
+   0.994,
+   0.091,
+   0.052
+  ],
+  "sphRadius": 30,
+  "speed": 2.48
+ },
+ {
+  "frame": 58,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.662,
+   3.133,
+   39.171
+  ],
+  "defPos": [
+   57.462,
+   16.862,
+   55.337
+  ],
+  "chasePos": [
+   35.662,
+   3.133,
+   39.171
+  ],
+  "chaseYaw": 0.1331,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   40.016,
+   0.933,
+   37.781
+  ],
+  "vehPos": [
+   40.186,
+   0.929,
+   37.755
+  ],
+  "fwd": [
+   0.995,
+   0.101,
+   -0.008
+  ],
+  "sphRadius": 30,
+  "speed": 2.99
+ },
+ {
+  "frame": 59,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.806,
+   3.129,
+   38.971
+  ],
+  "defPos": [
+   57.627,
+   16.862,
+   55.307
+  ],
+  "chasePos": [
+   35.806,
+   3.129,
+   38.971
+  ],
+  "chaseYaw": 0.0962,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   40.208,
+   0.929,
+   37.742
+  ],
+  "vehPos": [
+   40.411,
+   0.925,
+   37.702
+  ],
+  "fwd": [
+   0.992,
+   0.108,
+   -0.07
+  ],
+  "sphRadius": 30,
+  "speed": 3.47
+ },
+ {
+  "frame": 60,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   35.979,
+   3.126,
+   38.728
+  ],
+  "defPos": [
+   57.82,
+   16.862,
+   55.262
+  ],
+  "chasePos": [
+   35.979,
+   3.126,
+   38.728
+  ],
+  "chaseYaw": 0.054,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   40.429,
+   0.926,
+   37.687
+  ],
+  "vehPos": [
+   40.662,
+   0.922,
+   37.628
+  ],
+  "fwd": [
+   0.984,
+   0.114,
+   -0.135
+  ],
+  "sphRadius": 30,
+  "speed": 3.91
+ },
+ {
+  "frame": 61,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   36.18,
+   3.123,
+   38.444
+  ],
+  "defPos": [
+   58.04,
+   16.862,
+   55.201
+  ],
+  "chasePos": [
+   36.18,
+   3.123,
+   38.444
+  ],
+  "chaseYaw": 0.0072,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   40.675,
+   0.923,
+   37.612
+  ],
+  "vehPos": [
+   40.934,
+   0.919,
+   37.532
+  ],
+  "fwd": [
+   0.972,
+   0.119,
+   -0.201
+  ],
+  "sphRadius": 30,
+  "speed": 4.33
+ },
+ {
+  "frame": 62,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   36.411,
+   3.12,
+   38.117
+  ],
+  "defPos": [
+   58.283,
+   16.862,
+   55.119
+  ],
+  "chasePos": [
+   36.411,
+   3.12,
+   38.117
+  ],
+  "chaseYaw": -0.0437,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   40.942,
+   0.92,
+   37.514
+  ],
+  "vehPos": [
+   41.224,
+   0.917,
+   37.412
+  ],
+  "fwd": [
+   0.955,
+   0.123,
+   -0.268
+  ],
+  "sphRadius": 30,
+  "speed": 4.71
+ },
+ {
+  "frame": 63,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   36.67,
+   3.118,
+   37.746
+  ],
+  "defPos": [
+   58.546,
+   16.862,
+   55.016
+  ],
+  "chasePos": [
+   36.67,
+   3.118,
+   37.746
+  ],
+  "chaseYaw": -0.0984,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   41.227,
+   0.918,
+   37.392
+  ],
+  "vehPos": [
+   41.528,
+   0.915,
+   37.263
+  ],
+  "fwd": [
+   0.933,
+   0.127,
+   -0.336
+  ],
+  "sphRadius": 30,
+  "speed": 5.08
+ },
+ {
+  "frame": 64,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   36.957,
+   3.116,
+   37.331
+  ],
+  "defPos": [
+   58.827,
+   16.862,
+   54.887
+  ],
+  "chasePos": [
+   36.957,
+   3.116,
+   37.331
+  ],
+  "chaseYaw": -0.1566,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   41.527,
+   0.916,
+   37.243
+  ],
+  "vehPos": [
+   41.843,
+   0.914,
+   37.085
+  ],
+  "fwd": [
+   0.906,
+   0.128,
+   -0.404
+  ],
+  "sphRadius": 30,
+  "speed": 5.42
+ },
+ {
+  "frame": 65,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   37.268,
+   3.115,
+   36.873
+  ],
+  "defPos": [
+   59.119,
+   16.862,
+   54.732
+  ],
+  "chasePos": [
+   37.268,
+   3.115,
+   36.873
+  ],
+  "chaseYaw": -0.2179,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   41.834,
+   0.915,
+   37.065
+  ],
+  "vehPos": [
+   42.158,
+   0.913,
+   36.877
+  ],
+  "fwd": [
+   0.873,
+   0.125,
+   -0.471
+  ],
+  "sphRadius": 30,
+  "speed": 5.67
+ },
+ {
+  "frame": 66,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   37.597,
+   3.114,
+   36.374
+  ],
+  "defPos": [
+   59.417,
+   16.862,
+   54.55
+  ],
+  "chasePos": [
+   37.597,
+   3.114,
+   36.374
+  ],
+  "chaseYaw": -0.2821,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   42.142,
+   0.914,
+   36.858
+  ],
+  "vehPos": [
+   42.467,
+   0.913,
+   36.64
+  ],
+  "fwd": [
+   0.835,
+   0.121,
+   -0.537
+  ],
+  "sphRadius": 30,
+  "speed": 5.83
+ },
+ {
+  "frame": 67,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   37.942,
+   3.113,
+   35.838
+  ],
+  "defPos": [
+   59.714,
+   16.862,
+   54.34
+  ],
+  "chasePos": [
+   37.942,
+   3.113,
+   35.838
+  ],
+  "chaseYaw": -0.3487,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   42.445,
+   0.913,
+   36.624
+  ],
+  "vehPos": [
+   42.764,
+   0.913,
+   36.376
+  ],
+  "fwd": [
+   0.791,
+   0.118,
+   -0.601
+  ],
+  "sphRadius": 30,
+  "speed": 5.96
+ },
+ {
+  "frame": 68,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   38.299,
+   3.113,
+   35.269
+  ],
+  "defPos": [
+   60.006,
+   16.862,
+   54.104
+  ],
+  "chasePos": [
+   38.299,
+   3.113,
+   35.269
+  ],
+  "chaseYaw": -0.4174,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   42.737,
+   0.913,
+   36.362
+  ],
+  "vehPos": [
+   43.046,
+   0.913,
+   36.085
+  ],
+  "fwd": [
+   0.742,
+   0.113,
+   -0.661
+  ],
+  "sphRadius": 30,
+  "speed": 6.07
+ },
+ {
+  "frame": 69,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   38.665,
+   3.113,
+   34.672
+  ],
+  "defPos": [
+   60.289,
+   16.862,
+   53.841
+  ],
+  "chasePos": [
+   38.665,
+   3.113,
+   34.672
+  ],
+  "chaseYaw": -0.4876,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   43.015,
+   0.913,
+   36.074
+  ],
+  "vehPos": [
+   43.309,
+   0.913,
+   35.77
+  ],
+  "fwd": [
+   0.689,
+   0.109,
+   -0.716
+  ],
+  "sphRadius": 30,
+  "speed": 6.16
+ },
+ {
+  "frame": 70,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   39.036,
+   3.113,
+   34.053
+  ],
+  "defPos": [
+   60.558,
+   16.862,
+   53.553
+  ],
+  "chasePos": [
+   39.036,
+   3.113,
+   34.053
+  ],
+  "chaseYaw": -0.5591,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   43.276,
+   0.913,
+   35.761
+  ],
+  "vehPos": [
+   43.55,
+   0.913,
+   35.432
+  ],
+  "fwd": [
+   0.632,
+   0.105,
+   -0.768
+  ],
+  "sphRadius": 30,
+  "speed": 6.24
+ },
+ {
+  "frame": 72,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   39.786,
+   3.113,
+   32.766
+  ],
+  "defPos": [
+   61.042,
+   16.862,
+   52.908
+  ],
+  "chasePos": [
+   39.786,
+   3.113,
+   32.766
+  ],
+  "chaseYaw": -0.7044,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   43.732,
+   0.913,
+   35.071
+  ],
+  "vehPos": [
+   43.961,
+   0.913,
+   34.696
+  ],
+  "fwd": [
+   0.509,
+   0.097,
+   -0.855
+  ],
+  "sphRadius": 30,
+  "speed": 6.35
+ },
+ {
+  "frame": 74,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   40.13,
+   3.119,
+   32.159
+  ],
+  "defPos": [
+   61.222,
+   16.862,
+   52.61
+  ],
+  "chasePos": [
+   40.13,
+   3.119,
+   32.159
+  ],
+  "chaseYaw": -0.7749,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   43.905,
+   0.919,
+   34.736
+  ],
+  "vehPos": [
+   44.117,
+   0.931,
+   34.299
+  ],
+  "fwd": [
+   0.442,
+   0.086,
+   -0.893
+  ],
+  "sphRadius": 30,
+  "speed": 6.43
+ },
+ {
+  "frame": 75,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   40.501,
+   3.133,
+   31.47
+  ],
+  "defPos": [
+   61.412,
+   16.862,
+   52.217
+  ],
+  "chasePos": [
+   40.501,
+   3.133,
+   31.47
+  ],
+  "chaseYaw": -0.8499,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.072,
+   0.933,
+   34.322
+  ],
+  "vehPos": [
+   44.248,
+   0.948,
+   33.886
+  ],
+  "fwd": [
+   0.372,
+   0.072,
+   -0.926
+  ],
+  "sphRadius": 30,
+  "speed": 6.51
+ },
+ {
+  "frame": 76,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   40.852,
+   3.111,
+   31.09
+  ],
+  "defPos": [
+   61.602,
+   16.862,
+   51.981
+  ],
+  "chasePos": [
+   40.852,
+   3.111,
+   31.09
+  ],
+  "chaseYaw": -0.9088,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.249,
+   0.911,
+   34.148
+  ],
+  "vehPos": [
+   44.436,
+   0.887,
+   33.963
+  ],
+  "fwd": [
+   0.384,
+   0.109,
+   -0.917
+  ],
+  "sphRadius": 30,
+  "speed": 3.19
+ },
+ {
+  "frame": 77,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.097,
+   3.091,
+   30.903
+  ],
+  "defPos": [
+   61.765,
+   16.862,
+   51.83
+  ],
+  "chasePos": [
+   41.097,
+   3.091,
+   30.903
+  ],
+  "chaseYaw": -0.941,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.394,
+   0.891,
+   34.068
+  ],
+  "vehPos": [
+   44.547,
+   0.87,
+   33.985
+  ],
+  "fwd": [
+   0.464,
+   0.083,
+   -0.882
+  ],
+  "sphRadius": 30,
+  "speed": 1.71
+ },
+ {
+  "frame": 78,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.267,
+   3.08,
+   30.804
+  ],
+  "defPos": [
+   61.893,
+   16.862,
+   51.738
+  ],
+  "chasePos": [
+   41.267,
+   3.08,
+   30.804
+  ],
+  "chaseYaw": -0.9624,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.495,
+   0.88,
+   34.039
+  ],
+  "vehPos": [
+   44.603,
+   0.868,
+   34.008
+  ],
+  "fwd": [
+   0.488,
+   0.082,
+   -0.869
+  ],
+  "sphRadius": 30,
+  "speed": 0.91
+ },
+ {
+  "frame": 79,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.378,
+   3.076,
+   30.746
+  ],
+  "defPos": [
+   61.986,
+   16.862,
+   51.679
+  ],
+  "chasePos": [
+   41.378,
+   3.076,
+   30.746
+  ],
+  "chaseYaw": -0.9767,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.56,
+   0.876,
+   34.027
+  ],
+  "vehPos": [
+   44.628,
+   0.872,
+   34.015
+  ],
+  "fwd": [
+   0.504,
+   0.073,
+   -0.861
+  ],
+  "sphRadius": 30,
+  "speed": 0.39
+ },
+ {
+  "frame": 80,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.461,
+   3.076,
+   30.69
+  ],
+  "defPos": [
+   62.051,
+   16.862,
+   51.634
+  ],
+  "chasePos": [
+   41.461,
+   3.076,
+   30.69
+  ],
+  "chaseYaw": -0.9904,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.597,
+   0.876,
+   34.014
+  ],
+  "vehPos": [
+   44.637,
+   0.876,
+   34
+  ],
+  "fwd": [
+   0.494,
+   0.087,
+   -0.865
+  ],
+  "sphRadius": 30,
+  "speed": 0.28
+ },
+ {
+  "frame": 81,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.537,
+   3.078,
+   30.609
+  ],
+  "defPos": [
+   62.099,
+   16.862,
+   51.586
+  ],
+  "chasePos": [
+   41.537,
+   3.078,
+   30.609
+  ],
+  "chaseYaw": -1.0054,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.623,
+   0.878,
+   33.98
+  ],
+  "vehPos": [
+   44.651,
+   0.881,
+   33.944
+  ],
+  "fwd": [
+   0.475,
+   0.093,
+   -0.875
+  ],
+  "sphRadius": 30,
+  "speed": 0.86
+ },
+ {
+  "frame": 82,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.621,
+   3.081,
+   30.494
+  ],
+  "defPos": [
+   62.138,
+   16.862,
+   51.524
+  ],
+  "chasePos": [
+   41.621,
+   3.081,
+   30.494
+  ],
+  "chaseYaw": -1.0234,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.647,
+   0.881,
+   33.92
+  ],
+  "vehPos": [
+   44.671,
+   0.884,
+   33.856
+  ],
+  "fwd": [
+   0.447,
+   0.1,
+   -0.889
+  ],
+  "sphRadius": 30,
+  "speed": 1.37
+ },
+ {
+  "frame": 83,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.722,
+   3.084,
+   30.336
+  ],
+  "defPos": [
+   62.173,
+   16.862,
+   51.442
+  ],
+  "chasePos": [
+   41.722,
+   3.084,
+   30.336
+  ],
+  "chaseYaw": -1.0455,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.671,
+   0.884,
+   33.828
+  ],
+  "vehPos": [
+   44.696,
+   0.887,
+   33.732
+  ],
+  "fwd": [
+   0.41,
+   0.106,
+   -0.906
+  ],
+  "sphRadius": 30,
+  "speed": 1.9
+ },
+ {
+  "frame": 84,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.82,
+   3.079,
+   30.263
+  ],
+  "defPos": [
+   62.214,
+   16.862,
+   51.403
+  ],
+  "chasePos": [
+   41.82,
+   3.079,
+   30.263
+  ],
+  "chaseYaw": -1.0624,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.709,
+   0.879,
+   33.805
+  ],
+  "vehPos": [
+   44.75,
+   0.874,
+   33.78
+  ],
+  "fwd": [
+   0.416,
+   0.112,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 1.1
+ },
+ {
+  "frame": 85,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.879,
+   3.076,
+   30.233
+  ],
+  "defPos": [
+   62.246,
+   16.862,
+   51.382
+  ],
+  "chasePos": [
+   41.879,
+   3.076,
+   30.233
+  ],
+  "chaseYaw": -1.0713,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.736,
+   0.876,
+   33.8
+  ],
+  "vehPos": [
+   44.765,
+   0.873,
+   33.796
+  ],
+  "fwd": [
+   0.441,
+   0.104,
+   -0.892
+  ],
+  "sphRadius": 30,
+  "speed": 0.32
+ },
+ {
+  "frame": 86,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.932,
+   3.076,
+   30.197
+  ],
+  "defPos": [
+   62.268,
+   16.862,
+   51.365
+  ],
+  "chasePos": [
+   41.932,
+   3.076,
+   30.197
+  ],
+  "chaseYaw": -1.0818,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.752,
+   0.876,
+   33.794
+  ],
+  "vehPos": [
+   44.768,
+   0.876,
+   33.787
+  ],
+  "fwd": [
+   0.425,
+   0.115,
+   -0.898
+  ],
+  "sphRadius": 30,
+  "speed": 0.15
+ },
+ {
+  "frame": 87,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   41.985,
+   3.078,
+   30.138
+  ],
+  "defPos": [
+   62.286,
+   16.862,
+   51.337
+  ],
+  "chasePos": [
+   41.985,
+   3.078,
+   30.138
+  ],
+  "chaseYaw": -1.0931,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.765,
+   0.878,
+   33.766
+  ],
+  "vehPos": [
+   44.778,
+   0.879,
+   33.737
+  ],
+  "fwd": [
+   0.411,
+   0.116,
+   -0.904
+  ],
+  "sphRadius": 30,
+  "speed": 0.77
+ },
+ {
+  "frame": 88,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.039,
+   3.075,
+   30.111
+  ],
+  "defPos": [
+   62.308,
+   16.862,
+   51.327
+  ],
+  "chasePos": [
+   42.039,
+   3.075,
+   30.111
+  ],
+  "chaseYaw": -1.1022,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.785,
+   0.875,
+   33.764
+  ],
+  "vehPos": [
+   44.806,
+   0.873,
+   33.762
+  ],
+  "fwd": [
+   0.411,
+   0.118,
+   -0.904
+  ],
+  "sphRadius": 30,
+  "speed": 0.58
+ },
+ {
+  "frame": 89,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.071,
+   3.075,
+   30.097
+  ],
+  "defPos": [
+   62.324,
+   16.862,
+   51.322
+  ],
+  "chasePos": [
+   42.071,
+   3.075,
+   30.097
+  ],
+  "chaseYaw": -1.1075,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.797,
+   0.875,
+   33.765
+  ],
+  "vehPos": [
+   44.811,
+   0.874,
+   33.765
+  ],
+  "fwd": [
+   0.423,
+   0.108,
+   -0.9
+  ],
+  "sphRadius": 30,
+  "speed": 0.08
+ },
+ {
+  "frame": 90,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.106,
+   3.076,
+   30.068
+  ],
+  "defPos": [
+   62.335,
+   16.862,
+   51.312
+  ],
+  "chasePos": [
+   42.106,
+   3.076,
+   30.068
+  ],
+  "chaseYaw": -1.1149,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.805,
+   0.876,
+   33.756
+  ],
+  "vehPos": [
+   44.813,
+   0.877,
+   33.746
+  ],
+  "fwd": [
+   0.407,
+   0.119,
+   -0.906
+  ],
+  "sphRadius": 30,
+  "speed": 0.29
+ },
+ {
+  "frame": 91,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.123,
+   3.08,
+   30.05
+  ],
+  "defPos": [
+   62.346,
+   16.862,
+   51.3
+  ],
+  "chasePos": [
+   42.123,
+   3.08,
+   30.05
+  ],
+  "chaseYaw": -1.1173,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.813,
+   0.88,
+   33.745
+  ],
+  "vehPos": [
+   44.822,
+   0.884,
+   33.733
+  ],
+  "fwd": [
+   0.426,
+   0.101,
+   -0.899
+  ],
+  "sphRadius": 30,
+  "speed": 0.26
+ },
+ {
+  "frame": 92,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.139,
+   3.085,
+   30.036
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.292
+  ],
+  "chasePos": [
+   42.139,
+   3.085,
+   30.036
+  ],
+  "chaseYaw": -1.1198,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.82,
+   0.885,
+   33.737
+  ],
+  "vehPos": [
+   44.827,
+   0.89,
+   33.729
+  ],
+  "fwd": [
+   0.424,
+   0.091,
+   -0.901
+  ],
+  "sphRadius": 30,
+  "speed": 0.14
+ },
+ {
+  "frame": 93,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.147,
+   3.09,
+   30.024
+  ],
+  "defPos": [
+   62.36,
+   16.862,
+   51.283
+  ],
+  "chasePos": [
+   42.147,
+   3.09,
+   30.024
+  ],
+  "chaseYaw": -1.1213,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.823,
+   0.89,
+   33.73
+  ],
+  "vehPos": [
+   44.827,
+   0.896,
+   33.722
+  ],
+  "fwd": [
+   0.427,
+   0.082,
+   -0.9
+  ],
+  "sphRadius": 30,
+  "speed": 0.14
+ },
+ {
+  "frame": 94,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.153,
+   3.095,
+   30.015
+  ],
+  "defPos": [
+   62.364,
+   16.862,
+   51.276
+  ],
+  "chasePos": [
+   42.153,
+   3.095,
+   30.015
+  ],
+  "chaseYaw": -1.1225,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.824,
+   0.895,
+   33.723
+  ],
+  "vehPos": [
+   44.826,
+   0.9,
+   33.717
+  ],
+  "fwd": [
+   0.427,
+   0.074,
+   -0.901
+  ],
+  "sphRadius": 30,
+  "speed": 0.1
+ },
+ {
+  "frame": 95,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.156,
+   3.098,
+   30.006
+  ],
+  "defPos": [
+   62.365,
+   16.862,
+   51.27
+  ],
+  "chasePos": [
+   42.156,
+   3.098,
+   30.006
+  ],
+  "chaseYaw": -1.1234,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.824,
+   0.898,
+   33.718
+  ],
+  "vehPos": [
+   44.824,
+   0.902,
+   33.712
+  ],
+  "fwd": [
+   0.428,
+   0.066,
+   -0.901
+  ],
+  "sphRadius": 30,
+  "speed": 0.09
+ },
+ {
+  "frame": 96,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.158,
+   3.101,
+   29.999
+  ],
+  "defPos": [
+   62.366,
+   16.862,
+   51.264
+  ],
+  "chasePos": [
+   42.158,
+   3.101,
+   29.999
+  ],
+  "chaseYaw": -1.1241,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.823,
+   0.901,
+   33.712
+  ],
+  "vehPos": [
+   44.822,
+   0.904,
+   33.706
+  ],
+  "fwd": [
+   0.428,
+   0.059,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.08
+ },
+ {
+  "frame": 97,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.158,
+   3.103,
+   29.993
+  ],
+  "defPos": [
+   62.366,
+   16.862,
+   51.258
+  ],
+  "chasePos": [
+   42.158,
+   3.103,
+   29.993
+  ],
+  "chaseYaw": -1.1246,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.822,
+   0.903,
+   33.707
+  ],
+  "vehPos": [
+   44.821,
+   0.905,
+   33.702
+  ],
+  "fwd": [
+   0.429,
+   0.053,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.08
+ },
+ {
+  "frame": 98,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.158,
+   3.105,
+   29.987
+  ],
+  "defPos": [
+   62.365,
+   16.862,
+   51.253
+  ],
+  "chasePos": [
+   42.158,
+   3.105,
+   29.987
+  ],
+  "chaseYaw": -1.125,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.821,
+   0.905,
+   33.702
+  ],
+  "vehPos": [
+   44.819,
+   0.906,
+   33.698
+  ],
+  "fwd": [
+   0.429,
+   0.047,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.07
+ },
+ {
+  "frame": 99,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.158,
+   3.106,
+   29.982
+  ],
+  "defPos": [
+   62.365,
+   16.862,
+   51.248
+  ],
+  "chasePos": [
+   42.158,
+   3.106,
+   29.982
+  ],
+  "chaseYaw": -1.1252,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.819,
+   0.906,
+   33.698
+  ],
+  "vehPos": [
+   44.818,
+   0.907,
+   33.694
+  ],
+  "fwd": [
+   0.43,
+   0.042,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 100,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.157,
+   3.107,
+   29.978
+  ],
+  "defPos": [
+   62.364,
+   16.862,
+   51.244
+  ],
+  "chasePos": [
+   42.157,
+   3.107,
+   29.978
+  ],
+  "chaseYaw": -1.1253,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.818,
+   0.907,
+   33.694
+  ],
+  "vehPos": [
+   44.817,
+   0.908,
+   33.69
+  ],
+  "fwd": [
+   0.43,
+   0.037,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 101,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.157,
+   3.108,
+   29.974
+  ],
+  "defPos": [
+   62.363,
+   16.862,
+   51.24
+  ],
+  "chasePos": [
+   42.157,
+   3.108,
+   29.974
+  ],
+  "chaseYaw": -1.1254,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.817,
+   0.908,
+   33.69
+  ],
+  "vehPos": [
+   44.816,
+   0.908,
+   33.687
+  ],
+  "fwd": [
+   0.43,
+   0.033,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 102,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.156,
+   3.108,
+   29.971
+  ],
+  "defPos": [
+   62.362,
+   16.862,
+   51.236
+  ],
+  "chasePos": [
+   42.156,
+   3.108,
+   29.971
+  ],
+  "chaseYaw": -1.1254,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.816,
+   0.908,
+   33.687
+  ],
+  "vehPos": [
+   44.815,
+   0.909,
+   33.684
+  ],
+  "fwd": [
+   0.431,
+   0.029,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 103,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.155,
+   3.109,
+   29.968
+  ],
+  "defPos": [
+   62.361,
+   16.862,
+   51.233
+  ],
+  "chasePos": [
+   42.155,
+   3.109,
+   29.968
+  ],
+  "chaseYaw": -1.1254,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.815,
+   0.909,
+   33.684
+  ],
+  "vehPos": [
+   44.814,
+   0.909,
+   33.681
+  ],
+  "fwd": [
+   0.431,
+   0.026,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 104,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.154,
+   3.109,
+   29.965
+  ],
+  "defPos": [
+   62.36,
+   16.862,
+   51.23
+  ],
+  "chasePos": [
+   42.154,
+   3.109,
+   29.965
+  ],
+  "chaseYaw": -1.1253,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.815,
+   0.909,
+   33.681
+  ],
+  "vehPos": [
+   44.814,
+   0.91,
+   33.678
+  ],
+  "fwd": [
+   0.431,
+   0.023,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 105,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.153,
+   3.11,
+   29.963
+  ],
+  "defPos": [
+   62.36,
+   16.862,
+   51.227
+  ],
+  "chasePos": [
+   42.153,
+   3.11,
+   29.963
+  ],
+  "chaseYaw": -1.1252,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.814,
+   0.91,
+   33.679
+  ],
+  "vehPos": [
+   44.813,
+   0.91,
+   33.676
+  ],
+  "fwd": [
+   0.431,
+   0.02,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 106,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.152,
+   3.11,
+   29.961
+  ],
+  "defPos": [
+   62.359,
+   16.862,
+   51.224
+  ],
+  "chasePos": [
+   42.152,
+   3.11,
+   29.961
+  ],
+  "chaseYaw": -1.1251,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.813,
+   0.91,
+   33.677
+  ],
+  "vehPos": [
+   44.813,
+   0.91,
+   33.674
+  ],
+  "fwd": [
+   0.431,
+   0.018,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 107,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.151,
+   3.11,
+   29.959
+  ],
+  "defPos": [
+   62.358,
+   16.862,
+   51.222
+  ],
+  "chasePos": [
+   42.151,
+   3.11,
+   29.959
+  ],
+  "chaseYaw": -1.125,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.813,
+   0.91,
+   33.675
+  ],
+  "vehPos": [
+   44.812,
+   0.911,
+   33.673
+  ],
+  "fwd": [
+   0.432,
+   0.016,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 108,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.15,
+   3.111,
+   29.958
+  ],
+  "defPos": [
+   62.358,
+   16.862,
+   51.22
+  ],
+  "chasePos": [
+   42.15,
+   3.111,
+   29.958
+  ],
+  "chaseYaw": -1.1249,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.812,
+   0.911,
+   33.673
+  ],
+  "vehPos": [
+   44.812,
+   0.911,
+   33.671
+  ],
+  "fwd": [
+   0.432,
+   0.014,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 109,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.149,
+   3.111,
+   29.957
+  ],
+  "defPos": [
+   62.358,
+   16.862,
+   51.218
+  ],
+  "chasePos": [
+   42.149,
+   3.111,
+   29.957
+  ],
+  "chaseYaw": -1.1248,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.812,
+   0.911,
+   33.671
+  ],
+  "vehPos": [
+   44.812,
+   0.911,
+   33.67
+  ],
+  "fwd": [
+   0.432,
+   0.013,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 110,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.148,
+   3.111,
+   29.955
+  ],
+  "defPos": [
+   62.357,
+   16.862,
+   51.217
+  ],
+  "chasePos": [
+   42.148,
+   3.111,
+   29.955
+  ],
+  "chaseYaw": -1.1247,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.812,
+   0.911,
+   33.67
+  ],
+  "vehPos": [
+   44.811,
+   0.911,
+   33.668
+  ],
+  "fwd": [
+   0.432,
+   0.011,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 111,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.148,
+   3.111,
+   29.954
+  ],
+  "defPos": [
+   62.357,
+   16.862,
+   51.215
+  ],
+  "chasePos": [
+   42.148,
+   3.111,
+   29.954
+  ],
+  "chaseYaw": -1.1246,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.811,
+   0.911,
+   33.669
+  ],
+  "vehPos": [
+   44.811,
+   0.911,
+   33.667
+  ],
+  "fwd": [
+   0.432,
+   0.01,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 112,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.147,
+   3.111,
+   29.954
+  ],
+  "defPos": [
+   62.356,
+   16.862,
+   51.214
+  ],
+  "chasePos": [
+   42.147,
+   3.111,
+   29.954
+  ],
+  "chaseYaw": -1.1245,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.811,
+   0.911,
+   33.667
+  ],
+  "vehPos": [
+   44.811,
+   0.911,
+   33.666
+  ],
+  "fwd": [
+   0.432,
+   0.009,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 113,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.146,
+   3.111,
+   29.953
+  ],
+  "defPos": [
+   62.356,
+   16.862,
+   51.213
+  ],
+  "chasePos": [
+   42.146,
+   3.111,
+   29.953
+  ],
+  "chaseYaw": -1.1244,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.811,
+   0.911,
+   33.666
+  ],
+  "vehPos": [
+   44.811,
+   0.912,
+   33.665
+  ],
+  "fwd": [
+   0.432,
+   0.008,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 114,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.146,
+   3.111,
+   29.952
+  ],
+  "defPos": [
+   62.356,
+   16.862,
+   51.212
+  ],
+  "chasePos": [
+   42.146,
+   3.111,
+   29.952
+  ],
+  "chaseYaw": -1.1243,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.811,
+   0.911,
+   33.666
+  ],
+  "vehPos": [
+   44.811,
+   0.912,
+   33.665
+  ],
+  "fwd": [
+   0.432,
+   0.007,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 115,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.145,
+   3.112,
+   29.952
+  ],
+  "defPos": [
+   62.356,
+   16.862,
+   51.211
+  ],
+  "chasePos": [
+   42.145,
+   3.112,
+   29.952
+  ],
+  "chaseYaw": -1.1242,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.811,
+   0.912,
+   33.665
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.664
+  ],
+  "fwd": [
+   0.432,
+   0.006,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 116,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.145,
+   3.112,
+   29.951
+  ],
+  "defPos": [
+   62.356,
+   16.862,
+   51.21
+  ],
+  "chasePos": [
+   42.145,
+   3.112,
+   29.951
+  ],
+  "chaseYaw": -1.1241,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.664
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.663
+  ],
+  "fwd": [
+   0.432,
+   0.005,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 117,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.144,
+   3.112,
+   29.951
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.209
+  ],
+  "chasePos": [
+   42.144,
+   3.112,
+   29.951
+  ],
+  "chaseYaw": -1.124,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.663
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.663
+  ],
+  "fwd": [
+   0.432,
+   0.005,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 118,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.144,
+   3.112,
+   29.95
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.208
+  ],
+  "chasePos": [
+   42.144,
+   3.112,
+   29.95
+  ],
+  "chaseYaw": -1.1239,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.663
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.662
+  ],
+  "fwd": [
+   0.432,
+   0.004,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 119,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.144,
+   3.112,
+   29.95
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.208
+  ],
+  "chasePos": [
+   42.144,
+   3.112,
+   29.95
+  ],
+  "chaseYaw": -1.1239,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.662
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.662
+  ],
+  "fwd": [
+   0.432,
+   0.004,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 120,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.143,
+   3.112,
+   29.95
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.207
+  ],
+  "chasePos": [
+   42.143,
+   3.112,
+   29.95
+  ],
+  "chaseYaw": -1.1238,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.662
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "fwd": [
+   0.432,
+   0.003,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 121,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.207
+  ],
+  "chasePos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1238,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "fwd": [
+   0.433,
+   0.003,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 122,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.207
+  ],
+  "chasePos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1237,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "fwd": [
+   0.433,
+   0.003,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 123,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.206
+  ],
+  "chasePos": [
+   42.143,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1237,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.002,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 124,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.206
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.661
+  ],
+  "vehPos": [
+   44.81,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.002,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 125,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.355,
+   16.862,
+   51.206
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.81,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.002,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 126,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.949
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.002,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 127,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.002,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 128,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 129,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 130,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.66
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 131,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.205
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 132,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 133,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 134,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "fwd": [
+   0.433,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 135,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.112,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.912,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 136,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 137,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0.001,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 138,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 139,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 140,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1235,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 141,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 142,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 143,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 144,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 145,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 146,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 147,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 148,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 149,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 150,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 151,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 152,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 153,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 154,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 155,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 156,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 158,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.113,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 161,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.115,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.115,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.915,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.919,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.2
+ },
+ {
+  "frame": 162,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.121,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.121,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.921,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.929,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.14
+ },
+ {
+  "frame": 163,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.126,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.126,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.926,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.93,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 164,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.127,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.127,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.927,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.929,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 165,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.127,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.127,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.927,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.927,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 166,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.126,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.126,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.926,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.925,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 167,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.125,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.125,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.925,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.924,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 170,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.124,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.124,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.924,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.927,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.19
+ },
+ {
+  "frame": 172,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.951,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.21
+ },
+ {
+  "frame": 173,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.146,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.146,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.946,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 174,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.947,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.949,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 175,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.146,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.146,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.946,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.945,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 176,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.144,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.144,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.944,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.941,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 177,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.14,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.14,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.94,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.937,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 179,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.134,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.134,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.934,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.93,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 181,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.137,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.137,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.937,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.946,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.29
+ },
+ {
+  "frame": 182,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.947,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.957,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.17
+ },
+ {
+  "frame": 183,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.152,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.152,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.957,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 184,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.152,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.152,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.953,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 185,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.15,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.15,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.95,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.948,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.07
+ },
+ {
+  "frame": 186,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.147,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.947,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.943,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.07
+ },
+ {
+  "frame": 187,
+  "mode": 3,
+  "transActive": false,
+  "transT": 1,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.143,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.143,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.943,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 188,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.935,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 189,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.061,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.16,
+   3.492,
+   29.966
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.932,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 190,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.121,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.286,
+   3.906,
+   30.099
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.929,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 191,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.182,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   42.628,
+   4.442,
+   30.459
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.927,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 192,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.242,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   43.294,
+   5.163,
+   31.159
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.925,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 193,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.303,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   44.392,
+   6.133,
+   32.314
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.923,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 194,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.364,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   46.029,
+   7.416,
+   34.036
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.921,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 196,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.485,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   51.357,
+   11.194,
+   39.639
+  ],
+  "defPos": [
+   62.354,
+   16.862,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.919,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 200,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.667,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   59.358,
+   16.387,
+   48.053
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 202,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.727,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   60.712,
+   17.108,
+   49.477
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.966,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.26
+ },
+ {
+  "frame": 203,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.788,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   61.581,
+   17.451,
+   50.391
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.974,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.12
+ },
+ {
+  "frame": 204,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.848,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.072,
+   17.497,
+   50.908
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.971,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 205,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.909,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.293,
+   17.329,
+   51.14
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.965,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.09
+ },
+ {
+  "frame": 206,
+  "mode": 1,
+  "transActive": true,
+  "transT": 0.97,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.352,
+   17.033,
+   51.202
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.958,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.1
+ },
+ {
+  "frame": 207,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.09
+ },
+ {
+  "frame": 207,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.952,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.09
+ },
+ {
+  "frame": 208,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.946,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.08
+ },
+ {
+  "frame": 209,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.941,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.07
+ },
+ {
+  "frame": 210,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.937,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.06
+ },
+ {
+  "frame": 211,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.934,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 212,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.931,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.05
+ },
+ {
+  "frame": 213,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.928,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.04
+ },
+ {
+  "frame": 214,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.926,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 215,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.924,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.03
+ },
+ {
+  "frame": 216,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.922,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 217,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.921,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 218,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.92,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 219,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.919,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.02
+ },
+ {
+  "frame": 220,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.918,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 221,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.917,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 222,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.916,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 223,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.916,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 224,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.915,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 225,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.915,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 226,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.915,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0.01
+ },
+ {
+  "frame": 227,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.914,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 228,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.914,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 229,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.914,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 230,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.914,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 231,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 232,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 233,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 234,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 235,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 236,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 237,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 238,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 239,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 240,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 241,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 242,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 243,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 244,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 245,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 246,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 247,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 248,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 249,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 250,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 251,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 252,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 253,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 254,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 255,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 256,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 257,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 258,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 259,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 260,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 261,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 262,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 263,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 264,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 265,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 266,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 267,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 268,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 269,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 270,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 271,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 272,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 273,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 274,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 275,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 276,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 277,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 278,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 279,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 280,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 281,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 282,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 283,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 284,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 285,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ },
+ {
+  "frame": 286,
+  "mode": 1,
+  "transActive": false,
+  "transT": 1.03,
+  "cinematicProgress": 0,
+  "roll": 0,
+  "camQuatN": 1,
+  "defQuatN": 1,
+  "camPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "defPos": [
+   62.354,
+   16.863,
+   51.204
+  ],
+  "chasePos": [
+   42.142,
+   3.139,
+   29.948
+  ],
+  "chaseYaw": -1.1236,
+  "chaseOffset": [
+   -4.5,
+   2.2,
+   0.8
+  ],
+  "anchor": [
+   44.809,
+   0.939,
+   33.659
+  ],
+  "vehPos": [
+   44.809,
+   0.913,
+   33.659
+  ],
+  "fwd": [
+   0.432,
+   0,
+   -0.902
+  ],
+  "sphRadius": 30,
+  "speed": 0
+ }
+]

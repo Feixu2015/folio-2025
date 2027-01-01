@@ -1,0 +1,87 @@
+{
+ "steps": [
+  {
+   "step": "drivable",
+   "state": {
+    "wandering": true,
+    "menu": 3,
+    "notif": {
+     "id": "viewToggleGuide",
+     "text": "Camera Press V to switch views"
+    }
+   }
+  },
+  {
+   "step": "guide_visible",
+   "notif": {
+    "id": "viewToggleGuide",
+    "x": 640,
+    "y": -64.25,
+    "text": "Camera Press V to switch views"
+   }
+  },
+  {
+   "step": "guide_visible",
+   "notif": {
+    "id": "viewToggleGuide",
+    "x": 640,
+    "y": -64.25,
+    "text": "Camera Press V to switch views"
+   }
+  },
+  {
+   "step": "guide_visible",
+   "notif": {
+    "id": "viewToggleGuide",
+    "x": 640,
+    "y": 184.25,
+    "text": "Camera Press V to switch views"
+   }
+  },
+  {
+   "step": "after_dismiss",
+   "current": null
+  }
+ ],
+ "notifications": [
+  {
+   "id": "viewToggleGuide",
+   "x": 640,
+   "y": -64.25,
+   "text": "Camera Press V to switch views"
+  },
+  {
+   "id": "viewToggleGuide",
+   "x": 640,
+   "y": -64.25,
+   "text": "Camera Press V to switch views"
+  },
+  {
+   "id": "viewToggleGuide",
+   "x": 640,
+   "y": 184.25,
+   "text": "Camera Press V to switch views"
+  }
+ ],
+ "chase_hint": {
+  "id": "chaseView",
+  "text": "Behind the car Press V to go back",
+  "opacity": "1"
+ },
+ "context": {
+  "mode": 3,
+  "fov": 34.16270139410635,
+  "cam": [
+   49.56239748344888,
+   13.094644872928049,
+   49.176360163634264
+  ],
+  "veh": [
+   39.52898025512695,
+   0.8997096419334412,
+   37.82522964477539
+  ],
+  "yaw": 0.23052629828639126
+ },
+ "console_errors": []
+}

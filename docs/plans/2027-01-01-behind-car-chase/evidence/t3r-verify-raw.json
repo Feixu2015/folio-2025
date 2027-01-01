@@ -1,0 +1,591 @@
+{
+ "env": {
+  "title": "Bruno's",
+  "drivable_state": {
+   "wandering": true,
+   "racing": false,
+   "menu": 3,
+   "mode": 1
+  }
+ },
+ "phases": {
+  "default_idle": {
+   "head_deg": 13.208,
+   "cam_az_deg": 45.0,
+   "diff_deg": 31.792,
+   "err_deg": 138.128,
+   "dist_m": 29.492,
+   "height_above_car_m": 15.941,
+   "dot_head_camtocar": -0.85,
+   "quat_norm": 1.0,
+   "mode": 1,
+   "fov": 25,
+   "near": 0.1,
+   "yaw_deg": 0.0,
+   "speed": 0.022,
+   "zoom_base": 0.5,
+   "trans_t": null,
+   "user_mode": null
+  },
+  "enter_chase": {
+   "head_deg": 13.208,
+   "cam_az_deg": -176.872,
+   "diff_deg": 169.919,
+   "err_deg": 0.0,
+   "dist_m": 5.073,
+   "height_above_car_m": 2.201,
+   "dot_head_camtocar": 0.9846,
+   "quat_norm": 1.0,
+   "mode": 3,
+   "fov": 55,
+   "near": 0.1,
+   "yaw_deg": 13.208,
+   "speed": 0.013,
+   "zoom_base": 0.5,
+   "trans_t": null,
+   "before_mode": 1,
+   "after_mode": 3,
+   "eye_formula": {
+    "expected_eye": [
+     34.9652,
+     3.1175,
+     37.5759
+    ],
+    "actual_cam": [
+     34.9652,
+     3.1186,
+     37.5759
+    ],
+    "err_m": 0.00108,
+    "scale": 1.0
+   },
+   "bbox": {
+    "minX": -0.3811356924061147,
+    "maxX": 0.21167598437099844,
+    "minY": -0.9089708670805636,
+    "maxY": 0.21986218070970662,
+    "behind": 0,
+    "allInside": true,
+    "hSpanPct": 29.64058383885566,
+    "vSpanPct": 56.44165238951351
+   }
+  },
+  "straight_chase": {
+   "displacement_m": 8.048,
+   "frames_sampled": 37,
+   "max_err_deg": 7.206,
+   "head_range_deg": [
+    12.622,
+    36.602
+   ],
+   "min_cam_y_m": 3.108,
+   "settled": {
+    "head_deg": 33.107,
+    "cam_az_deg": -157.377,
+    "diff_deg": 169.517,
+    "err_deg": 0.403,
+    "dist_m": 5.065,
+    "height_above_car_m": 2.201,
+    "dot_head_camtocar": 0.9833,
+    "quat_norm": 1.0,
+    "mode": 3,
+    "fov": 55,
+    "near": 0.1,
+    "yaw_deg": 32.683,
+    "speed": 0.124,
+    "zoom_base": 0.5,
+    "trans_t": null
+   }
+  },
+  "turn_A": {
+   "key": "a",
+   "h0_deg": 126.214,
+   "h1_deg": 72.806,
+   "heading_change_deg": 53.408,
+   "peak_heading_change_deg": 43.285,
+   "reached_target": true,
+   "frames_held_sampled": 20,
+   "transient_max_err_deg": 14.717,
+   "settled_diff_deg": 170.834,
+   "settled_err_vs_expected_deg": 0.914,
+   "settled_head_deg": 74.313,
+   "settled_cam_az_deg": -114.853,
+   "settled_dist_m": 5.072,
+   "settled_speed": 0.041,
+   "series": [
+    {
+     "f": 328,
+     "head_deg": 125.122,
+     "diff_deg": 170.632,
+     "err_deg": 0.712,
+     "speed": 0.263,
+     "trans": null
+    },
+    {
+     "f": 329,
+     "head_deg": 123.729,
+     "diff_deg": 171.636,
+     "err_deg": 1.717,
+     "speed": 0.868,
+     "trans": null
+    },
+    {
+     "f": 330,
+     "head_deg": 121.685,
+     "diff_deg": 172.966,
+     "err_deg": 3.046,
+     "speed": 1.396,
+     "trans": null
+    },
+    {
+     "f": 331,
+     "head_deg": 119.144,
+     "diff_deg": 174.438,
+     "err_deg": 4.519,
+     "speed": 1.931,
+     "trans": null
+    },
+    {
+     "f": 332,
+     "head_deg": 116.058,
+     "diff_deg": 176.067,
+     "err_deg": 6.147,
+     "speed": 2.455,
+     "trans": null
+    },
+    {
+     "f": 333,
+     "head_deg": 114.519,
+     "diff_deg": 176.785,
+     "err_deg": 6.866,
+     "speed": 2.84,
+     "trans": null
+    },
+    {
+     "f": 334,
+     "head_deg": 112.873,
+     "diff_deg": 177.536,
+     "err_deg": 7.616,
+     "speed": 3.073,
+     "trans": null
+    },
+    {
+     "f": 335,
+     "head_deg": 109.255,
+     "diff_deg": 179.03,
+     "err_deg": 9.111,
+     "speed": 3.389,
+     "trans": null
+    },
+    {
+     "f": 336,
+     "head_deg": 105.836,
+     "diff_deg": -179.908,
+     "err_deg": 10.173,
+     "speed": 3.773,
+     "trans": null
+    },
+    {
+     "f": 337,
+     "head_deg": 102.27,
+     "diff_deg": -178.92,
+     "err_deg": 11.16,
+     "speed": 4.197,
+     "trans": null
+    },
+    {
+     "f": 338,
+     "head_deg": 98.434,
+     "diff_deg": -177.903,
+     "err_deg": 12.177,
+     "speed": 4.551,
+     "trans": null
+    },
+    {
+     "f": 339,
+     "head_deg": 94.497,
+     "diff_deg": -177.005,
+     "err_deg": 13.076,
+     "speed": 4.932,
+     "trans": null
+    },
+    {
+     "f": 340,
+     "head_deg": 90.375,
+     "diff_deg": -176.116,
+     "err_deg": 13.964,
+     "speed": 5.26,
+     "trans": null
+    },
+    {
+     "f": 341,
+     "head_deg": 86.221,
+     "diff_deg": -175.364,
+     "err_deg": 14.717,
+     "speed": 5.572,
+     "trans": null
+    },
+    {
+     "f": 342,
+     "head_deg": 84.874,
+     "diff_deg": -176.106,
+     "err_deg": 13.974,
+     "speed": 3.782,
+     "trans": null
+    },
+    {
+     "f": 343,
+     "head_deg": 85.657,
+     "diff_deg": -179.105,
+     "err_deg": 10.976,
+     "speed": 4.315,
+     "trans": null
+    },
+    {
+     "f": 344,
+     "head_deg": 86.951,
+     "diff_deg": 177.873,
+     "err_deg": 7.954,
+     "speed": 4.636,
+     "trans": null
+    },
+    {
+     "f": 345,
+     "head_deg": 86.3,
+     "diff_deg": 177.103,
+     "err_deg": 7.184,
+     "speed": 4.726,
+     "trans": null
+    },
+    {
+     "f": 346,
+     "head_deg": 86.191,
+     "diff_deg": 175.881,
+     "err_deg": 5.962,
+     "speed": 4.858,
+     "trans": null
+    },
+    {
+     "f": 347,
+     "head_deg": 82.929,
+     "diff_deg": 177.586,
+     "err_deg": 7.666,
+     "speed": 5.041,
+     "trans": null
+    }
+   ],
+   "screenshot": "t3r-4-turnA.png"
+  },
+  "turn_D": {
+   "key": "d",
+   "h0_deg": 126.214,
+   "h1_deg": 171.656,
+   "heading_change_deg": 45.442,
+   "peak_heading_change_deg": 45.96,
+   "reached_target": true,
+   "frames_held_sampled": 14,
+   "transient_max_err_deg": 14.511,
+   "settled_diff_deg": 169.912,
+   "settled_err_vs_expected_deg": 0.008,
+   "settled_head_deg": 171.657,
+   "settled_cam_az_deg": -18.432,
+   "settled_dist_m": 5.07,
+   "settled_speed": 0.038,
+   "series": [
+    {
+     "f": 626,
+     "head_deg": 127.279,
+     "diff_deg": 168.985,
+     "err_deg": 0.935,
+     "speed": 0.268,
+     "trans": null
+    },
+    {
+     "f": 627,
+     "head_deg": 128.702,
+     "diff_deg": 168.114,
+     "err_deg": 1.806,
+     "speed": 0.874,
+     "trans": null
+    },
+    {
+     "f": 628,
+     "head_deg": 130.752,
+     "diff_deg": 166.953,
+     "err_deg": 2.966,
+     "speed": 1.403,
+     "trans": null
+    },
+    {
+     "f": 629,
+     "head_deg": 133.309,
+     "diff_deg": 165.645,
+     "err_deg": 4.274,
+     "speed": 1.94,
+     "trans": null
+    },
+    {
+     "f": 630,
+     "head_deg": 136.409,
+     "diff_deg": 164.181,
+     "err_deg": 5.738,
+     "speed": 2.466,
+     "trans": null
+    },
+    {
+     "f": 631,
+     "head_deg": 139.865,
+     "diff_deg": 162.732,
+     "err_deg": 7.188,
+     "speed": 2.971,
+     "trans": null
+    },
+    {
+     "f": 632,
+     "head_deg": 143.477,
+     "diff_deg": 161.448,
+     "err_deg": 8.471,
+     "speed": 3.446,
+     "trans": null
+    },
+    {
+     "f": 633,
+     "head_deg": 147.226,
+     "diff_deg": 160.308,
+     "err_deg": 9.612,
+     "speed": 3.89,
+     "trans": null
+    },
+    {
+     "f": 634,
+     "head_deg": 151.102,
+     "diff_deg": 159.282,
+     "err_deg": 10.637,
+     "speed": 4.294,
+     "trans": null
+    },
+    {
+     "f": 635,
+     "head_deg": 155.087,
+     "diff_deg": 158.37,
+     "err_deg": 11.55,
+     "speed": 4.68,
+     "trans": null
+    },
+    {
+     "f": 636,
+     "head_deg": 159.195,
+     "diff_deg": 157.538,
+     "err_deg": 12.381,
+     "speed": 5.035,
+     "trans": null
+    },
+    {
+     "f": 637,
+     "head_deg": 163.398,
+     "diff_deg": 156.796,
+     "err_deg": 13.123,
+     "speed": 5.386,
+     "trans": null
+    },
+    {
+     "f": 638,
+     "head_deg": 167.731,
+     "diff_deg": 156.084,
+     "err_deg": 13.836,
+     "speed": 5.651,
+     "trans": null
+    },
+    {
+     "f": 639,
+     "head_deg": 172.175,
+     "diff_deg": 155.408,
+     "err_deg": 14.511,
+     "speed": 5.808,
+     "trans": null
+    }
+   ],
+   "screenshot": "t3r-5-turnD.png"
+  },
+  "back_default": {
+   "head_deg": 171.716,
+   "cam_az_deg": 45.0,
+   "diff_deg": -126.716,
+   "err_deg": 63.365,
+   "dist_m": 29.497,
+   "height_above_car_m": 15.95,
+   "dot_head_camtocar": 0.5978,
+   "quat_norm": 1.0,
+   "mode": 1,
+   "fov": 25,
+   "near": 0.1,
+   "yaw_deg": 171.671,
+   "speed": 0.001,
+   "zoom_base": 0.5,
+   "trans_t": null,
+   "before_mode": 3,
+   "after_mode": 1,
+   "user_mode": 1
+  },
+  "drive_default_10m": {
+   "displacement_m": 10.455,
+   "frames_sampled": 31,
+   "min_cam_y_m": 16.863,
+   "max_adjacent_step_m": 0.464,
+   "nonfinite_samples": 0
+  },
+  "return_chase": {
+   "head_deg": 156.326,
+   "cam_az_deg": -33.796,
+   "diff_deg": 169.878,
+   "err_deg": 0.042,
+   "dist_m": 5.071,
+   "height_above_car_m": 2.199,
+   "dot_head_camtocar": 0.9844,
+   "quat_norm": 1.0,
+   "mode": 3,
+   "fov": 55,
+   "near": 0.1,
+   "yaw_deg": 156.29,
+   "speed": 0.022,
+   "zoom_base": 0.5,
+   "trans_t": null,
+   "before_mode": 1,
+   "after_mode": 3,
+   "eye_formula": {
+    "expected_eye": [
+     35.9945,
+     3.1063,
+     48.6354
+    ],
+    "actual_cam": [
+     35.9932,
+     3.105,
+     48.6356
+    ],
+    "err_m": 0.00181,
+    "scale": 1.0
+   },
+   "bbox": {
+    "minX": -0.38117979102677113,
+    "maxX": 0.21149837200143792,
+    "minY": -0.9084158817492597,
+    "maxY": 0.21843584216096934,
+    "behind": 0,
+    "allInside": true,
+    "hSpanPct": 29.633908151410456,
+    "vSpanPct": 56.342586195511444
+   }
+  },
+  "drive_chase": {
+   "displacement_m": 0.093,
+   "frames_sampled": 45,
+   "min_cam_y_m": 3.055,
+   "nonfinite_samples": 0,
+   "settled": {
+    "head_deg": 154.829,
+    "cam_az_deg": -35.215,
+    "diff_deg": 169.957,
+    "err_deg": 0.037,
+    "dist_m": 5.072,
+    "height_above_car_m": 2.199,
+    "dot_head_camtocar": 0.9847,
+    "quat_norm": 1.0,
+    "mode": 3,
+    "fov": 55,
+    "near": 0.1,
+    "yaw_deg": 154.865,
+    "speed": 0.013,
+    "zoom_base": 0.5,
+    "trans_t": null
+   }
+  }
+ },
+ "integrity": {
+  "samples": 890,
+  "frames_total": 890,
+  "quat_norm_min": 1.0,
+  "quat_norm_max": 1.0,
+  "chase_quat_norm_min": 1.0,
+  "chase_quat_norm_max": 1.0,
+  "nonfinite_samples": 0,
+  "ticker_delta_min": 0.0166,
+  "ticker_delta_max": 0.03333,
+  "console_errors": 0,
+  "console_error_samples": [],
+  "pageerrors": 0,
+  "pageerror_samples": []
+ },
+ "notifications": [
+  {
+   "t": 1798792133.86,
+   "id": "viewToggleGuide",
+   "text": "Camera Press V to switch views",
+   "opacity": "1"
+  },
+  {
+   "t": 1798792173.32,
+   "id": "viewToggleGuide",
+   "text": "Camera Press V to switch views",
+   "opacity": "1"
+  },
+  {
+   "t": 1798792428.53,
+   "id": "defaultView",
+   "text": "Far view Press V to switch views",
+   "opacity": "1"
+  }
+ ],
+ "bvc": {
+  "touch": {
+   "button_text": "Camera",
+   "button_display": "flex",
+   "button_visible": true,
+   "container_display": "block",
+   "html_class": "is-started is-server-offline is-gamepad-default input-filter-wandering is-mode-touch",
+   "input_mode": 3,
+   "phrase": "Tap Camera",
+   "control_tables": {
+    "mouse-keyboard": [
+     "WASD or ARROWS = Move around",
+     "SHIFT = Boost",
+     "CTRL LEFT or B = Brake",
+     "SPACE = Jump",
+     "ENTER = Interact",
+     "M = Map",
+     "L = Mute",
+     "T = Post a whisper",
+     "R = Respawn",
+     "NUM KEYS/NUM PAD = Activate hydraulics",
+     "LEFT CLICK (DRAG) = Move camera",
+     "V = Change camera",
+     "H = Honk"
+    ],
+    "touch": [
+     "One finger = Move the car",
+     "Two fingers = Move camera / zoom",
+     "Tap (on the car) = Jump",
+     "Camera button = Change camera"
+    ],
+    "gamepad": [
+     "B = Boost",
+     "Y = Jump",
+     "X = Brake",
+     "A = Interact / Exit",
+     "LT L2 = Accelerate",
+     "RT R2 = Backward accelerate",
+     "LB / RB L1 / R1 = Hydraulics",
+     "Joystick Left = Turn wheels",
+     "Joystick Left (press) = Honk",
+     "Joystick Right = Move camera",
+     "Joystick Right (press) = Zoom in/out",
+     "Select = Reset",
+     "L3 (hold) = Change camera",
+     "Start = Pause"
+    ]
+   }
+  },
+  "gamepad_phrase": "Hold L3",
+  "keyboard_phrase": "Press V"
+ }
+}

@@ -6,7 +6,9 @@
         --max-width @css{ min(350px, calc(100% - 88px)) }
 
     position absolute
-    top 20px
+    // Sits below the menu navigation bar (which occupies roughly y 16-60) so a
+    // transient banner never covers or blocks the navigation icons.
+    top 70px
     left calc(50% - var(--max-width) / 2)
     right 0
     width var(--max-width)

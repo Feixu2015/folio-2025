@@ -1,0 +1,82 @@
+{
+ "env": {
+  "url": "http://127.0.0.1:5182/#skip",
+  "viewport": "1280x720",
+  "expected_offset_azimuth_deg": 169.91940201245768
+ },
+ "phases": {
+  "default_idle": {
+   "mode": 1,
+   "fov": 25,
+   "head_deg": 13.21,
+   "camAz_deg": 45.0,
+   "diff_deg": 31.79,
+   "screenshot": "t5-1-default.png"
+  },
+  "enter_chase_settle": {
+   "mode": 3,
+   "head_deg": 13.21,
+   "camAz_deg": -176.87,
+   "diff_deg": 169.92,
+   "err_vs_expected_deg": 0.0,
+   "fov": 55,
+   "screenshot": "t5-2-chase-settle.png"
+  },
+  "straight_drive": {
+   "frames_moving_sample": 8,
+   "max_err_vs_expected_deg": 11.078,
+   "head_range_deg": [
+    -13.8,
+    1.32
+   ],
+   "screenshot": "t5-3-straight.png"
+  },
+  "turns": {
+   "turn_A": {
+    "key": "a",
+    "reached_42deg": true,
+    "heading_change_deg": 43.97,
+    "transient_max_err_deg": 13.054,
+    "settled_diff_deg": 169.814,
+    "settled_err_vs_expected_deg": 0.105,
+    "settled_head_deg": -147.6,
+    "screenshot": "t5-4-turn_A.png"
+   },
+   "turn_D": {
+    "key": "d",
+    "reached_42deg": true,
+    "heading_change_deg": 43.9,
+    "transient_max_err_deg": 11.925,
+    "settled_diff_deg": 169.911,
+    "settled_err_vs_expected_deg": 0.008,
+    "settled_head_deg": -103.43,
+    "screenshot": "t5-4-turn_D.png"
+   }
+  },
+  "round_trip": {
+   "back_default": {
+    "mode": 1,
+    "fov": 25,
+    "diff_deg": 148.43
+   },
+   "return_chase": {
+    "mode": 3,
+    "diff_deg": 169.92,
+    "err_vs_expected_deg": 0.0
+   }
+  }
+ },
+ "integrity": {
+  "samples": 399,
+  "quat_norm_min": 1.0,
+  "quat_norm_max": 1.0,
+  "chase_quat_norm_min": 1.0,
+  "chase_quat_norm_max": 1.0,
+  "nonfinite_samples": 0,
+  "max_adjacent_cam_step_m": 5.312,
+  "console_errors": 0,
+  "console_error_samples": [],
+  "pageerrors": 0,
+  "pageerror_samples": []
+ }
+}

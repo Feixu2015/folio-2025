@@ -1,0 +1,74 @@
+{
+ "touch": {
+  "touch": {
+   "button_text": "Camera",
+   "button_display": "flex",
+   "button_visible": true,
+   "container_display": "block",
+   "html_class": "is-started is-server-offline is-gamepad-default input-filter-wandering is-mode-touch",
+   "input_mode": 3,
+   "phrase": "Tap Camera",
+   "control_tables": {
+    "mouse-keyboard": [
+     "WASD or ARROWS = Move around",
+     "SHIFT = Boost",
+     "CTRL LEFT or B = Brake",
+     "SPACE = Jump",
+     "ENTER = Interact",
+     "M = Map",
+     "L = Mute",
+     "T = Post a whisper",
+     "R = Respawn",
+     "NUM KEYS/NUM PAD = Activate hydraulics",
+     "LEFT CLICK (DRAG) = Move camera",
+     "V = Change camera",
+     "H = Honk"
+    ],
+    "touch": [
+     "One finger = Move the car",
+     "Two fingers = Move camera / zoom",
+     "Tap (on the car) = Jump",
+     "Camera button = Change camera"
+    ],
+    "gamepad": [
+     "B = Boost",
+     "Y = Jump",
+     "X = Brake",
+     "A = Interact / Exit",
+     "LT L2 = Accelerate",
+     "RT R2 = Backward accelerate",
+     "LB / RB L1 / R1 = Hydraulics",
+     "Joystick Left = Turn wheels",
+     "Joystick Left (press) = Honk",
+     "Joystick Right = Move camera",
+     "Joystick Right (press) = Zoom in/out",
+     "Select = Reset",
+     "L3 (hold) = Change camera",
+     "Start = Pause"
+    ]
+   }
+  },
+  "gamepad_phrase": "Hold L3",
+  "keyboard_phrase": "Press V"
+ },
+ "notifications": [
+  {
+   "t": 1798792133.86,
+   "id": "viewToggleGuide",
+   "text": "Camera Press V to switch views",
+   "opacity": "1"
+  },
+  {
+   "t": 1798792173.32,
+   "id": "viewToggleGuide",
+   "text": "Camera Press V to switch views",
+   "opacity": "1"
+  },
+  {
+   "t": 1798792428.53,
+   "id": "defaultView",
+   "text": "Far view Press V to switch views",
+   "opacity": "1"
+  }
+ ]
+}

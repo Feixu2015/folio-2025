@@ -1,0 +1,71 @@
+{
+  "A_chase": {
+    "mode": 1,
+    "userMode": null,
+    "transition": {
+      "active": false,
+      "t": 0
+    },
+    "filters": [
+      "wandering"
+    ],
+    "menuState": 3,
+    "camPos": [
+      56.498,
+      16.309,
+      54.794
+    ],
+    "camFov": 25,
+    "camNear": 0.1,
+    "vehiclePos": [
+      39.529,
+      0.968,
+      37.825
+    ],
+    "vehicleQuat": [
+      0,
+      -0.115,
+      -0.0,
+      0.9934
+    ],
+    "hints": [
+      "Camera view\nPress V to switch between the chase and cockpit cameras",
+      "Camera view\nPress V to switch between the chase and cockpit cameras"
+    ]
+  },
+  "B_cockpit": {
+    "mode": 3,
+    "userMode": 3,
+    "transition": {
+      "active": false,
+      "t": 1.030363636363644
+    },
+    "filters": [
+      "wandering"
+    ],
+    "menuState": 3,
+    "camPos": [
+      39.091,
+      1.872,
+      37.722
+    ],
+    "camFov": 75,
+    "camNear": 0.05,
+    "vehiclePos": [
+      39.529,
+      0.972,
+      37.825
+    ],
+    "vehicleQuat": [
+      0,
+      -0.115,
+      -0.0,
+      0.9934
+    ],
+    "hints": [
+      "Camera view\nPress V to switch between the chase and cockpit cameras",
+      "Camera view\nPress V to switch between the chase and cockpit cameras"
+    ]
+  },
+  "console_errors": []
+}

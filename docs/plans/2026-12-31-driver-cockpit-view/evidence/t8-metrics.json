@@ -1,0 +1,155 @@
+{
+  "default_before": {
+    "mode": 1,
+    "fov": 25,
+    "near": 0.1,
+    "m5": 4.510708503662058,
+    "driverFov": 75,
+    "driverNear": 0.05
+  },
+  "guide": {
+    "shown": true,
+    "text": "Camera view\nPress V to switch between the chase and cockpit cameras"
+  },
+  "hint_keyboard": {
+    "text": "Cockpit view\nPress V to go back to the chase camera",
+    "active": true,
+    "mode": 3
+  },
+  "nav_hit_test": {
+    "rect": {
+      "x": 756,
+      "y": 16,
+      "w": 50,
+      "h": 44
+    },
+    "cx": 781,
+    "cy": 38,
+    "hitTag": "DIV",
+    "hitClass": "button-inner",
+    "hitData": "controls"
+  },
+  "bvc04_click_result": {
+    "current": "controls",
+    "controlsVisible": true
+  },
+  "transition_samples_tail": [
+    {
+      "active": false,
+      "t": 1.0304242424242684,
+      "fov": 75,
+      "near": 0.05,
+      "m5": 1.3032253728412058,
+      "mode": 3
+    }
+  ],
+  "transition_frame_count": 1,
+  "return_samples_tail": [
+    {
+      "active": true,
+      "t": 0.9998181818181961,
+      "fov": 25.000000001202107,
+      "near": 0.0999999999987979,
+      "m5": 4.510708503438125,
+      "mode": 1
+    },
+    {
+      "active": true,
+      "t": 0.9998181818181961,
+      "fov": 25.000000001202107,
+      "near": 0.0999999999987979,
+      "m5": 4.510708503438125,
+      "mode": 1
+    },
+    {
+      "active": true,
+      "t": 0.9998181818181961,
+      "fov": 25.000000001202107,
+      "near": 0.0999999999987979,
+      "m5": 4.510708503438125,
+      "mode": 1
+    },
+    {
+      "active": true,
+      "t": 0.9998181818181961,
+      "fov": 25.000000001202107,
+      "near": 0.0999999999987979,
+      "m5": 4.510708503438125,
+      "mode": 1
+    },
+    {
+      "active": true,
+      "t": 0.9998181818181961,
+      "fov": 25.000000001202107,
+      "near": 0.0999999999987979,
+      "m5": 4.510708503438125,
+      "mode": 1
+    },
+    {
+      "active": false,
+      "t": 1.0604242424242567,
+      "fov": 25,
+      "near": 0.1,
+      "m5": 4.510708503662058,
+      "mode": 1
+    }
+  ],
+  "default_after": {
+    "active": false,
+    "t": 1.0604242424242567,
+    "fov": 25,
+    "near": 0.1,
+    "m5": 4.510708503662058,
+    "mode": 1
+  },
+  "viewTogglePhrase": {
+    "mouse-keyboard": "Press V",
+    "gamepad": "Hold L3",
+    "touch": "Tap the Camera button"
+  },
+  "touch_button": {
+    "visibleClass": true,
+    "display": "flex",
+    "fontSize": "40px",
+    "background": "radial-gradient(at 0% 0%, rgba(37, 31, 43, 0.94), rgba(29, 23, 33, 0.94))",
+    "border": "1px solid rgba(255, 255, 255, 0.8)",
+    "borderRadius": "8px",
+    "color": "rgb(255, 255, 255)",
+    "rect": {
+      "x": 575.5,
+      "y": 608,
+      "w": 129,
+      "h": 80
+    }
+  },
+  "hint_touch": {
+    "phrase": "Tap the Camera button",
+    "text": "Cockpit view\nTap the Camera button to go back to the chase camera"
+  },
+  "hint_gamepad": {
+    "phrase": "Hold L3",
+    "text": "Cockpit view\nHold L3 to go back to the chase camera"
+  },
+  "l3_logic": {
+    "afterShortPress": {
+      "mode": 1,
+      "toggled": false
+    },
+    "afterLongPress": {
+      "mode": 3,
+      "toggled": true
+    },
+    "afterExtraHold": {
+      "mode": 3
+    },
+    "afterRelease": {
+      "l3Time": 0,
+      "l3Fired": false
+    },
+    "oldComboMethodGone": true,
+    "honkBindsL3": true,
+    "respawnBindsSelect": true,
+    "interactBindsCross": true
+  },
+  "console_errors": []
+}
