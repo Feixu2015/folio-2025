@@ -71,15 +71,6 @@ export class VehicleSpoiler
         this.buildGtWing()
         this.buildRallyWing()
 
-        // Keep the ducktail in sync with the active paint reward.
-        this.rewardCallback = () =>
-        {
-            if(this.ducktailMesh)
-                this.ducktailMesh.material = this.getBodyPaintedMaterial()
-        }
-        this.game.achievements.events.on('rewardActiveChange', this.rewardCallback)
-        this.rewardCallback()
-
         // Persisted on the game so a Konami model swap keeps the selection.
         const stored = Number.parseInt(this.game.spoilerVariant, 10)
         const initial = Number.isInteger(stored) && stored >= 0 && stored < SPOILER_VARIANTS.length
@@ -125,6 +116,15 @@ export class VehicleSpoiler
     getBodyPaintedMaterial()
     {
         return this.parts.bodyPainted?.material ?? this.darkMaterial
+    }
+
+    // Push the body paint onto the ducktail only; the dark wing surfaces keep
+    // their own material. Called by VisualVehicle when the active paint changes
+    // so the ducktail never lags a frame behind the body shell.
+    setBodyPaint(material)
+    {
+        if(this.ducktailMesh && material)
+            this.ducktailMesh.material = material
     }
 
     makeMesh(geometry, material)
@@ -273,13 +273,6 @@ export class VehicleSpoiler
 
     destroy()
     {
-        // Unbind the reward callback owned by this instance.
-        if(this.rewardCallback)
-        {
-            this.game.achievements.events.off('rewardActiveChange', this.rewardCallback)
-            this.rewardCallback = null
-        }
-
         if(this.debugBinding && typeof this.debugBinding.dispose === 'function')
             this.debugBinding.dispose()
 

@@ -18,7 +18,6 @@ export class VisualVehicle
         this.model = model
 
         this.setParts()
-        this.setSpoiler()
         this.setMainGroundTrack()
         this.setWheels()
         this.setBlinkers()
@@ -28,6 +27,9 @@ export class VisualVehicle
         this.setBoostAnimation()
         this.setScreenPosition()
         this.setPaints()
+        // Spoiler is created after paints so its ducktail starts from the
+        // already-applied body paint (and later receives every paint push).
+        this.setSpoiler()
 
         this.tickCallback = () =>
         {
@@ -168,6 +170,10 @@ export class VisualVehicle
         this.game.inputs.events.on('spoilerToggle', this.spoilerToggleCallback)
 
         this.spoiler = new VehicleSpoiler(this.game, this.parts.chassis, this.parts)
+
+        // Sync the ducktail with the paint that setPaints() already applied.
+        if(this.parts.bodyPainted?.material)
+            this.spoiler.setBodyPaint(this.parts.bodyPainted.material)
     }
 
     setPaints()
@@ -273,6 +279,10 @@ export class VisualVehicle
                 return false
 
             this.parts.bodyPainted.material = material
+
+            // Push the same instance to the ducktail so it changes in the
+            // same dispatch instead of lagging one event behind.
+            this.spoiler?.setBodyPaint(material)
 
             for(const wheel of this.wheels.items)
             {

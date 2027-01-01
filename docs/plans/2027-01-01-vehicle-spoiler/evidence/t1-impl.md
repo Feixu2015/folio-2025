@@ -145,3 +145,33 @@ roofY   = max.y
 偏离：连续第二次真实 Konami 换车会命中 `ResourcesLoader` 缓存冲突——`Game.js` 初始以 `vehicle/default.glb?cb=1` 加载默认车，而 `KonamiCode` 第二次激活恰好请求同一 URL，缓存返回的是已被首个 `VisualVehicle` 取走 chassis 的旧场景，导致换车失败（这是既有测试环境坑，与本次修复无关，也正是 T2 第二次换车超时的原因）。实测时在换车前删除该缓存键即可让真实按键换车正常完成。
 
 命令与结果：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。证据截图：`evidence/t-fix-listeners.png`。
+
+### 7. 鸭尾换色滞后根因修复（2027-01-01，材质同步时序）
+
+针对本节第 5 条记录的既有缺陷「涂装奖励触发时鸭尾材质滞后一拍」做根因清理，只改材质同步路径，不动业务数值、相机与依赖。
+
+**根因**：`VehicleSpoiler` 曾自行监听 `game.achievements.events.on('rewardActiveChange')` 并读取 `parts.bodyPainted.material`；该监听注册早于 `VisualVehicle.setPaints()` 的同事件回调，同一事件派发中尾翼先执行、读到旧车身材质，于是每次换色鸭尾都落后一次。
+
+**改动内容**：
+
+- `VehicleSpoiler.js`：删除构造函数里的 `rewardCallback` 及其 `on('rewardActiveChange')` 注册与立即调用；新增 `setBodyPaint(material)`，把传入材质只赋给鸭尾网格（深色翼面不受影响）；`destroy()` 中移除已无来源的奖励解绑残留。
+- `VisualVehicle.js`：constructor 把 `setSpoiler()` 调整到 `setPaints()` 之后执行；`setSpoiler()` 内创建尾翼后用当前 `parts.bodyPainted.material` 调 `setBodyPaint()` 初始化鸭尾；`setPaints().changeTo(name)` 在 `this.parts.bodyPainted.material = material` 之后调用 `this.spoiler?.setBodyPaint(material)`，由车身统一推送同一材质实例。
+
+**换色同步实测（Playwright / Chromium + SwiftShader，真实成就接口路径）**：先把 `globalProgress.achievedCount` 提到 `totalCount` 并 `rewards.update()` 解锁，再走 `rewards.set(name)`（与奖励点击同一 dispatch 路径）依次切白、黑。每次在**同一 JS 任务内**与**下一帧（双 rAF）**各读一次 `parts.bodyPainted.material.uuid` 与 `spoiler.ducktailMesh.material.uuid`：
+
+| 时机 | 车身材质 uuid | 鸭尾材质 uuid | 同一实例 |
+|---|---|---|---|
+| 初始（red） | `1ad99498-3015-487b-b83d-705f3510063e` | `1ad99498-3015-487b-b83d-705f3510063e` | 是 |
+| 切 white（同 tick） | `8714a7a8-1671-40ee-803d-6386a9f12abd` | `8714a7a8-1671-40ee-803d-6386a9f12abd` | 是 |
+| 切 white（下一帧） | `8714a7a8-1671-40ee-803d-6386a9f12abd` | `8714a7a8-1671-40ee-803d-6386a9f12abd` | 是 |
+| 切 black（同 tick） | `edd559cc-9a18-4f3c-ba06-f0cdc21e5790` | `edd559cc-9a18-4f3c-ba06-f0cdc21e5790` | 是 |
+| 切 black（下一帧） | `edd559cc-9a18-4f3c-ba06-f0cdc21e5790` | `edd559cc-9a18-4f3c-ba06-f0cdc21e5790` | 是 |
+
+三次快照的材质实例两两不同，说明确实发生了真实换色；每次变化后鸭尾与车身在同一次派发内即为同一实例，不再滞后。
+
+**Konami 换车复核**：换车前 `rewardActiveChange` 监听总数 **1**（仅车身涂装回调）、scene 内 `vehicleSpoiler` 根节点 **1**、`spoilerToggle` 监听 **1**；真实按键 Konami（↑↑↓↓←→←→B A）换车后三者仍为 **1 / 1 / 1**，`game.spoilerVariant` 保持 1，换车后鸭尾与车身材质仍同一实例（新 `VisualVehicle` 在 `setSpoiler()` 内用当前车身材质初始化鸭尾）。全程无 `pageerror`。
+
+**偏离说明（与任务书预期值）**：任务书写「`rewardActiveChange` 监听总数保持 2（车身涂装 1；尾翼不应再挂监听）」，二者口径自相矛盾——尾翼不再挂监听后，健康基线必然由 2 降为 **1**。实测初始 1、Konami 后 1，验证的不变量是「不随换车增长」；若按字面要求保持 2，则必须保留尾翼监听，与「少一处事件源」的修法冲突。本修复按后者执行，实测基线为 1。
+
+**命令与结果**：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。环境：`VITE_GAME_PUBLIC=1 npm run dev -- --open false --port 5194`，页面 `http://127.0.0.1:5194/#skip`，Chromium `--enable-unsafe-swiftshader --use-angle=swiftshader --no-sandbox`。证据截图：`evidence/t-fix2-paint-sync.png`（换黑色后的车尾追拍，截图会话内 `body === duck` uuid 亦相等）。
+
