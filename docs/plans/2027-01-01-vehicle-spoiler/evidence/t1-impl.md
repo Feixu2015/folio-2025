@@ -102,3 +102,46 @@ roofY   = max.y
 ## 八、结论
 
 四款尾翼（含「无」态）已实现并可循环切换，视觉与原车比例协调、贴车不悬空不穿模；纯计算逻辑有单测覆盖；测试与构建全绿；浏览器实拍取证完成；Konami 换车不重复叠加、选择保持。遗留风险：切换键偏离任务书（T→Y，原因见偏离说明第 1 条），需主会话/需求人确认是否接受。
+
+## 九、后续修复（2027-01-01，清理独立验收问题）
+
+针对 T2 独立验收的 P2-1（既有缺陷：涂装奖励监听未解绑）与 P3-2（尾翼材质释放不完整）做一次根因清理，只动销毁/解绑路径，不改业务行为与数值。
+
+### 1. 改动内容
+
+`VisualVehicle.setPaints()` 原先把内联箭头函数直接注册到 `achievements.events` 的 `rewardActiveChange`，`destroy()` 无对应解绑。现把回调保存为实例引用 `this.paints.rewardCallback`，注册该引用；`destroy()` 中先判断 `this.paints && this.paints.rewardCallback` 再 `off` 并置空。注册时机、回调体与换色逻辑完全不变。
+
+`VehicleSpoiler.destroy()` 加固自建资源释放：构建鸭尾时给网格打 `userData.sharedMaterial = true`；`destroy()` 用 `sharedMaterials` 集合（取自 `parts.bodyPainted.material`）叠加 `userData` 标记双重排除共享材质，只释放未被共享的材质（`darkMaterial`）；几何体与材质各自用 Set 去重后 `dispose()`，随后移除根节点、解绑奖励事件。
+
+### 2. 监听数实测（Playwright / Chromium + SwiftShader）
+
+读取 `game.achievements.events.callbacks['rewardActiveChange']` 各 order 的回调数量。`rewardActiveChange` 共有两个来源：尾翼自身的换色回调（`VehicleSpoiler`）与车身涂装回调（`VisualVehicle`），故健康基线为 2。
+
+| 时机 | rewardActiveChange 监听数 | spoilerToggle 监听数 |
+|---|---|---|
+| 修复前初始 | 2 | 1 |
+| 修复前 Konami 换车 1 次（T2 实测） | **3**（净增 1，多出旧车涂装回调） | 1 |
+| 修复后初始 | 2 | 1 |
+| 修复后连续换车 3 次 | **2 / 2 / 2**（不增长） | 1 / 1 / 1 |
+
+修复后三次换车均使用真实按键触发 Konami（↑↑↓↓←→←→B A）。超时/无 `pageerror`。
+
+### 3. 尾翼资源释放实测
+
+在换车前给旧尾翼的 `darkMaterial` 与 `parts.bodyPainted.material` 的 `dispose` 计数，换车后读取：`darkMaterial` 被释放 1 次，`bodyPainted` 材质被释放 **0** 次（其 uuid 换车前后一致，仍由车模型持有）。同时确认鸭尾网格材质与 `bodyPainted.material` 为同一实例（`isBodyPaint` 语义保持）。
+
+### 4. 涂装联动复核
+
+换车后手动触发 `rewardActiveChange` 两次（白→黑）：`paints.changeTo` 实际被调用 2 次，`parts.bodyPainted.material` 两次都随之改变，无报错——换色行为未被清理改动破坏。
+
+### 5. 新发现（既有行为，本次未改）
+
+触发涂装奖励时，鸭尾材质会**滞后一拍**才跟上车身：连续触发 white→black→orange→flames，每次快照都是「鸭尾 = 上一次的车身材质」。原因是 `VehicleSpoiler.rewardCallback` 注册早于 `VisualVehicle` 的涂装回调，同一事件里尾翼先读到旧车身材质。此为既有注册顺序导致的行为，非本次引入；因红线要求「不动业务行为」，本任务未修，建议单开条目处理（例如让尾翼回调按 `reward.name` 取 `paints.choices`，而不是读当前车身材质）。
+
+### 6. 验证环境与偏离
+
+环境同 T2：`VITE_GAME_PUBLIC=1 npm run dev -- --open false --port 5193`，解释器 `~/.meituan-catpaw/runtimes/python/versions/3.12.13/bin/python3`，Chromium 参数 `--enable-unsafe-swiftshader --use-angle=swiftshader --no-sandbox`，页面 `http://127.0.0.1:5193/#skip`。
+
+偏离：连续第二次真实 Konami 换车会命中 `ResourcesLoader` 缓存冲突——`Game.js` 初始以 `vehicle/default.glb?cb=1` 加载默认车，而 `KonamiCode` 第二次激活恰好请求同一 URL，缓存返回的是已被首个 `VisualVehicle` 取走 chassis 的旧场景，导致换车失败（这是既有测试环境坑，与本次修复无关，也正是 T2 第二次换车超时的原因）。实测时在换车前删除该缓存键即可让真实按键换车正常完成。
+
+命令与结果：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。证据截图：`evidence/t-fix-listeners.png`。

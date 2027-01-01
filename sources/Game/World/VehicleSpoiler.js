@@ -149,6 +149,9 @@ export class VehicleSpoiler
 
         const geometry = createWingGeometry(chord, thickness, span)
         this.ducktailMesh = this.makeMesh(geometry, this.getBodyPaintedMaterial())
+        // This material is shared with the body shell and must never be
+        // disposed by destroy() (see the shared-material handling there).
+        this.ducktailMesh.userData.sharedMaterial = true
         this.ducktailMesh.position.set(rearX + chord / 2, deckY + thickness / 2, 0)
         this.ducktailMesh.rotation.z = THREE.MathUtils.degToRad(8)
         this.groups[1].add(this.ducktailMesh)
@@ -270,30 +273,47 @@ export class VehicleSpoiler
 
     destroy()
     {
-        this.game.achievements.events.off('rewardActiveChange', this.rewardCallback)
+        // Unbind the reward callback owned by this instance.
+        if(this.rewardCallback)
+        {
+            this.game.achievements.events.off('rewardActiveChange', this.rewardCallback)
+            this.rewardCallback = null
+        }
 
         if(this.debugBinding && typeof this.debugBinding.dispose === 'function')
             this.debugBinding.dispose()
 
-        this.root.removeFromParent()
+        // The ducktail reuses the body-painted material, which belongs to the
+        // vehicle model and is disposed with it; never dispose it here. It is
+        // marked at build time so this also holds when parts.bodyPainted is
+        // missing and getBodyPaintedMaterial() fell back to darkMaterial.
+        const sharedMaterials = new Set()
+        if(this.parts?.bodyPainted?.material)
+            sharedMaterials.add(this.parts.bodyPainted.material)
 
-        const paintedMaterial = this.parts.bodyPainted?.material
-        const disposed = new Set()
+        const disposedGeometries = new Set()
+        const disposedMaterials = new Set()
 
         this.root.traverse((child) =>
         {
             if(!child.isMesh)
                 return
 
-            child.geometry?.dispose()
+            if(child.geometry && !disposedGeometries.has(child.geometry))
+            {
+                disposedGeometries.add(child.geometry)
+                child.geometry.dispose?.()
+            }
 
             const material = child.material
-            if(material && material !== paintedMaterial && !disposed.has(material))
-            {
-                disposed.add(material)
-                material.dispose?.()
-            }
+            if(!material || child.userData.sharedMaterial || sharedMaterials.has(material) || disposedMaterials.has(material))
+                return
+
+            disposedMaterials.add(material)
+            material.dispose?.()
         })
+
+        this.root.removeFromParent()
 
         this.groups = []
         this.ducktailMesh = null

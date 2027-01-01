@@ -40,6 +40,14 @@ export class VisualVehicle
     {
         this.game.ticker.events.off('tick', this.tickCallback)
 
+        // Unbind the paint reward callback so a model swap (e.g. Konami code)
+        // does not leak one listener per previous vehicle.
+        if(this.paints && this.paints.rewardCallback)
+        {
+            this.game.achievements.events.off('rewardActiveChange', this.paints.rewardCallback)
+            this.paints.rewardCallback = null
+        }
+
         if(this.spoiler)
         {
             this.spoiler.destroy()
@@ -276,10 +284,12 @@ export class VisualVehicle
         // From achievemnts
         this.paints.changeTo(this.game.achievements.rewards.current.name)
 
-        this.game.achievements.events.on('rewardActiveChange', (reward) =>
+        this.paints.rewardCallback = (reward) =>
         {
             this.paints.changeTo(reward.name)
-        })
+        }
+
+        this.game.achievements.events.on('rewardActiveChange', this.paints.rewardCallback)
     }
 
     setMainGroundTrack()
