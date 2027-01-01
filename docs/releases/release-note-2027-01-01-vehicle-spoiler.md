@@ -68,3 +68,17 @@ npm run build                # 生产构建
 - **连续第二次 Konami 换车受既存缓存影响**：上游 `ResourcesLoader` 对同一模型地址的缓存会让第二次连续触发换车失败（需先清掉该缓存键才能完成），这是既有测试环境行为，本次未改。
 - **复古车证据只有一张定妆照**：复古车 + GT 尾翼的实拍只有一张，未覆盖其余三款与换色场景。
 - **画质结论基于软件渲染截图**：验收在无硬件 GPU 的软件渲染下进行，软阴影与锯齿表现可能与真机 GPU 略有差异。
+
+## 远端核验
+
+- 核验时间：2027-01-01（推送完成后，由独立验收/发布方执行）。
+- 核验方式：删除旧目录后全新浅克隆 `git clone --depth 5 https://github.com/Feixu2015/folio-2025.git /tmp/folio-spoiler-verify`（深度取 5 是为了覆盖本次四个提交及其基线，仍属浅克隆）。
+- **远端 HEAD**：`78d598c83a8dd9558b46fdd4ef6ad368831d68f1`，与本地 HEAD、`git ls-remote origin main` 三者完全一致。
+- **提交链**（`git log --oneline -5`）：`78d598c`（本文档）→ `5055b1d`（fix 换色同步）→ `2828254`（fix 监听清理）→ `e960898`（feat 尾翼）→ `a53346e`（基线），父链正确、快进推进，无强推痕迹。
+- **变更规模**（`git diff --stat a53346e..HEAD`）：19 个文件，+969 / −2；其中新增 18 个（含 3 个源码/测试文件、任务书与证据文档、11 张证据 png、本发布说明），修改 1 个（`sources/Game/World/VisualVehicle.js`）。改动范围与尾翼功能相符。
+- **关键文件均在**：`sources/Game/World/VehicleSpoiler.js`（315 行）、`sources/Game/utilities/vehicleSpoilerMath.js`（46 行）、`tests/vehicle-spoiler.test.mjs`（122 行）、`docs/releases/release-note-2027-01-01-vehicle-spoiler.md`（70 行 + 本节）。
+- **安全检查**：提交树中无 `.env`、无 `dist/`、无 `node_modules/`（仅上游模板 `.env.example`）；对本发布说明、尾翼源码与测试做敏感词扫描 0 命中。
+- **图片口径**：全仓 png 共 425 张，均为上游游戏素材（`resources/`、`static/`）；`docs/` 下 png 共 11 张，全部位于本任务 evidence 目录，属有意强制入库的交付证据。对照 t2-verify 对首个提交的口径「提交内 png 仅 9 张」，当前 HEAD 为 11 张，多出的 2 张是后续两个修复提交的取证图（`t-fix-listeners.png`、`t-fix2-paint-sync.png`），符合预期。
+- **结论：PASS，未发现差异。**
+
+> 说明：本节由核验方在推送后追加，按发布红线未再单独提交或推送；远端 `78d598c` 的正文为本节之前的内容。
