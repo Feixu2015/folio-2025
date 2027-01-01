@@ -1,0 +1,104 @@
+# T1 实现记录：车辆尾翼多款可切换
+
+- 日期：2027-01-01
+- 工作区：`/Volumes/Lexar1T/AI/games/folio-2025-driver-view-2026-12-31`
+- 任务书：`docs/plans/2027-01-01-vehicle-spoiler/task-book.md`
+- 状态：完成（本地提交，未推送）
+
+## 一、改动文件清单
+
+| 文件 | 性质 | 说明 |
+|---|---|---|
+| `sources/Game/utilities/vehicleSpoilerMath.js` | 新增 | 纯函数：`SPOILER_VARIANTS`、`nextVariantIndex()`、`computeMount()`。不依赖 three / Game，供浏览器与 Node 测试共用 |
+| `sources/Game/World/VehicleSpoiler.js` | 新增 | 尾翼视觉模块：测车身包围盒、构建 4 态网格组、订阅涂装奖励、调试面板、通知、销毁清理；并 re-export 上述纯函数 |
+| `sources/Game/World/VisualVehicle.js` | 修改 | constructor 中 `setParts()` 后调用 `this.setSpoiler()`；新增 `setSpoiler()`（注册动作 + 实例化尾翼）；`destroy()` 中销毁尾翼并解绑监听 |
+| `tests/vehicle-spoiler.test.mjs` | 新增 | 变体表顺序/数量、正反向循环、default/oldSchool 尺寸与比例、clamp 边界，共 7 条 |
+| `docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png` | 新增 | 实拍证据（默认机位 4 张 + 车尾追拍 4 张 + oldSchool GT 1 张） |
+
+`VehicleSpoiler.js` 通过 `export { ... } from '../utilities/vehicleSpoilerMath.js'` 对外导出任务书要求的三个符号；测试直接导入 math 模块（原因见「偏离说明」第 3 条）。
+
+## 二、安装公式实测值
+
+测量方法：运行时在浏览器内遍历 `parts.chassis` 子网格顶点，变换到 chassis 局部坐标后取并集（排除 `wheel/antenna/cell/energy/light/blinker/stopLights/headlights/backLights` 前缀部件）。该结果与离线解析 glb 节点层级所得一致。
+
+公式（任务书 §2.2）：
+
+```
+length  = max.x - min.x
+height  = max.y - min.y
+width   = max.z - min.z
+rearX   = min.x + 0.06 * length
+deckY   = max.y - 0.28 * height
+halfSpan= clamp(0.42 * width, 0.55, 0.85)
+roofY   = max.y
+```
+
+| 车型 | body box min (x,y,z) | body box max (x,y,z) | rearX | deckY | halfSpan | roofY |
+|---|---|---|---|---|---|---|
+| default | (-1.399, -0.604, -0.943) | (1.592, 0.720, 0.943) | **-1.220** | **0.349** | **0.793** | 0.720 |
+| oldSchool | (-1.771, -0.486, -0.948) | (1.488, 1.006, 0.948) | **-1.576** | **0.588** | **0.796** | 1.006 |
+
+两车 halfSpan 均落在 clamp 区间内（未触发边界），oldSchool 的 rearX/deckY 与任务书对 default 的量级预期一致。
+
+## 三、各款最终尺寸
+
+坐标系：chassis 局部，+X 朝前、+Y 向上、Z 车宽方向。展长以 actual halfSpan 计算。
+
+| 款 | 构成 | 弦长(X) | 厚(Y) | 展长(Z) | 安装 | 姿态 |
+|---|---|---|---|---|---|---|
+| 0 No spoiler | 空组 | — | — | — | — | — |
+| 1 Ducktail | 翼型截面挤出板，车身同色材质 | 0.26 | 0.05 | default 1.268 / oldSchool 1.274 | 后缘对齐 rearX，贴 deckY | 上仰 8° |
+| 2 GT wing | 双立柱 0.34 高 + 翼面 | 0.34 | 0.05 | default 1.585 / oldSchool 1.593 | 翼面中心 y = deckY + 0.34，x = rearX + 0.12；立柱 z = ±0.55·halfSpan | 前倾 −10° |
+| 3 Rally wing | 双立柱 0.50 高 + 大翼面 + 两端端板 | 0.40 | 0.05 | default 1.680 / oldSchool 1.688 | 翼面中心 y = deckY + 0.50，x = rearX + 0.14；立柱 z = ±0.62·halfSpan；端板 0.34×0.12×0.025 立于两端 | 前倾 −14° |
+
+所有网格 `castShadow/receiveShadow = true`，`shadowSide = BackSide`。深色件统一使用 `MeshDefaultMaterial({ colorNode: color(0x1b1b1f) })`；Ducktail 直接使用 `parts.bodyPainted.material`，并订阅 `achievements.rewardActiveChange` 跟随涂装奖励换色。
+
+## 四、调参记录
+
+首轮严格按任务书 §2.2 尺寸实现（鸭尾弦长 0.30 / 厚 0.06 / 展长系数 0.94，方盒压扁），车尾追拍实拍发现：鸭尾过宽（展长 1.49 > 车宽比例感官）、过厚，且平插在尾门中部，视觉上像一块搁板/桌面，尾灯组被大面积遮挡，不合格。
+
+调整（仅鸭尾，GT/Rally 保持任务书尺寸）：
+
+1. 弦长 0.30 → 0.26，厚 0.06 → 0.05，展长系数 0.94 → 0.80（展长 ≈ 1.27，收进喷漆尾门内）；
+2. 截面由方盒改为与其他两款一致的翼型挤出（圆前缘、尖后缘），更贴合「微弯薄板」语义；
+3. 保留 8° 上仰与「后缘对齐 rearX、贴 deckY」的安装规则。
+
+复拍后鸭尾呈贴合尾门斜坡的薄唇，不再遮挡灯光主体，四款均完整可见、贴车不悬空。
+
+## 五、偏离与处理
+
+1. **切换键由 T 改为 Y。** 任务书原定 `Keyboard.KeyT`，但代码库中 `sources/Game/World/Whispers.js` 已将 `KeyT` 绑定为「打开 Whisper 菜单」（action `whisper`）。实测按 T 会先打开 Whisper 菜单并抢走键盘焦点，后续按键全部进入输入框，尾翼无法继续切换。为不改动既有功能，改用未占用的 `Keyboard.KeyY`（已确认全库无 `Keyboard.KeyY` 绑定）。动作名仍为 `spoilerToggle`，分类仍为 `wandering` / `racing`，通知与调试面板不变。
+2. **鸭尾尺寸相对任务书 §2.2 有微调**（见「调参记录」），GT/Rally 尺寸未动；纯函数 `computeMount` 与公式常数完全按任务书实现，未改。
+3. **新增 `sources/Game/utilities/vehicleSpoilerMath.js`。** `VehicleSpoiler.js` 顶部若直接 import `MeshDefaultMaterial` 会经 `Game.js` 拉起整包浏览器依赖，Node 测试无法加载（`seedrandom` ESM 命名导出在 Node 下直接报错）。因此把纯函数拆到无依赖模块，再由 `VehicleSpoiler.js` re-export；测试导入该模块。`npm test` 因此无需任何 mock。
+4. **证据截图强制入库。** `.gitignore` 含 `docs/**/evidence/**/*.png`（过程截图不入库）。本次 9 张 png 是有意保留的交付证据，提交时使用 `git add -f docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png`。
+5. **`git add` 清单外补充了 `sources/Game/utilities/vehicleSpoilerMath.js`**：任务书给定的 add 命令未包含该文件，但它是 `VehicleSpoiler.js` 与测试的共同依赖，必须一并提交，否则提交内容不可运行。
+
+## 六、验证结果
+
+- `npm test`：**50 passed / 0 failed**（既有 43 条 + 新增 7 条，未删改既有测试）。
+- `npm run build`：**成功**（仅有既存的 chunk 体积 / eval 警告，无错误）。
+- Playwright（Chromium + SwiftShader，`--enable-unsafe-swiftshader --use-angle=swiftshader --no-sandbox`）：
+  - 页面无 `pageerror`；`vehicleSpoiler` 调试文件夹与 `variant` 下拉存在且可写；
+  - 按 Y 循环 1→2→3→0 生效，通知与游戏级 `game.spoilerVariant` 同步；
+  - Konami 序列切到 oldSchool 后：尾翼选择保持（实测保留 GT=2），`chassis` 下仅一个 `vehicleSpoiler` 节点（旧实例已销毁，无叠加）；mount 自动切换为 oldSchool 值。
+
+## 七、截图清单
+
+车尾追拍机位（任务要求）：
+
+- `evidence/t1-variant-0.png`（无尾翼）
+- `evidence/t1-variant-1.png`（Ducktail）
+- `evidence/t1-variant-2.png`（GT wing）
+- `evidence/t1-variant-3.png`（Rally wing）
+- `evidence/t1-old-school-gt.png`（oldSchool + GT wing）
+
+默认机位补充（任务书成功标准第 5 条）：
+
+- `evidence/t1-default-variant-0.png`
+- `evidence/t1-default-variant-1.png`
+- `evidence/t1-default-variant-2.png`
+- `evidence/t1-default-variant-3.png`
+
+## 八、结论
+
+四款尾翼（含「无」态）已实现并可循环切换，视觉与原车比例协调、贴车不悬空不穿模；纯计算逻辑有单测覆盖；测试与构建全绿；浏览器实拍取证完成；Konami 换车不重复叠加、选择保持。遗留风险：切换键偏离任务书（T→Y，原因见偏离说明第 1 条），需主会话/需求人确认是否接受。

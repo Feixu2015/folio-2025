@@ -7,6 +7,7 @@ import { cameraPosition, color, Fn, min, mix, normalWorld, positionViewDirection
 import { clamp } from 'three/src/math/MathUtils.js'
 import gsap from 'gsap'
 import { MeshDefaultMaterial } from '../Materials/MeshDefaultMaterial.js'
+import { VehicleSpoiler } from './VehicleSpoiler.js'
 
 export class VisualVehicle
 {
@@ -17,6 +18,7 @@ export class VisualVehicle
         this.model = model
 
         this.setParts()
+        this.setSpoiler()
         this.setMainGroundTrack()
         this.setWheels()
         this.setBlinkers()
@@ -37,6 +39,18 @@ export class VisualVehicle
     destroy()
     {
         this.game.ticker.events.off('tick', this.tickCallback)
+
+        if(this.spoiler)
+        {
+            this.spoiler.destroy()
+            this.spoiler = null
+        }
+
+        if(this.spoilerToggleCallback)
+        {
+            this.game.inputs.events.off('spoilerToggle', this.spoilerToggleCallback)
+            this.spoilerToggleCallback = null
+        }
 
         if(this.blinkers)
         {
@@ -124,6 +138,28 @@ export class VisualVehicle
 
         // Wheel
         this.game.materials.updateObject(this.parts.wheelContainer)
+    }
+
+    setSpoiler()
+    {
+        if(!this.game.inputs.actions.has('spoilerToggle'))
+        {
+            // NOTE: KeyT is already bound to the Whispers menu, so the spoiler
+            // toggle uses KeyY instead (see evidence/t1-impl.md, 偏离说明).
+            this.game.inputs.addActions([
+                { name: 'spoilerToggle', categories: [ 'wandering', 'racing' ], keys: [ 'Keyboard.KeyY' ] }
+            ])
+        }
+
+        this.spoilerToggleCallback = (action) =>
+        {
+            if(action.active && this.spoiler)
+                this.spoiler.next()
+        }
+
+        this.game.inputs.events.on('spoilerToggle', this.spoilerToggleCallback)
+
+        this.spoiler = new VehicleSpoiler(this.game, this.parts.chassis, this.parts)
     }
 
     setPaints()
