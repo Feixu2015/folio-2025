@@ -2,6 +2,7 @@ import * as THREE from 'three/webgpu'
 import { positionLocal, varying, uv, max, positionWorld, float, Fn, uniform, color, mix, vec3, vec4, normalWorld, texture, vec2, time, smoothstep, luminance } from 'three/tsl'
 import { Game } from './Game.js'
 import { MeshDefaultMaterial } from './Materials/MeshDefaultMaterial.js'
+import { BUILTIN_MATERIAL_SIDE, resolveMaterialSide } from './utilities/materialSideMath.js'
 
 export class Materials
 {
@@ -36,7 +37,8 @@ export class Materials
     createPalette()
     {
         const material = new MeshDefaultMaterial({
-            colorNode: texture(this.game.resources.paletteTexture).rgb
+            colorNode: texture(this.game.resources.paletteTexture).rgb,
+            side: BUILTIN_MATERIAL_SIDE
         })
         
         this.save('palette', material)
@@ -115,7 +117,7 @@ export class Materials
         const baseColor = uniform(color(_color))
         const intensity = uniform(_intensity)
 
-        const material = new THREE.MeshBasicNodeMaterial({ transparent: true })
+        const material = new THREE.MeshBasicNodeMaterial({ transparent: true, side: BUILTIN_MATERIAL_SIDE })
         material.colorNode = baseColor.div(luminance(baseColor)).mul(intensity)
         material.fog = false
         this.save(_name, material)
@@ -135,7 +137,7 @@ export class Materials
         const colorB = uniform(color(_colorB))
         const intensity = uniform(_intensity)
 
-        const material = new THREE.MeshBasicNodeMaterial({ transparent: true })
+        const material = new THREE.MeshBasicNodeMaterial({ transparent: true, side: BUILTIN_MATERIAL_SIDE })
         let mixedColor = mix(colorA, colorB, uv().sub(0.5).length().mul(2))
 
         if(normalize)
@@ -184,7 +186,8 @@ export class Materials
         const baseColor = mix(colorA, colorB, uv().y)
 
         const material = new MeshDefaultMaterial({
-            colorNode: baseColor
+            colorNode: baseColor,
+            side: BUILTIN_MATERIAL_SIDE
         })
         // material.shadowSide = THREE.BackSide
         
@@ -330,7 +333,8 @@ export class Materials
                 alphaNode: alphaNode,
                 hasCoreShadows: true,
                 hasDropShadows: true,
-                transparent: transparent
+                transparent: transparent,
+                side: resolveMaterialSide(baseMaterial.side)
             })
             material.premultipliedAlpha = premultipliedAlpha
             material.map = baseMaterial.map

@@ -4,6 +4,7 @@ import { float, Fn, instance, mix, normalWorld, positionLocal, rotateUV, screenS
 import * as THREE from 'three/webgpu'
 import { Game } from '../Game.js'
 import { MeshDefaultMaterial } from '../Materials/MeshDefaultMaterial.js'
+import { BUILTIN_MATERIAL_SIDE } from '../utilities/materialSideMath.js'
 
 const rng = new alea('foliage')
 
@@ -146,6 +147,7 @@ export class Foliage
             // shadowSide: THREE.FrontSide,
             colorNode: colorNode,
             alphaNode: alphaNode,
+            side: BUILTIN_MATERIAL_SIDE,
             hasWater: false
         })
         // this.material.instance.outputNode = vec4(colorNode, 1)
