@@ -241,21 +241,37 @@
     .navigation
         display flex
         position absolute
-        left calc(50% + 10px)
+        // Right edge stays ~6px left of the close button so the last tab can
+        // never cover it (was left calc(50% + 10px), which overlapped by ~44px).
+        left calc(100% - 540px)
         bottom 100%
         gap 3px
+        min-width 0
+
+        @media only screen and (max-width 700px)
+            left 10px
+            // Reserve the close-button column; flex items shrink to fit, so
+            // every tab stays visible and reachable on narrow screens.
+            max-width calc(100% - 70px)
 
         @media only screen and (orientation portrait)
             left 10px
+            max-width calc(100% - 70px)
 
         @media only screen and (max-width 520px)
             left 0
             gap 1px
 
+        @media only screen and (max-width 360px)
+            // Close button rotates to the top edge here, so the bar can use
+            // the full panel width again.
+            max-width 100%
+
         .item
             position relative
             width 50px
             height 44px
+            min-width 0
 
             --hover-translate 4px
 
@@ -323,6 +339,7 @@
         bottom 100%
         width 50px
         height 44px
+        z-index 3
 
         @media only screen and (max-width 520px)
             right 0

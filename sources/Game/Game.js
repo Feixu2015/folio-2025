@@ -5,6 +5,7 @@ import { Inputs } from './Inputs/Inputs.js'
 import { Physics } from './Physics/Physics.js'
 import { Rendering } from './Rendering.js'
 import { ResourcesLoader } from './ResourcesLoader.js'
+import { Storage } from './utilities/storage.js'
 import { Ticker } from './Ticker.js'
 import { Time } from './Time.js'
 import { Player } from './Player.js'
@@ -46,6 +47,12 @@ import { Menu } from './Menu.js'
 import { Title } from './Title.js'
 import { PreRenderer } from './PreRenderer.js'
 import { Options } from './Options.js'
+// Gameplay features (V0 integration)
+import { WeatherControl } from './WeatherControl.js'
+import { KidMode } from './KidMode.js'
+import { install as installVehicleDecoration } from './VehicleDecoration.js'
+import { install as installSpeedWindLines } from './SpeedWindLines.js'
+import { install as installFishing } from './Fishing.js'
 import gsap from 'gsap'
 import { Map } from './Map.js'
 
@@ -78,6 +85,7 @@ export class Game
         this.scene = new THREE.Scene()
         this.debug = new Debug()
         this.resourcesLoader = new ResourcesLoader()
+        this.storage = new Storage({ prefix: 'folio:' })
         this.quality = new Quality()
         this.server = new Server()
         this.ticker = new Ticker()
@@ -199,6 +207,24 @@ export class Game
         this.world.step(1)
         this.overlay = new Overlay()
 
+        // Gameplay features (V0). Order matters:
+        // - WeatherControl: needs dayCycles / weather / storage (all ready).
+        // - KidMode: needs player + inputs; its ticker runs before Fishing's.
+        // - VehicleDecoration / SpeedWindLines: need world.visualVehicle.chassis,
+        //   which only exists after world.step(1) above.
+        // - Fishing: needs world / zones / achievements / interactivePoints.
+        this.weatherControl = WeatherControl.install(this)
+        this.kidMode = new KidMode({ pauseOnPageHidden: false })
+        this.kidMode.install(this)
+        this.decoration = installVehicleDecoration(this)
+        this.speedWindLines = installSpeedWindLines(this)
+        this.fishing = installFishing(this)
+
+        // Menu and Options were constructed earlier in init(), before these
+        // managers existed, so they bind to the players' UI now.
+        this.menu.setFeaturePages()
+        this.options.setGameplayFeatures()
+
         // Pre-render if quality high
         if(this.quality.level === 0 && this.rendering.renderer.backend.isWebGPUBackend)
             PreRenderer.render()
@@ -217,6 +243,12 @@ export class Game
 
     reset()
     {
+        // Fishing: leave the session cleanly so its input filters, camera and
+        // player state are restored. Decorations persist by design; Kids mode
+        // is intentionally left untouched (it owns its own lock lifecycle).
+        if(this.fishing)
+            this.fishing.exit('reset')
+
         // Interactive buttons
         this.inputs.interactiveButtons.clearItems()
 

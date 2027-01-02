@@ -4,6 +4,12 @@ import { Game } from './Game.js'
 import { remap, remapClamp, clamp } from './utilities/maths.js'
 import gsap from 'gsap'
 import { Events } from './Events.js'
+import { DEFAULT_PLAYLIST } from '../data/playlist.js'
+import { isPlayable, resolveNextIndex, sanitizeCustomEntries } from './utilities/playlistMath.js'
+
+// Locally-imported entries are persisted here (metadata only; object URLs are
+// session-scoped). G1's storage wrapper namespaces it to `folio:playlist:custom`.
+const CUSTOM_PLAYLIST_STORAGE_KEY = 'playlist:custom'
 
 export class Audio
 {
@@ -147,111 +153,393 @@ export class Audio
     setPlaylist()
     {
         this.playlist = {}
-        this.playlist.songs = [
-            {
-                path: 'sounds/musics/Sudo.mp3',
-                name: 'Sudo.mp3'
-            },
-            {
-                path: 'sounds/musics/Boy.mp3',
-                name: 'Boy.mp3'
-            },
-            {
-                path: 'sounds/musics/Baguira.mp3',
-                name: 'Baguira.mp3'
-            },
-        ]
-        this.playlist.index = (Math.floor(Date.now() / 1000 / 60 / 3) % this.playlist.songs.length) // Different music every X minutes
-        // this.playlist.index = -1 // Different music every X minutes
+        this.playlist.songs = []
+        this.playlist.index = -1
         this.playlist.current = null
         this.playlist.switching = false
+        this.playlist.switchGeneration = 0
+        this.playlist.customSequence = 0
 
-        for(const song of this.playlist.songs)
+        // Built-ins first (the copyright placeholder stays visible so the UI can
+        // offer the local-import entry point), then imported metadata.
+        for(const entry of DEFAULT_PLAYLIST)
+            this.playlist.songs.push(this.createSongRuntime(entry))
+
+        for(const entry of this.readCustomEntries())
+            this.playlist.songs.push(this.createSongRuntime(entry, { custom: true, needsReimport: true }))
+
+        // Same "different music every X minutes" idea as before, but the slot
+        // advances past unplayable entries (e.g. the placeholder).
+        const timeSlot = Math.floor(Date.now() / 1000 / 60 / 3)
+        let index = this.playlist.songs.length > 0 ? timeSlot % this.playlist.songs.length : -1
+
+        if(index >= 0 && !isPlayable(this.playlist.songs[index]))
         {
-            song.loaded = false
-            song.sound = new Howl({
-                src: [ song.path ],
-                pool: 0,
-                autoplay: false,
-                loop: false,
-                preload: false,
-                volume: 0.2,
-                onend: () =>
-                {
-                    this.playlist.next()
-                }
-            })
+            const startIndex = index
+            do
+            {
+                index = (index + 1) % this.playlist.songs.length
+            }
+            while(index !== startIndex && !isPlayable(this.playlist.songs[index]))
+
+            if(!isPlayable(this.playlist.songs[index]))
+                index = -1
         }
 
+        this.playlist.index = index
+
+        // Legacy API kept intact: next() advances and wraps forever.
         this.playlist.next = () =>
         {
-            if(this.playlist.switching)
-                return
-
-            this.playlist.switching = true
-
-            // Disc change sound
-            this.game.audio.groups.get('discChange').play()
-
-            // Old one
-            if(this.playlist.current)
-            {
-                this.playlist.current.sound.stop()
-            }
-            
-            gsap.delayedCall(3, () =>
-            {
-                this.playlist.index++
-
-                if(this.playlist.index >= this.playlist.songs.length)
-                    this.playlist.index = 0
-
-                // New one
-                this.playlist.current = this.playlist.songs[this.playlist.index]
-
-                if(!this.playlist.current.loaded)
-                {
-                    this.playlist.current.sound.load()
-                }
-
-                this.playlist.current.sound.play()
-
-                // Notification
-                const html = /* html */`
-                    <div class="top">
-                        <div class="title">Now playing<br /><span class="song-name">${this.playlist.current.name}</span></div>
-                        <div class="music-note-icon"></div>
-                    </div>
-                `
-
-                this.game.notifications.show(
-                    html,
-                    'song',
-                    5,
-                    // () => {
-                    // }
-                )
-                
-                this.playlist.switching = false
-            })
+            return this.switchToSong(resolveNextIndex(this.playlist.songs, this.playlist.index, { repeat: 'all' }))
         }
 
         this.playlist.play = () =>
         {
-            this.playlist.current = this.playlist.songs[this.playlist.index]
-
-            if(!this.playlist.current.loaded)
-            {
-                this.playlist.current.sound.load()
-            }
-
-            this.playlist.current.sound.play()
+            return this.playFromIndex(this.playlist.index)
         }
 
         if(import.meta.env.VITE_MUSIC)
         {
             this.playlist.play()
         }
+    }
+
+    createSongRuntime(entry, extra = {})
+    {
+        const song = { ...entry, ...extra }
+        song.name = song.title
+        song.loaded = false
+        song.broken = false
+
+        if(isPlayable(song))
+        {
+            const options = {
+                src: [ song.path ?? song.objectUrl ],
+                pool: 0,
+                autoplay: false,
+                loop: false,
+                preload: false,
+                volume: 0.2,
+                onloaderror: (id, error) => this.handleSongLoadError(song, id, error),
+                onend: () => this.playlist.next(),
+            }
+
+            // Blob/object URLs carry no file extension, so an explicit format
+            // helps Howler pick the right decoder for local imports.
+            if(typeof song.format === 'string' && song.format.length > 0)
+                options.format = [ song.format ]
+
+            song.sound = new Howl(options)
+        }
+        else
+        {
+            song.sound = null
+        }
+
+        return song
+    }
+
+    handleSongLoadError(song, id, error)
+    {
+        console.error(`Audio > Load error > ${song.path ?? song.objectUrl ?? song.id}`, id ?? '', error ?? '')
+
+        song.broken = true
+        song.available = false
+        if(!song.reason)
+            song.reason = 'load-error'
+
+        const isCurrent = this.playlist?.current === song
+        if(!this.playlist?.switching && !isCurrent)
+            return
+
+        // Cancel a pending switch callback so it cannot resurrect this failed
+        // entry or clear the lock after we jump onwards.
+        this.playlist.switchGeneration++
+        this.playlist.switching = false
+
+        const nextIndex = resolveNextIndex(this.playlist.songs, this.playlist.index, { repeat: 'all' })
+
+        if(nextIndex === -1 || nextIndex === this.playlist.index)
+        {
+            this.playlist.current = null
+            return
+        }
+
+        this.playlist.next()
+    }
+
+    readCustomEntries()
+    {
+        let data = null
+
+        try
+        {
+            if(this.game.storage && typeof this.game.storage.get === 'function')
+                data = this.game.storage.get(CUSTOM_PLAYLIST_STORAGE_KEY, null)
+        }
+        catch(error)
+        {
+            data = null
+        }
+
+        if(!Array.isArray(data))
+        {
+            // Fallback when the G1 storage wrapper is unavailable.
+            try
+            {
+                if(typeof localStorage !== 'undefined')
+                {
+                    const raw = localStorage.getItem(`folio:${CUSTOM_PLAYLIST_STORAGE_KEY}`)
+                    if(raw)
+                    {
+                        const parsed = JSON.parse(raw)
+                        data = parsed && typeof parsed === 'object' && 'data' in parsed ? parsed.data : parsed
+                    }
+                }
+            }
+            catch(error)
+            {
+                data = null
+            }
+        }
+
+        return sanitizeCustomEntries(Array.isArray(data) ? data : [])
+    }
+
+    persistCustomEntries()
+    {
+        // Metadata only — objectUrl never leaves the session.
+        const data = this.playlist.songs
+            .filter(song => song.custom)
+            .map(song => ({
+                id: song.id,
+                title: song.title,
+                artist: song.artist,
+                sourceKey: song.sourceKey,
+            }))
+
+        try
+        {
+            if(this.game.storage && typeof this.game.storage.set === 'function')
+            {
+                this.game.storage.set(CUSTOM_PLAYLIST_STORAGE_KEY, data)
+                return
+            }
+
+            if(typeof localStorage !== 'undefined')
+                localStorage.setItem(`folio:${CUSTOM_PLAYLIST_STORAGE_KEY}`, JSON.stringify({ v: 1, data }))
+        }
+        catch(error)
+        {
+            // Storage quota / privacy mode must never break playback.
+        }
+    }
+
+    getEntries()
+    {
+        if(!this.playlist || !Array.isArray(this.playlist.songs))
+            return []
+
+        return this.playlist.songs.map(song => ({
+            id: song.id,
+            title: song.title,
+            artist: song.artist,
+            path: song.path ?? null,
+            license: song.license ?? null,
+            custom: song.custom === true,
+            available: song.available !== false,
+            playable: isPlayable(song),
+            needsReimport: song.needsReimport === true,
+            broken: song.broken === true,
+            reason: song.reason ?? null,
+        }))
+    }
+
+    addLocalEntry(options = {})
+    {
+        if(!this.playlist)
+            return null
+
+        const sourceKey = typeof options.sourceKey === 'string' && options.sourceKey.trim().length > 0
+            ? options.sourceKey.trim()
+            : `local-${Date.now().toString(36)}-${(++this.playlist.customSequence).toString(36)}`
+
+        const id = typeof options.id === 'string' && options.id.trim().length > 0
+            ? options.id.trim()
+            : `local-${sourceKey}`
+
+        const [ entry ] = sanitizeCustomEntries([
+            {
+                id,
+                title: options.title,
+                artist: options.artist,
+                sourceKey,
+                objectUrl: options.objectUrl,
+                format: options.format,
+            }
+        ])
+
+        if(!entry)
+            return null
+
+        if(this.playlist.songs.some(song => song.id === entry.id))
+            return null
+
+        const song = this.createSongRuntime(entry, { custom: true })
+        this.playlist.songs.push(song)
+        this.persistCustomEntries()
+
+        return this.getEntries().find(item => item.id === song.id) ?? null
+    }
+
+    removeEntry(id)
+    {
+        if(!this.playlist || !Array.isArray(this.playlist.songs))
+            return false
+
+        const index = this.playlist.songs.findIndex(song => song.id === id)
+        if(index === -1)
+            return false
+
+        const song = this.playlist.songs[index]
+        if(!song.custom)
+            return false
+
+        if(song.sound)
+        {
+            try { song.sound.stop() } catch(error) {}
+            try { song.sound.unload() } catch(error) {}
+        }
+
+        const wasCurrent = this.playlist.current === song
+        this.playlist.songs.splice(index, 1)
+
+        if(this.playlist.index > index)
+            this.playlist.index--
+        else if(this.playlist.index >= this.playlist.songs.length)
+            this.playlist.index = this.playlist.songs.length - 1
+
+        if(wasCurrent)
+            this.playlist.current = null
+
+        this.persistCustomEntries()
+
+        // Avoid dead air when the track playing right now was removed.
+        if(wasCurrent && !this.playlist.switching && this.playlist.songs.some(entry => isPlayable(entry)))
+            this.playlist.next()
+
+        return true
+    }
+
+    playEntry(id)
+    {
+        if(!this.playlist || !Array.isArray(this.playlist.songs))
+            return false
+
+        const index = this.playlist.songs.findIndex(song => song.id === id)
+        if(index === -1 || !isPlayable(this.playlist.songs[index]))
+            return false
+
+        return this.switchToSong(index)
+    }
+
+    playFromIndex(index)
+    {
+        const song = this.playlist.songs[index]
+        if(!song || !isPlayable(song))
+            return false
+
+        this.playlist.index = index
+        this.playlist.current = song
+
+        if(!song.loaded && song.sound)
+        {
+            song.loaded = true
+            song.sound.load()
+        }
+
+        if(song.sound)
+            song.sound.play()
+
+        return true
+    }
+
+    switchToSong(index)
+    {
+        if(!this.playlist || this.playlist.switching)
+            return false
+
+        const song = this.playlist.songs[index]
+        if(!song || !isPlayable(song))
+            return false
+
+        this.playlist.switching = true
+        const generation = ++this.playlist.switchGeneration
+
+        // Disc change sound
+        const discChange = this.game.audio?.groups?.get('discChange')
+        if(discChange)
+            discChange.play()
+
+        // Old one
+        const previous = this.playlist.current
+        if(previous && previous.sound)
+            previous.sound.stop()
+
+        gsap.delayedCall(3, () =>
+        {
+            if(generation !== this.playlist.switchGeneration)
+                return
+
+            if(!this.playlist.songs.includes(song))
+            {
+                this.playlist.switching = false
+                return
+            }
+
+            this.playlist.index = this.playlist.songs.indexOf(song)
+            this.playlist.current = song
+
+            if(!song.loaded && song.sound)
+            {
+                song.loaded = true
+                song.sound.load()
+            }
+
+            if(song.sound)
+                song.sound.play()
+
+            // Notification — same markup/classes as the legacy implementation.
+            const title = this.escapeHtml(song.title ?? song.name ?? '')
+            const html = /* html */`
+                <div class="top">
+                    <div class="title">Now playing<br /><span class="song-name">${title}</span></div>
+                    <div class="music-note-icon"></div>
+                </div>
+            `
+
+            if(this.game.notifications && typeof this.game.notifications.show === 'function')
+                this.game.notifications.show(html, 'song', 5)
+
+            this.playlist.switching = false
+        })
+
+        return true
+    }
+
+    escapeHtml(value)
+    {
+        return String(value).replace(/[&<>"']/g, character =>
+        {
+            return {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#39;',
+            }[character]
+        })
     }
 
     setAmbiants()
@@ -694,7 +982,7 @@ export class Audio
             Howler.mute(true)
 
             if(this.playlist?.current)
-                this.playlist.current.sound.pause()
+                this.playlist.current.sound?.pause()
         })
 
         window.addEventListener('focus', () =>
@@ -704,7 +992,7 @@ export class Audio
                 Howler.mute(false)
 
                 if(this.playlist?.current)
-                    this.playlist.current.sound.play()
+                    this.playlist.current.sound?.play()
             }
         })
 

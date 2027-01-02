@@ -1,5 +1,6 @@
 import { clamp } from 'three/src/math/MathUtils.js'
 import { Game } from './Game.js'
+import { FISHING_SPOTS } from './Fishing.js'
 
 export class Map
 {
@@ -53,12 +54,24 @@ export class Map
             { name: 'Projects', respawnName: 'projects', offset: { x: 0, y: -0.02 } },
             { name: 'Social', respawnName: 'social', offset: { x: -0.01, y: -0.04 } },
             { name: 'Time Machine', respawnName: 'timeMachine', offset: { x: 0, y: 0 } },
+            // Fishing spots are static markers (no respawn behind them), so they
+            // reuse the fishing manager's coordinates instead of duplicating them.
+            { name: FISHING_SPOTS[ 0 ].name, position: FISHING_SPOTS[ 0 ].position, offset: { x: 0, y: 0 }, fishing: true },
+            { name: FISHING_SPOTS[ 1 ].name, position: FISHING_SPOTS[ 1 ].position, offset: { x: 0, y: 0 }, fishing: true },
         ]
 
         for(const item of this.locations.items)
         {
-            const respawn = this.game.respawns.getByName(item.respawnName)
-            const mapPosition = this.worldToMap(respawn.position)
+            // Static items (fishing) carry their own world position; the rest
+            // resolve through their respawn node.
+            let position = item.position
+            if(!position)
+            {
+                const respawn = this.game.respawns.getByName(item.respawnName)
+                position = respawn.position
+            }
+
+            const mapPosition = this.worldToMap(position)
 
             // HTML
             const html = /* html */`
@@ -70,21 +83,27 @@ export class Map
 
             const element = document.createElement('div')
             element.classList.add('location')
+            if(item.fishing)
+                element.classList.add('is-fishing')
             element.innerHTML = html
             element.style.left = `${(mapPosition.x + item.offset.x)* 100}%`
             element.style.top = `${(mapPosition.y + item.offset.y)* 100}%`
             element.style.zIndex = Math.round(mapPosition.y * 1000)
-            
+
             this.element.append(element)
 
-            element.addEventListener('click', () =>
+            // Only respawn-backed locations teleport; fishing pins stay static.
+            if(!item.fishing)
             {
-                this.game.player.respawn(item.respawnName, () =>
+                element.addEventListener('click', () =>
                 {
-                    this.game.view.focusPoint.isTracking = true
+                    this.game.player.respawn(item.respawnName, () =>
+                    {
+                        this.game.view.focusPoint.isTracking = true
+                    })
+                    this.game.modals.close()
                 })
-                this.game.modals.close()
-            })
+            }
         }
     }
     

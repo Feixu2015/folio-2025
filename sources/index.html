@@ -116,7 +116,7 @@
                 <div class="js-navigation navigation">
 
                     <!-- Intro -->
-                    <button class="js-navigation-item item" data-name="home">
+                    <button class="js-navigation-item item" data-name="home" title="Home" aria-label="Home">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/home.svg" loading="lazy">
@@ -124,8 +124,8 @@
                         </div>
                     </button>
 
-                    <!-- Intro -->
-                    <button class="js-navigation-item item" data-name="options">
+                    <!-- Options -->
+                    <button class="js-navigation-item item" data-name="options" title="Options" aria-label="Options">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/gear.svg" loading="lazy">
@@ -134,7 +134,7 @@
                     </button>
 
                     <!-- Controls -->
-                    <button class="js-navigation-item item" data-name="controls">
+                    <button class="js-navigation-item item" data-name="controls" title="Controls" aria-label="Controls">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/controls/gamepad.svg" loading="lazy">
@@ -143,7 +143,7 @@
                     </button>
 
                     <!-- Achievements -->
-                    <button class="js-navigation-item item" data-name="achievements">
+                    <button class="js-navigation-item item" data-name="achievements" title="Achievements" aria-label="Achievements">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/medal.svg" loading="lazy">
@@ -152,7 +152,7 @@
                     </button>
 
                     <!-- Circuit -->
-                    <button class="js-navigation-item item" data-name="circuit">
+                    <button class="js-navigation-item item" data-name="circuit" title="Circuit" aria-label="Circuit">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/wheel.svg" loading="lazy">
@@ -161,7 +161,7 @@
                     </button>
 
                     <!-- Whispers -->
-                    <button class="js-navigation-item item" data-name="whispers">
+                    <button class="js-navigation-item item" data-name="whispers" title="Whispers" aria-label="Whispers">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/whispers/whisper-fill.svg" loading="lazy">
@@ -169,8 +169,26 @@
                         </div>
                     </button>
 
+                    <!-- Music -->
+                    <button class="js-navigation-item item" data-name="music" title="Music" aria-label="Music">
+                        <div class="button-inner">
+                            <div class="icon-container">
+                                <img src="ui/music-note.svg" loading="lazy">
+                            </div>
+                        </div>
+                    </button>
+
+                    <!-- Decoration -->
+                    <button class="js-navigation-item item" data-name="decoration" title="Car decoration" aria-label="Car decoration">
+                        <div class="button-inner">
+                            <div class="icon-container">
+                                <img src="ui/car.svg" loading="lazy">
+                            </div>
+                        </div>
+                    </button>
+
                     <!-- Behind the scene -->
-                    <button class="js-navigation-item item" data-name="behindTheScene">
+                    <button class="js-navigation-item item" data-name="behindTheScene" title="Behind the scene" aria-label="Behind the scene">
                         <div class="button-inner">
                             <div class="icon-container">
                                 <img src="ui/question.svg" loading="lazy">
@@ -212,6 +230,16 @@
                         <div class="js-preview preview whispers-preview">
                             <img class="background" src="ui/previews/whispers.webp" loading="lazy" draggable="false">
                             <div class="js-preview-message message title"> <span class="js-text text" contenteditable="">Your message here</span><div class="js-flag flag"></div> </div>
+                        </div>
+
+                        <!-- Music -->
+                        <div class="js-preview preview music-preview">
+                            <span class="preview-label">Music</span>
+                        </div>
+
+                        <!-- Decoration -->
+                        <div class="js-preview preview decoration-preview">
+                            <span class="preview-label">Decoration</span>
                         </div>
 
                         <!-- Behind the scene -->
@@ -307,7 +335,67 @@
                                             </td>
                                         </tr>
                                     </tbody>
-                                </table>
+                                    </table>
+
+                                <div class="options-group">
+                                    <div class="options-group-title">Weather &amp; time</div>
+                                    <label class="field">
+                                        <span class="field-label">Time speed</span>
+                                        <select class="js-time-speed select">
+                                            <option value="0">0 × (freeze)</option>
+                                            <option value="0.5">0.5 ×</option>
+                                            <option value="1">1 ×</option>
+                                            <option value="2">2 ×</option>
+                                            <option value="4">4 ×</option>
+                                            <option value="8">8 ×</option>
+                                        </select>
+                                    </label>
+                                    <div class="field">
+                                        <span class="field-label">Time of day</span>
+                                        <div class="button-row js-time-presets">
+                                            <button type="button" class="js-time-preset button is-small" data-preset="dawn">Dawn</button>
+                                            <button type="button" class="js-time-preset button is-small" data-preset="noon">Noon</button>
+                                            <button type="button" class="js-time-preset button is-small" data-preset="dusk">Dusk</button>
+                                            <button type="button" class="js-time-preset button is-small" data-preset="midnight">Midnight</button>
+                                        </div>
+                                    </div>
+                                    <div class="field">
+                                        <span class="field-label">Weather</span>
+                                        <div class="button-row js-weather-presets">
+                                            <button type="button" class="js-weather-preset button is-small" data-preset="clear">Clear</button>
+                                            <button type="button" class="js-weather-preset button is-small" data-preset="cloudy">Cloudy</button>
+                                            <button type="button" class="js-weather-preset button is-small" data-preset="rain">Rain</button>
+                                            <button type="button" class="js-weather-preset button is-small" data-preset="snow">Snow</button>
+                                            <button type="button" class="js-weather-preset button is-small" data-preset="storm">Storm</button>
+                                        </div>
+                                    </div>
+                                    <div class="field">
+                                        <span class="field-label">Natural cycle</span>
+                                        <button type="button" class="js-restore-natural button is-small" disabled title="Stop the presets and let time and weather run naturally">Restore natural</button>
+                                    </div>
+                                </div>
+
+                                <div class="options-group">
+                                    <div class="options-group-title">Kids mode</div>
+                                    <label class="field field-inline">
+                                        <input type="checkbox" class="js-kidmode-toggle">
+                                        <span>Enable playtime limit</span>
+                                    </label>
+                                    <div class="js-kidmode-remaining options-note"></div>
+                                    <p class="text text-small text-faded">
+                                        Off by default. When you turn it on, each session lasts at most 10 minutes, then the game locks for a 5-minute cooldown before a new session starts.
+                                        You can turn Kids mode off again at any time from this page.
+                                        Values are kept in local storage and can be edited there — this is parental guidance, not a hard boundary.
+                                    </p>
+                                </div>
+
+                                <div class="options-group">
+                                    <div class="options-group-title">Personalize</div>
+                                    <div class="button-row">
+                                        <button type="button" class="js-open-music button is-small">Music playlist</button>
+                                        <button type="button" class="js-open-decoration button is-small">Car decoration</button>
+                                    </div>
+                                </div>
                             </div>
                         </div>
 
@@ -516,9 +604,22 @@
                                             </div>
                                         </div>
                                     </div>
+                                    </div>
+
+                                    <div class="fishing-guide">
+                                        <div class="title">🎣 Fishing</div>
+                                        <ol class="fishing-steps">
+                                            <li>Drive to <b>Northwood Lake</b> or <b>Southbay Shore</b> — you will find new pins on the map.</li>
+                                            <li>Stop the car by the water and wait for the <span class="key">Press E to fish</span> prompt.</li>
+                                            <li>Hold <span class="key">E</span> to charge, then release to cast.</li>
+                                            <li>The float may dip as a <b>fake bite</b> — wait for a clear bite and the hint, then press <span class="key">E</span> to reel in.</li>
+                                            <li>The better your timing, the higher the verdict — land a <b>Perfect</b> catch.</li>
+                                            <li><span class="key">ESC</span> exits fishing at any time.</li>
+                                        </ol>
+                                        <div class="fishing-note">Fish come in three rarity tiers — Common, Uncommon and Rare — from Crucian and Common Carp up to Golden Koi and the Lake King. Every catch counts towards fishing achievements.</div>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
                         <!-- Achievements -->
                         <div class="js-content content achievements-content">
@@ -688,6 +789,50 @@
                                         </svg>
                                     </button>
                                 </form>
+                            </div>
+                        </div>
+
+                        <!-- Music -->
+                        <div class="js-content content music-content">
+                            <div class="content-inner">
+                                <div class="title">Music</div>
+                                <p class="text text-small text-faded">
+                                    Select a track to play it. <strong>We Will Rock You</strong> stays in the list as a copyright placeholder: import your own authorised audio to play it.
+                                    Imported tracks only live for this page session — refresh and import them again if you want them back.
+                                </p>
+                                <div class="js-music-list music-list"></div>
+                                <div class="horizontal-group">
+                                    <button type="button" class="js-music-import button is-small">Import local audio</button>
+                                    <input type="file" class="js-music-file-input" accept="audio/*" multiple hidden>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Decoration -->
+                        <div class="js-content content decoration-content">
+                            <div class="content-inner">
+                                <div class="title">Decoration</div>
+                                <p class="text text-small text-faded">
+                                    Part colours are independent from the car paint. Accessories show up on the car immediately.
+                                </p>
+                                <div class="decoration-group">
+                                    <div class="decoration-group-title">Part colours</div>
+                                    <div class="js-decoration-colors decoration-colors">
+                                        <label class="decoration-color"><span>Hood</span><input type="color" class="js-decoration-color" data-part="hood"></label>
+                                        <label class="decoration-color"><span>Roof</span><input type="color" class="js-decoration-color" data-part="roof"></label>
+                                        <label class="decoration-color"><span>Rims</span><input type="color" class="js-decoration-color" data-part="rims"></label>
+                                        <label class="decoration-color"><span>Trim</span><input type="color" class="js-decoration-color" data-part="trim"></label>
+                                    </div>
+                                    <button type="button" class="js-decoration-reset button is-small">Reset colours</button>
+                                </div>
+                                <div class="decoration-group">
+                                    <div class="decoration-group-title">Accessories</div>
+                                    <div class="js-decoration-accessories decoration-accessories">
+                                        <label><input type="checkbox" class="js-decoration-accessory" data-id="frontLip"><span>Front lip</span></label>
+                                        <label><input type="checkbox" class="js-decoration-accessory" data-id="roofBox"><span>Roof box</span></label>
+                                        <label><input type="checkbox" class="js-decoration-accessory" data-id="diffuser"><span>Diffuser</span></label>
+                                    </div>
+                                </div>
                             </div>
                         </div>
 

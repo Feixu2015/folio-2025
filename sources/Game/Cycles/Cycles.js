@@ -1,6 +1,7 @@
 import * as THREE from 'three/webgpu'
 import { Game } from '../Game.js'
-import { lerp, remap, smoothstep } from '../utilities/maths.js'
+import { lerp, remap, smoothstep, safeMod } from '../utilities/maths.js'
+import { computeOffsetStep, applySpeedFactor, crossedPunctualProgress } from '../utilities/timeControlMath.js'
 import { Events } from '../Events.js'
 import gsap from 'gsap'
 
@@ -24,6 +25,10 @@ export class Cycles
         this.newAbsoluteProgress = this.absoluteProgress
         this.progress = this.absoluteProgress % 1
         this.progressDelta = 1
+
+        // F2 时间倍速（默认 1 = 原行为；由 WeatherControl.setSpeed 驱动）
+        this.speedFactor = 1
+        this._speedOffset = 0
         this.keyframesList = []
         this.properties = []
         this.punctualEvents = new Map()
@@ -140,6 +145,17 @@ export class Cycles
         return keyframes
     }
 
+    /**
+     * F2：设置时间倍速。factor=1 恢复原速（默认），0=冻结，>1 加速。
+     * 不修改墙钟进度本身，只改变 offset 步长的累积速率，因此切换平滑无跳变。
+     */
+    setSpeedFactor(factor)
+    {
+        const value = Number(factor)
+        this.speedFactor = Number.isFinite(value) && value >= 0 ? value : 1
+        return this.speedFactor
+    }
+
     update(firstFrame = false)
     {
         // New absolute progress
@@ -148,12 +164,37 @@ export class Cycles
         this.absoluteProgress = this.newAbsoluteProgress
 
         // New progress
-        const newProgress = this.absoluteProgress % 1
+        //
+        // F2 倍速公式（factor !== 1 时启用）：
+        //   offsetStep  = rawDelta * (speedFactor - 1)          // computeOffsetStep
+        //   _speedOffset += offsetStep                           // 累计额外进度
+        //   effectiveDelta = rawDelta + offsetStep = rawDelta * speedFactor
+        //   virtualAbsolute = absoluteProgress + _speedOffset
+        //   newProgress = safeMod(virtualAbsolute, 1)           // 回绕安全
+        // factor === 1 时 offsetStep 恒为 0、_speedOffset 恒为 0，下面走原始
+        // `absoluteProgress % 1` 路径，保证与扩展前逐像素一致。
+        const previousProgress = this.progress
+        let newProgress
+
+        if(this.speedFactor === 1)
+        {
+            newProgress = this.absoluteProgress % 1
+        }
+        else
+        {
+            const offsetStep = computeOffsetStep(this.progressDelta, this.speedFactor)
+            this._speedOffset += offsetStep
+            newProgress = safeMod(this.absoluteProgress + this._speedOffset, 1)
+        }
 
         // Test punctual events
         this.punctualEvents.forEach((punctualEvent) =>
         {
-            if(newProgress >= punctualEvent.progress && this.progress < punctualEvent.progress)
+            const crossed = this.speedFactor === 1
+                ? (newProgress >= punctualEvent.progress && previousProgress < punctualEvent.progress)
+                : crossedPunctualProgress(previousProgress, newProgress, punctualEvent.progress)
+
+            if(crossed)
             {
                 if(firstFrame)
                     this.game.ticker.wait(1, () =>

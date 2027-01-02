@@ -235,4 +235,42 @@ export default
         'This one can’t be achieved.',
         1
     ],
+    // ── Fishing (F1b）───────────────────────────────────────────────────
+    [
+        'fishingFirst',
+        'First Catch',
+        'Land your first fish next to the car.',
+        1
+    ],
+    [
+        'fishingPerfect',
+        'Sharp Angler',
+        'Land <strong>5</strong> perfect catches.',
+        5
+    ],
+    [
+        'fishingRainbowTrout',
+        'Trout Whisperer',
+        'Catch a rainbow trout.',
+        1
+    ],
+    [
+        'fishingCatfish',
+        'Catfish Hunter',
+        'Catch a catfish.',
+        1
+    ],
+    [
+        'fishingGoldenKoi',
+        'Golden Legend',
+        'Catch a golden koi.',
+        1
+    ],
+    [
+        'fishingCollector',
+        'Full Tackle Box',
+        'Collect all <strong>6</strong> fish species.',
+        6,
+        true // Unique（进度为鱼种 id 集合）
+    ],
 ]

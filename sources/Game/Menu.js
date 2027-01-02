@@ -3,6 +3,8 @@ import { Game } from './Game.js'
 import { Inputs } from './Inputs/Inputs.js'
 import { Tabs } from './Tabs.js'
 import { CircuitArea } from './World/Areas/CircuitArea.js'
+import { LabArea } from './World/Areas/LabArea.js'
+import { ProjectsArea } from './World/Areas/ProjectsArea.js'
 
 export class Menu
 {
@@ -269,6 +271,283 @@ export class Menu
         this.events.trigger('close')
         this.current.isOpen = false
         this.current.events.trigger('close')
+    }
+
+    // ------------------------------------------------------------ feature pages
+
+    /**
+     * V0 wiring for the player-facing feature pages (music / decoration) and the
+     * Kids mode mask. Called by Game.init once every feature manager exists
+     * (Menu itself is constructed earlier, before those managers are installed).
+     */
+    setFeaturePages()
+    {
+        this.setMusicPage()
+        this.setDecorationPage()
+        this.setKidModeMask()
+    }
+
+    setMusicPage()
+    {
+        const item = this.items.get('music')
+        if(!item)
+            return
+
+        const contentElement = item.contentElement
+        const listElement = contentElement.querySelector('.js-music-list')
+        const importButton = contentElement.querySelector('.js-music-import')
+        const fileInputElement = contentElement.querySelector('.js-music-file-input')
+
+        const statusFor = (entry) =>
+        {
+            if(entry.playable && !entry.needsReimport)
+                return { label: 'Ready to play', className: '' }
+
+            if(entry.broken)
+                return { label: 'Load failed', className: 'is-disabled' }
+
+            if(entry.needsReimport)
+                return { label: 'Refresh page — re-import needed', className: 'is-disabled' }
+
+            if(entry.reason && entry.reason.includes('copyright'))
+                return { label: 'Copyright placeholder — import your own audio', className: 'is-disabled' }
+
+            return { label: entry.reason || 'Unavailable', className: 'is-disabled' }
+        }
+
+        const render = () =>
+        {
+            const entries = this.game.audio?.getEntries?.() ?? []
+            const currentId = this.game.audio?.playlist?.current?.id ?? null
+
+            listElement.replaceChildren()
+
+            for(const entry of entries)
+            {
+                const status = statusFor(entry)
+
+                const row = document.createElement('button')
+                row.type = 'button'
+                row.className = `music-entry js-music-entry ${status.className}`.trim()
+                row.dataset.id = entry.id
+
+                if(currentId === entry.id)
+                    row.classList.add('is-current')
+
+                const title = document.createElement('span')
+                title.className = 'title'
+                title.textContent = entry.title || entry.id
+
+                const artist = document.createElement('span')
+                artist.className = 'artist'
+                artist.textContent = entry.artist || '—'
+
+                const statusElement = document.createElement('span')
+                statusElement.className = 'status'
+                statusElement.textContent = status.label
+
+                row.append(title, artist, statusElement)
+
+                if(entry.playable && !entry.needsReimport)
+                {
+                    row.addEventListener('click', () =>
+                    {
+                        this.game.audio.playEntry(entry.id)
+                        render()
+                    })
+                }
+
+                listElement.append(row)
+            }
+        }
+
+        // Audio.init() (and therefore the playlist) runs later than this wiring,
+        // at reveal step 1. Refresh when the page opens and whenever the entries
+        // signature changes, so imported tracks and the "now playing" marker
+        // appear without a manual reload.
+        let lastSignature = ''
+        const sync = () =>
+        {
+            const entries = this.game.audio?.getEntries?.() ?? []
+            const signature = entries
+                .map((entry) => `${entry.id}:${entry.playable}:${entry.needsReimport}:${entry.broken}`)
+                .join('|')
+                + `#${this.game.audio?.playlist?.current?.id ?? ''}`
+
+            if(signature !== lastSignature)
+            {
+                lastSignature = signature
+                render()
+            }
+        }
+
+        item.events.on('open', sync)
+        setInterval(sync, 500)
+        sync()
+
+        importButton.addEventListener('click', () => fileInputElement.click())
+
+        fileInputElement.addEventListener('change', () =>
+        {
+            const files = Array.from(fileInputElement.files ?? [])
+
+            for(const file of files)
+            {
+                const extension = file.name.includes('.') ? file.name.split('.').pop().toLowerCase() : ''
+
+                this.game.audio?.addLocalEntry({
+                    title: file.name.replace(/\.[^.]+$/, ''),
+                    artist: 'Local import',
+                    objectUrl: URL.createObjectURL(file),
+                    sourceKey: `${file.name}:${file.size}`,
+                    format: extension,
+                })
+            }
+
+            fileInputElement.value = ''
+            sync()
+        })
+    }
+
+    setDecorationPage()
+    {
+        const item = this.items.get('decoration')
+        if(!item)
+            return
+
+        const decoration = this.game.decoration
+        if(!decoration)
+            return
+
+        const contentElement = item.contentElement
+        const state = decoration.getState()
+
+        const colorInputs = [...contentElement.querySelectorAll('.js-decoration-color')]
+        for(const input of colorInputs)
+        {
+            input.value = state.parts[input.dataset.part] ?? '#888888'
+            input.addEventListener('input', () => decoration.setPartColor(input.dataset.part, input.value))
+        }
+
+        const accessoryInputs = [...contentElement.querySelectorAll('.js-decoration-accessory')]
+        for(const input of accessoryInputs)
+        {
+            input.checked = state.accessories[input.dataset.id] === true
+            input.addEventListener('change', () => decoration.toggleAccessory(input.dataset.id, input.checked))
+        }
+
+        const resetButton = contentElement.querySelector('.js-decoration-reset')
+        resetButton.addEventListener('click', () =>
+        {
+            for(const partId of [ 'hood', 'roof', 'rims', 'trim' ])
+                decoration.resetPartColor(partId)
+
+            const nextState = decoration.getState()
+            for(const input of colorInputs)
+                input.value = nextState.parts[input.dataset.part] ?? '#888888'
+        })
+    }
+
+    setKidModeMask()
+    {
+        const kidMode = this.game.kidMode
+        if(!kidMode)
+            return
+
+        const mask = kidMode.createMaskElement({ title: 'Kids mode' })
+        mask.style.display = 'none'
+
+        const hint = document.createElement('div')
+        hint.className = 'kidmode-mask-hint'
+        hint.textContent = 'Parents can disable or adjust Kids mode from the Options page.'
+        mask.append(hint)
+
+        this.game.domElement.append(mask)
+
+        const showMask = () =>
+        {
+            mask.style.display = 'flex'
+            mask.classList.add('is-visible')
+            kidMode.updateMaskElement(mask, kidMode.getStatus())
+        }
+
+        const hideMask = () =>
+        {
+            mask.style.display = 'none'
+            mask.classList.remove('is-visible')
+        }
+
+        kidMode.onLock = () =>
+        {
+            this.terminateActivitiesOnLock()
+            showMask()
+        }
+        kidMode.onUnlock = () => hideMask()
+
+        setInterval(() =>
+        {
+            if(mask.style.display !== 'none')
+                kidMode.updateMaskElement(mask, kidMode.getStatus())
+        }, 500)
+
+        // A session restored as LOCKED during install fired its event before our
+        // hooks existed; mirror the authoritative state so the mask never lags.
+        if(kidMode.getStatus().locked)
+            showMask()
+    }
+
+    /**
+     * On lock, terminate activities that would otherwise keep running without
+     * input (fishing / race / lab / projects). Missing APIs degrade silently;
+     * KidMode re-asserts the lockdown every tick afterwards.
+     */
+    terminateActivitiesOnLock()
+    {
+        const game = this.game
+
+        try
+        {
+            if(game.fishing && game.fishing.currentState !== 'IDLE')
+                game.fishing.exit('kidmode-lock')
+        }
+        catch(error)
+        {
+            console.warn('[menu] kids-mode lock: fishing termination skipped', error)
+        }
+
+        const areas = game.world?.areas
+        if(!areas)
+            return
+
+        try
+        {
+            if(areas.circuit?.state === CircuitArea.STATE_RUNNING)
+                areas.circuit.finish(true)
+        }
+        catch(error)
+        {
+            console.warn('[menu] kids-mode lock: circuit termination skipped', error)
+        }
+
+        try
+        {
+            if(areas.lab?.state === LabArea.STATE_OPEN)
+                areas.lab.close()
+        }
+        catch(error)
+        {
+            console.warn('[menu] kids-mode lock: lab termination skipped', error)
+        }
+
+        try
+        {
+            if(areas.projects?.state === ProjectsArea.STATE_OPEN)
+                areas.projects.close()
+        }
+        catch(error)
+        {
+            console.warn('[menu] kids-mode lock: projects termination skipped', error)
+        }
     }
 
     preopen()

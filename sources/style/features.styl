@@ -1,0 +1,197 @@
+/* Gameplay features (V0 integration): options groups, music page, decoration
+   page and the Kids mode mask. Kept in the same stylus dialect as the other
+   partials (4-space indent, no braces / semicolons, variables first). */
+
+.menu .previews
+
+    .preview-label
+        position relative
+        z-index 1
+        color rgba(#ffffff, 0.55)
+        font-size 2rem
+        letter-spacing 1px
+
+.menu .contents
+
+    .controls-content
+
+        // Tab panels are absolutely positioned by default, which would make
+        // them overlap the Fishing guide below. Keep the active panel in flow.
+        .js-tabs .tabs-content-item
+            position static
+            display none
+
+            &.is-active
+                display flex
+
+        .fishing-guide
+            margin-top 2em
+
+            .title
+                margin-bottom 0.6em
+                font-size 1.1rem
+                font-weight 700
+
+            .fishing-steps
+                margin 0
+                padding-left 1.4em
+
+                li
+                    margin-bottom 0.5em
+
+                .key
+                    display inline-block
+                    padding 0 4px
+                    border 1px solid #ffffff33
+                    border-radius 4px
+                    font-weight 700
+
+            .fishing-note
+                margin-top 1em
+                opacity 0.75
+
+    .options-group
+        margin-top 2em
+
+        .options-group-title
+            margin-bottom 0.6em
+            font-size 1.1rem
+            font-weight 700
+
+        .field
+            display flex
+            align-items center
+            gap 12px
+            margin-bottom 0.8em
+
+            &.field-inline
+                cursor pointer
+
+        .field-label
+            min-width 90px
+            color rgba(#ffffff, 0.7)
+
+        .select
+            padding 6px 10px
+            color #ffffff
+            background #241e2a
+            border 1px solid rgba(#ffffff, 0.2)
+
+        .button-row
+            display flex
+            flex-wrap wrap
+            gap 8px
+
+        .options-note
+            margin 0.4em 0 0.6em
+            font-weight 700
+
+        // Restore natural：有预设/override 时高亮可用，恢复自然后禁用去高亮
+        .js-restore-natural
+            &.is-active
+                border-color #d5ff95
+                color #d5ff95
+
+            &:disabled
+                opacity 0.45
+                cursor default
+
+    .music-content
+
+        .music-list
+            display flex
+            flex-direction column
+            gap 8px
+            margin 1em 0
+
+        .music-entry
+            display grid
+            grid-template-columns 1fr auto
+            gap 2px 12px
+            width 100%
+            padding 10px 12px
+            color #ffffff
+            text-align left
+            background #241e2a
+            border 1px solid rgba(#ffffff, 0.12)
+
+            .title
+                font-weight 700
+
+            .artist
+                opacity 0.7
+
+            .status
+                grid-column 1 / -1
+                font-size 0.85em
+                opacity 0.8
+
+            &.is-disabled
+                opacity 0.55
+                cursor default
+
+            &.is-current
+                border-color #d5ff95
+
+    .decoration-content
+
+        .decoration-group
+            margin-bottom 1.6em
+
+        .decoration-group-title
+            margin-bottom 0.6em
+            font-weight 700
+
+        .decoration-colors
+            display flex
+            flex-wrap wrap
+            gap 14px
+            margin-bottom 0.8em
+
+        .decoration-color
+            display flex
+            flex-direction column
+            gap 4px
+            font-size 0.9em
+
+            input[type=color]
+                width 56px
+                height 32px
+                padding 0
+                background none
+                border none
+
+        .decoration-accessories
+            display flex
+            flex-wrap wrap
+            gap 16px
+
+            label
+                display flex
+                align-items center
+                gap 6px
+                cursor pointer
+
+.kidmode-mask
+    font-family Nunito, sans-serif
+
+    .kidmode-mask-title
+        font-weight 900
+        letter-spacing 1px
+
+    .kidmode-mask-hint
+        margin-top 12px
+        font-size 14px
+        opacity 0.7
+
+// Fishing pins on the map: static markers (no teleport), tinted green so they
+// read as fishing spots rather than respawn points.
+.map .location.is-fishing
+    cursor default
+
+    .pin
+        background #d5ff95
+
+    .name
+        color #d5ff95
+
