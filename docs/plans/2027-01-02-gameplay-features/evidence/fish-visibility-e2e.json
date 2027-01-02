@@ -1,0 +1,50 @@
+{
+  "url": "http://127.0.0.1:5213/#debug-skip",
+  "viewport": "1280x720",
+  "school": {
+    "count": 64,
+    "meshVisible": true,
+    "inView": 30,
+    "species": [
+      "crucian",
+      "golden-koi",
+      "rainbow-trout"
+    ],
+    "minScale": 0.934,
+    "maxScale": 2.062,
+    "nearestDist": 0.48,
+    "material": "MeshLambertMaterial",
+    "emissive": "1c1c1c",
+    "frustumCulled": false,
+    "hasInstanceColor": true
+  },
+  "result": {
+    "state": "RESULT",
+    "verdict": "success",
+    "species": "golden-koi",
+    "sizeCm": 46.9,
+    "exists": true,
+    "visible": true,
+    "scale": 1.042,
+    "color": "ffd23e",
+    "aboveWater": 2.8
+  },
+  "checks": {
+    "fish_count_positive": true,
+    "fish_mesh_visible_at_spot": true,
+    "fish_material_is_lambert": true,
+    "fish_has_instance_color": true,
+    "fish_emissive_nonzero": true,
+    "fish_frustum_culled_false": true,
+    "fish_size_layered": true,
+    "fish_scales_large_enough": true,
+    "fish_nearest_within_gate": true,
+    "fish_on_screen": true,
+    "catch_fish_exists": true,
+    "catch_fish_visible_in_result": true,
+    "catch_fish_scale_sane": true,
+    "catch_fish_above_water": true,
+    "result_verdict_success": true
+  },
+  "allPassed": true
+}
