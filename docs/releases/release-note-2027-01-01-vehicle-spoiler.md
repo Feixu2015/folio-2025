@@ -43,12 +43,8 @@
   - 全程无页面报错。
 - **证据截图清单**（均为实拍，本发布说明不贴大图）：
   - 入库交付证据（11 张，位于 `docs/plans/2027-01-01-vehicle-spoiler/evidence/`）：
-    `t1-variant-0.png`、`t1-variant-1.png`、`t1-variant-2.png`、`t1-variant-3.png`（车尾追拍四款）、
-    `t1-default-variant-0.png`~`t1-default-variant-3.png`（默认机位四款）、
-    `t1-old-school-gt.png`（复古车 + GT）、
-    `t-fix-listeners.png`（监听清理取证）、
-    `t-fix2-paint-sync.png`（换色同步取证）。
-  - 独立复验收拍（11 张，`t2-variant-0.png`~`t2-variant-3.png`、`t2-notif-variant-0.png`~`t2-notif-variant-3.png`、`t2-konami-old-school-gt.png`、`t2-debug-panel.png`、`t2-initial-chase.png`）按仓库忽略规则仅存本地、未入库。
+    截图证据已从仓库清理：原清单为车尾追拍四款、默认机位四款、复古车 + GT、监听清理取证、换色同步取证，共 11 张。
+  - 独立复验收拍 11 张，按仓库忽略规则仅存本地、未入库；截图已从仓库清理。
 
 ## 如何本地运行
 
@@ -78,7 +74,7 @@ npm run build                # 生产构建
 - **变更规模**（`git diff --stat a53346e..HEAD`）：19 个文件，+969 / −2；其中新增 18 个（含 3 个源码/测试文件、任务书与证据文档、11 张证据 png、本发布说明），修改 1 个（`sources/Game/World/VisualVehicle.js`）。改动范围与尾翼功能相符。
 - **关键文件均在**：`sources/Game/World/VehicleSpoiler.js`（315 行）、`sources/Game/utilities/vehicleSpoilerMath.js`（46 行）、`tests/vehicle-spoiler.test.mjs`（122 行）、`docs/releases/release-note-2027-01-01-vehicle-spoiler.md`（70 行 + 本节）。
 - **安全检查**：提交树中无 `.env`、无 `dist/`、无 `node_modules/`（仅上游模板 `.env.example`）；对本发布说明、尾翼源码与测试做敏感词扫描 0 命中。
-- **图片口径**：全仓 png 共 425 张，均为上游游戏素材（`resources/`、`static/`）；`docs/` 下 png 共 11 张，全部位于本任务 evidence 目录，属有意强制入库的交付证据。对照 t2-verify 对首个提交的口径「提交内 png 仅 9 张」，当前 HEAD 为 11 张，多出的 2 张是后续两个修复提交的取证图（`t-fix-listeners.png`、`t-fix2-paint-sync.png`），符合预期。
+- **图片口径**：全仓 png 共 425 张，均为上游游戏素材（`resources/`、`static/`）；`docs/` 下 png 共 11 张，全部位于本任务 evidence 目录，属有意强制入库的交付证据。对照 t2-verify 对首个提交的口径「提交内 png 仅 9 张」，当前 HEAD 为 11 张，多出的 2 张是后续两个修复提交的取证图（截图已清理），符合预期。
 - **结论：PASS，未发现差异。**
 
 > 说明：本节由核验方在推送后追加，按发布红线未再单独提交或推送；远端 `78d598c` 的正文为本节之前的内容。

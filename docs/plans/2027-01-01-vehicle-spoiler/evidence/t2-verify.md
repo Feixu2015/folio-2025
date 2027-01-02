@@ -30,7 +30,7 @@
 - `git show --stat`：15 文件、692 insertions、0 deletions。改动 = 3 个新增源码/测试文件 + `VisualVehicle.js`（M，+36）+ task-book + t1-impl + 9 张证据 png。
 - 敏感词扫描（api_key/secret/token/password/私钥头）：0 命中；`.env` 未入库。
 - 提交树中无 `node_modules/`、无 `dist/`、无 `.env`。
-- 提交内 png 仅 9 张，全部位于本任务 `evidence/`；`.gitignore` 含 `docs/**/evidence/**/*.png`，9 张为 `git add -f` 有意保留；`git status --porcelain --ignored` 显示其它历史任务的 evidence png 仍为忽略状态，无泄漏。
+- 提交内 png 仅 9 张，全部位于本任务 `evidence/`；`.gitignore` 含 `docs/**/evidence/**/*.png`，9 张为 `git add -f` 有意保留；`git status --porcelain --ignored` 显示其它历史任务的 evidence png 仍为忽略状态，无泄漏。（该批证据截图已于 2027-01-02 全部清理，见 docs-image-cleanup.md）
 - 验收结束时 `git status --porcelain` 干净（本报告与 t2 截图均为未跟踪/忽略产物，未执行任何 git 写操作）。
 
 ### 2. 代码复核
@@ -59,8 +59,8 @@
 
 - 初始态：`game.spoilerVariant=1`，可见组仅 `spoiler-ducktail`；动作 `spoilerToggle` 绑定 `Keyboard.KeyY`。
 - 4 态循环（Y）：依次 1→2→3→0，可见组与通知一一对应。DOM 抓取 `.js-notifications` 文本：`Spoiler: GT wing`、`Spoiler: Rally wing`、`Spoiler: No spoiler`（另捕获 `Spoiler: Ducktail` 调用参数）。
-- 截图（车尾追拍，mode=CHASE）：`t2-variant-0.png`~`t2-variant-3.png`；通知截图 `t2-notif-variant-*.png`；调试面板 `t2-debug-panel.png`（`#skip-debug` 下确认 `vehicleSpoiler` 文件夹与 `variant` 下拉四选项）。
-- Konami（↑↑↓↓←→←→B A）：新车 uuid 与旧车不同；`game.spoilerVariant` 保持 2；mount 切到 oldSchool；scene 中 `vehicleSpoiler` 根节点计数 1；旧 chassis 不在 scene；`spoilerToggle` 监听 1；一次 Y 后 2→3（delta=1）。截图 `t2-konami-old-school-gt.png`。
+- 截图证据已从仓库清理（原含车尾追拍、通知、调试面板）；调试面板确认 `#skip-debug` 下 `vehicleSpoiler` 文件夹与 `variant` 下拉四选项。
+- Konami（↑↑↓↓←→←→B A）：新车 uuid 与旧车不同；`game.spoilerVariant` 保持 2；mount 切到 oldSchool；scene 中 `vehicleSpoiler` 根节点计数 1；旧 chassis 不在 scene；`spoilerToggle` 监听 1；一次 Y 后 2→3（delta=1）。截图已清理。
 
 ### 6. 画质判断（普通玩家视角）
 
@@ -94,6 +94,6 @@
 ## 五、产出物
 
 - 报告：`docs/plans/2027-01-01-vehicle-spoiler/evidence/t2-verify.md`
-- 复拍截图：`t2-variant-0.png`~`t2-variant-3.png`（追拍机位）、`t2-initial-chase.png`、`t2-notif-variant-0..3.png`、`t2-konami-old-school-gt.png`、`t2-debug-panel.png`
+- 复拍截图证据已从仓库清理（原含追拍机位 4 张、初始追尾、通知 4 张、Konami、调试面板）。
 
 未执行任何 git add/commit/push，未修改业务代码。

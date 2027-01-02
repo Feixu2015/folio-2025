@@ -31,22 +31,22 @@
 ### 验收点 1：默认追尾视角截屏 A —— PASS
 
 - 操作：进入可驾驶后等待相机收敛（末 6 次采样最大位移 < 0.02 m），截图。
-- 观察：`mode=1`，相机位姿 (56.69, 16.49, 54.98)；画面可见红色车辆、出生平台、长椅、樱花树、巨型字母装置与草地（`e2e-a-chase.png`）。
-- 证据：`e2e-a-chase.png`；状态数据见 `t6-e2e-evidence.json → primary_evidence.A_chase_idle`。
+- 观察：`mode=1`，相机位姿 (56.69, 16.49, 54.98)；画面可见红色车辆、出生平台、长椅、樱花树、巨型字母装置与草地（截图已清理）。
+- 证据：截图已清理；状态数据见 `t6-e2e-evidence.json → primary_evidence.A_chase_idle`。
 
 ### 验收点 2：按 V 切换座舱 / 切回，过渡平滑 —— PASS
 
 - 操作：按 `V` → 等待 `transition.active=false`（t≥1）且相机收敛 → 截图 B；再按 `V` → 同样等待收敛 → 截图 C。
-- 观察（B，`e2e-b-cockpit.png`）：
+- 观察（B，截图已清理）：
   - `mode=3`、`userMode=3`；过渡过程 17 个渲染帧、`transition.t` 从 0.061 单调升到 ≥1 后 `active=false`；
   - 过渡结束后 `camera.position === driverCamera.position`（**锚点误差 0.000 m**）；`fov=75`、`near=0.05`；
   - 相机前向与车体前向点积 **0.9945 = cos(6°)**，与 pitch=6° 标称值精确一致；
   - 逐帧样本 27 个：四元数模误差 ≤ 3.8e-6（全程单位化）、**无 NaN/无穷**；相邻帧位移中位数 0.38 m、最大 3.02 m（出现在过渡收尾帧，低帧率下放大的是帧距而非跳变）；
   - 画面为第一人称近景（近处字母装置、画面下沿可见车体前缘），与 A 的像素平均差 89.4（满分 255），**视野明显不同**。
-- 观察（C，`e2e-c-chase-back.png`）：`mode=1`、`userMode=1`；过渡同样单调结束（t=1）。C 与 A 的相机位置差 **0.388 m**、姿态四元数点积 **1.0004**（同一追尾机位；残差来自收敛阈值与驻车微动）。
+- 观察（C，截图已清理）：`mode=1`、`userMode=1`；过渡同样单调结束（t=1）。C 与 A 的相机位置差 **0.388 m**、姿态四元数点积 **1.0004**（同一追尾机位；残差来自收敛阈值与驻车微动）。
   - 注意：A/C 像素差很大（平均 81.4）**不是**视角差异，而是昼夜循环随模拟时间推进（A 摄于白天、C 摄于夜晚，见两张截图）。判定一致性以相机位姿为准。
 - 附带发现（与实现声明一致）：过渡进行中再按 `V` 被冻结（`toggleMode` 直接 return），不会产生起点/终点错乱；过渡结束后恢复响应。
-- 证据：`e2e-b-cockpit.png`、`e2e-c-chase-back.png`；逐帧轨迹与像素差见 `t6-e2e-evidence.json → B_cockpit / C_chase_back / diff_AC / diff_AB`。
+- 证据：截图已清理；逐帧轨迹与像素差见 `t6-e2e-evidence.json → B_cockpit / C_chase_back / diff_AC / diff_AB`。
 - 限制：0.6 FPS 下无法做主观「顺滑」判断，平滑性以「逐帧轨迹单调插值 + 单位四元数 + 无 NaN + 收尾精确命中目标」的数值证据判定。
 
 ### 验收点 3：console error / pageerror —— PASS（0 / 0）
@@ -61,11 +61,11 @@
 
 ### 验收点 4：简单行驶（三人称 + 座舱）—— PASS
 
-- 三人称（`e2e-d-drive-chase.png`）：按住 W 直到位移 **15.06 m**（61 渲染帧 / 135.3 s wall）。相机 y 全程 16.86–17.33 m；车辆 y 最小 **0.609 m**（未穿地）；逐帧相邻位移最大 0.48 m、无 NaN。车辆撞上巨型字母装置后翻覆（`upsideDown=true`）——属玩法事件，非相机问题。
-- 座舱（`e2e-e2-drive-cockpit-upright.png`）：出生即切座舱再按住 W，位移 **8.22 m**（31 帧 / 48.4 s wall），车辆 y 最小 **0.91 m**（未穿地），`camera.position === driverCam`，逐帧相邻位移最大 0.63 m、无 NaN；画面为第一人称（地平线 + 画面下沿车体前缘）。
-- 翻覆状态补充（`e2e-e-drive-cockpit.png`）：车辆倒扣时座舱画面随车身倒置。规格 §7-R3 已明确该行为可接受（「保持相机刚性（信息诚实）」，自动切回第三人称开关默认关闭），本次由撞物翻车触发，**不构成缺陷**。
+- 三人称（截图已清理）：按住 W 直到位移 **15.06 m**（61 渲染帧 / 135.3 s wall）。相机 y 全程 16.86–17.33 m；车辆 y 最小 **0.609 m**（未穿地）；逐帧相邻位移最大 0.48 m、无 NaN。车辆撞上巨型字母装置后翻覆（`upsideDown=true`）——属玩法事件，非相机问题。
+- 座舱（截图已清理）：出生即切座舱再按住 W，位移 **8.22 m**（31 帧 / 48.4 s wall），车辆 y 最小 **0.91 m**（未穿地），`camera.position === driverCam`，逐帧相邻位移最大 0.63 m、无 NaN；画面为第一人称（地平线 + 画面下沿车体前缘）。
+- 翻覆状态补充（截图已清理）：车辆倒扣时座舱画面随车身倒置。规格 §7-R3 已明确该行为可接受（「保持相机刚性（信息诚实）」，自动切回第三人称开关默认关闭），本次由撞物翻车触发，**不构成缺陷**。
 - 判定：「画面连续、不穿地、视角不抖动发散」以逐帧相机数据（位移有界、单调、无 NaN、四元数单位化）+ 截图判定，均满足。
-- 证据：`e2e-d-drive-chase.png`、`e2e-e2-drive-cockpit-upright.png`、`e2e-e-drive-cockpit.png`；数据见 `primary_evidence.D_drive_chase / supplementary_drive_evidence.E2_drive_cockpit_upright`。
+- 证据：截图已清理；数据见 `primary_evidence.D_drive_chase / supplementary_drive_evidence.E2_drive_cockpit_upright`。
 
 ### 验收点 5：帧率采样（5 秒窗口）—— 已记录（环境受限，不作性能结论）
 
@@ -81,7 +81,7 @@
 
 - 鼠标/键盘模式：`.js-touch-buttons` 容器 `display:none`（不显示），`viewToggle` 按钮无 `is-visible` —— 符合「仅触屏模式显示」的设计。
 - `wandering` 过滤器下：`viewToggle` 获得 `is-visible`（显隐逻辑正确）。
-- 手动切换到 touch 输入模式（`inputs.updateMode(3)`）：容器 `display:block`、按钮 `display:flex`、`<html>` 追加 `is-mode-touch`；截图 `e2e-f-touch.png` 底部中央可见 **Camera** 按钮。
+- 手动切换到 touch 输入模式（`inputs.updateMode(3)`）：容器 `display:block`、按钮 `display:flex`、`<html>` 追加 `is-mode-touch`；对应截图已清理，底部中央可见 **Camera** 按钮。
 - 未验证项：Playwright `touchscreen.touchstart/touchend` 合成事件未能将 Pointer 切换到 touch（`inputs.mode` 仍为 1），即沙箱内无法产生可信触摸指针流；**真机触屏的端到端点击切换需真机复验一次**。
 
 ### 验收点 7：赛道区（CircuitArea）—— 未验证（成本原因，附距离）
@@ -107,16 +107,16 @@
 
 | 文件 | 内容 |
 |---|---|
-| `e2e-a-chase.png` | 验收点 1：默认追尾视角（可驾驶、收敛后） |
-| `e2e-b-cockpit.png` | 验收点 2：按 V 后座舱第一人称 |
-| `e2e-c-chase-back.png` | 验收点 2：再按 V 切回追尾（与 A 同机位，夜间） |
-| `e2e-d-drive-chase.png` | 验收点 4：三人称行驶 15 m 后（车辆撞物翻覆瞬间前后） |
-| `e2e-e2-drive-cockpit-upright.png` | 验收点 4：座舱内行驶 8.2 m（正向、第一人称） |
-| `e2e-e-drive-cockpit.png` | 验收点 4 补充：倒扣状态下的座舱画面（R3 已声明行为） |
-| `e2e-f-touch.png` | 验收点 6：touch 模式下 Camera 按钮可见 |
+| 【截图已清理】 | 验收点 1：默认追尾视角（可驾驶、收敛后） |
+| 【截图已清理】 | 验收点 2：按 V 后座舱第一人称 |
+| 【截图已清理】 | 验收点 2：再按 V 切回追尾（与 A 同机位，夜间） |
+| 【截图已清理】 | 验收点 4：三人称行驶 15 m 后（车辆撞物翻覆瞬间前后） |
+| 【截图已清理】 | 验收点 4：座舱内行驶 8.2 m（正向、第一人称） |
+| 【截图已清理】 | 验收点 4 补充：倒扣状态下的座舱画面（R3 已声明行为） |
+| 【截图已清理】 | 验收点 6：touch 模式下 Camera 按钮可见 |
 | `t6-e2e-evidence.json` | 全部逐帧轨迹、相机位姿、锚点校验、像素差、console 汇总原始数据 |
 
-参考（非本任务产出）：`t2t3-chase.png`、`t2t3-cockpit.png`、`calib-*.png`、`t2t3-impl.md`、`t0-env.md`。
+参考（非本任务产出）：截图已清理；另见 `t2t3-impl.md`、`t0-env.md`。
 
 ## 7. 最终结论
 

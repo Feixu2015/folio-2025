@@ -24,7 +24,7 @@
 
 **证据**：
 - 直接读数（`bvc-metrics.json`）：切进座舱后，实际用于渲染的相机 `view.camera` 的 `fov = 25`、`near = 0.1`，投影矩阵对应垂直视场 25°（`projectionMatrix[5] = 4.5107 = 1/tan(12.5°)`）；而另一个 `driverCamera` 虽然是 75°/0.05，但渲染根本没用它（`sources/Game/Rendering.js:78` 把 `view.camera` 交给渲染管线）。行驶中再读一次，依然是 25°。
-- 截图：`bvc-07-cockpit.png`、`bvc-08-cockpit-hint.png`、`bvc-18-cockpit-remake.png`。
+- 截图证据已从仓库清理。
 - 与 T6 的差异说明：T6 报告里写的"fov=75、near=0.05"来自从未参与渲染的 `driverCamera`，不是玩家真正看到的画面。本次以渲染相机的投影矩阵为准，结论与该条不同。
 
 **建议方向**：让最终渲染相机在座舱模式下真正带上座舱的视野参数（把 75°/0.05 应用上去并刷新投影矩阵），或者让渲染层按当前模式选择对应相机。改完建议在真机上再看一眼"视野是否够宽"。
@@ -48,7 +48,7 @@
 
 **复现步骤**：用触屏（或手柄）首次进入座舱，读提示文案。
 
-**证据**：提示文案写死在 `sources/Game/View.js` 的 `showDriverHint()` 里（英文 "Press V…"），与输入方式无关；触屏模式下该提示同样会出现（见 `bvc-17-touch-click-cockpit.png` 同场景，提示存在时未截到属时机问题，文案内容由代码确定）。
+**证据**：提示文案写死在 `sources/Game/View.js` 的 `showDriverHint()` 里（英文 "Press V…"），与输入方式无关；触屏模式下该提示同样会出现（同场景截图已清理；提示存在时未截到属时机问题，文案内容由代码确定）。
 
 **建议方向**：按当前输入方式给不同文案（触屏写"点右下角 Camera 返回"，手柄写"Select + Cross 返回"），类似游戏开场那张"CLICK TO START"图会随输入方式切换语言/图标的做法。
 
@@ -58,7 +58,7 @@
 
 **复现步骤**：切进座舱 → 立刻点开菜单 → 用鼠标点击 Controls 图标。
 
-**证据**：`bvc-19-hint-over-menu.png`（提示框压住导航图标）、`bvc-20-after-mouse-click-controls.png`（真实鼠标点击后仍停在 Home 页）；Playwright 真实点击直接超时失败，改用 DOM 点击才进入 Controls（`bvc-metrics.json → menu_overlap`）。
+**证据**：截图已清理（原记录：提示框压住导航图标；真实鼠标点击后仍停在 Home 页）；Playwright 真实点击直接超时失败，改用 DOM 点击才进入 Controls（`bvc-metrics.json → menu_overlap`）。
 
 **建议方向**：把这类提示挪到不挡菜单的位置（如下方），或在提示显示时允许点击穿透/点击任意处关闭。
 
@@ -74,7 +74,7 @@
 
 **说人话的现象**：触屏模式下，切换按钮只在画面下方中间露出一个细细描边的英文"CAMERA"，字体细、和背后的草地道路对比度低，第一次玩基本注意不到它；旁边也没有图标辅助识别。
 
-**证据**：`bvc-16-touch-mode-button.png`。
+**证据**：截图已清理。
 
 **建议方向**：给按钮加图标、加大字号或加底色，让它在一堆场景里能被一眼看到。
 
@@ -111,30 +111,30 @@
 
 | 文件 | 内容 |
 |---|---|
-| `bvc-00-first-screen-noskip.png` | 首次打开（无 `#skip`）第 8 秒：网格世界 + 发光圆环 |
-| `bvc-01-first-load.png` | 带 `#skip` 加载早期画面 |
-| `bvc-01a-loading-run1.png` | 同上（第一轮采集，重复） |
-| `bvc-02-intro-click-to-start.png` | 片头：`BRUNO SIMON` 立体标题与车 |
-| `bvc-02a-chase-idle-run1.png` | 第三轮采集的早期追尾画面（重复） |
-| `bvc-03-arrival.png` | 进入可驾驶：第三人称追尾（车后上方） |
-| `bvc-04-chase-idle.png` | 追尾视角稳定后 |
-| `bvc-05-drive-chase.png` | 第三人称行驶中 |
-| `bvc-06-transition-mid.png` | 按 `V` 后约 1 秒（过渡刚起始，仍是追尾画面） |
-| `bvc-07-cockpit.png` | 座舱第一人称 + 首次提示 |
-| `bvc-08-cockpit-hint.png` | 座舱与提示近景 |
-| `bvc-09-cockpit-drive.png` | 座舱内行驶（车辆驶入蓝色水域） |
-| `bvc-10-chase-back.png` | 切回第三人称 |
-| `bvc-11-after-double.png` | 连按两次 `V` 后的稳定状态 |
-| `bvc-12-menu.png` | 菜单主页（Bruno's Home） |
-| `bvc-13b-controls-mouse.png` | Controls · Mouse Keyboard（`V — Change camera`） |
-| `bvc-14b-controls-touch.png` | Controls · Mobile Tablet（`Camera button — Change camera`） |
-| `bvc-15b-controls-gamepad.png` | Controls · Gamepad（`Select + Cross — Change camera`） |
-| `bvc-13a/14a/15a-failed-nav-home.png` | 第一轮尝试：提示框遮挡导致点击 Controls 未生效，画面仍停在 Home（保留作为 BVC-04 的反面记录） |
-| `bvc-16-touch-mode-button.png` | 触屏模式下的 `CAMERA` 按钮 |
-| `bvc-17-touch-click-cockpit.png` | 点击 Camera 按钮后进入座舱 |
-| `bvc-18-cockpit-remake.png` | 座舱 + 提示（第二次采集，画面更完整） |
-| `bvc-19-hint-over-menu.png` | 提示框遮挡菜单导航图标 |
-| `bvc-20-after-mouse-click-controls.png` | 遮挡下真实鼠标点击 Controls 失败（仍为 Home） |
+| 【截图已清理】 | 首次打开（无 `#skip`）第 8 秒：网格世界 + 发光圆环 |
+| 【截图已清理】 | 带 `#skip` 加载早期画面 |
+| 【截图已清理】 | 同上（第一轮采集，重复） |
+| 【截图已清理】 | 片头：`BRUNO SIMON` 立体标题与车 |
+| 【截图已清理】 | 第三轮采集的早期追尾画面（重复） |
+| 【截图已清理】 | 进入可驾驶：第三人称追尾（车后上方） |
+| 【截图已清理】 | 追尾视角稳定后 |
+| 【截图已清理】 | 第三人称行驶中 |
+| 【截图已清理】 | 按 `V` 后约 1 秒（过渡刚起始，仍是追尾画面） |
+| 【截图已清理】 | 座舱第一人称 + 首次提示 |
+| 【截图已清理】 | 座舱与提示近景 |
+| 【截图已清理】 | 座舱内行驶（车辆驶入蓝色水域） |
+| 【截图已清理】 | 切回第三人称 |
+| 【截图已清理】 | 连按两次 `V` 后的稳定状态 |
+| 【截图已清理】 | 菜单主页（Bruno's Home） |
+| 【截图已清理】 | Controls · Mouse Keyboard（`V — Change camera`） |
+| 【截图已清理】 | Controls · Mobile Tablet（`Camera button — Change camera`） |
+| 【截图已清理】 | Controls · Gamepad（`Select + Cross — Change camera`） |
+| 【截图已清理】 | 第一轮尝试：提示框遮挡导致点击 Controls 未生效，画面仍停在 Home（保留作为 BVC-04 的反面记录） |
+| 【截图已清理】 | 触屏模式下的 `CAMERA` 按钮 |
+| 【截图已清理】 | 点击 Camera 按钮后进入座舱 |
+| 【截图已清理】 | 座舱 + 提示（第二次采集，画面更完整） |
+| 【截图已清理】 | 提示框遮挡菜单导航图标 |
+| 【截图已清理】 | 遮挡下真实鼠标点击 Controls 失败（仍为 Home） |
 
 ## 附录 C：关键数值
 

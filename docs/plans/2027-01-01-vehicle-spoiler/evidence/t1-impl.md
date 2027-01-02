@@ -13,7 +13,7 @@
 | `sources/Game/World/VehicleSpoiler.js` | 新增 | 尾翼视觉模块：测车身包围盒、构建 4 态网格组、订阅涂装奖励、调试面板、通知、销毁清理；并 re-export 上述纯函数 |
 | `sources/Game/World/VisualVehicle.js` | 修改 | constructor 中 `setParts()` 后调用 `this.setSpoiler()`；新增 `setSpoiler()`（注册动作 + 实例化尾翼）；`destroy()` 中销毁尾翼并解绑监听 |
 | `tests/vehicle-spoiler.test.mjs` | 新增 | 变体表顺序/数量、正反向循环、default/oldSchool 尺寸与比例、clamp 边界，共 7 条 |
-| `docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png` | 新增 | 实拍证据（默认机位 4 张 + 车尾追拍 4 张 + oldSchool GT 1 张） |
+| `docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png` | 新增（截图已清理） | 实拍证据（默认机位 4 张 + 车尾追拍 4 张 + oldSchool GT 1 张）；该批截图已于 2027-01-02 清理 |
 
 `VehicleSpoiler.js` 通过 `export { ... } from '../utilities/vehicleSpoilerMath.js'` 对外导出任务书要求的三个符号；测试直接导入 math 模块（原因见「偏离说明」第 3 条）。
 
@@ -70,7 +70,7 @@ roofY   = max.y
 1. **切换键由 T 改为 Y。** 任务书原定 `Keyboard.KeyT`，但代码库中 `sources/Game/World/Whispers.js` 已将 `KeyT` 绑定为「打开 Whisper 菜单」（action `whisper`）。实测按 T 会先打开 Whisper 菜单并抢走键盘焦点，后续按键全部进入输入框，尾翼无法继续切换。为不改动既有功能，改用未占用的 `Keyboard.KeyY`（已确认全库无 `Keyboard.KeyY` 绑定）。动作名仍为 `spoilerToggle`，分类仍为 `wandering` / `racing`，通知与调试面板不变。
 2. **鸭尾尺寸相对任务书 §2.2 有微调**（见「调参记录」），GT/Rally 尺寸未动；纯函数 `computeMount` 与公式常数完全按任务书实现，未改。
 3. **新增 `sources/Game/utilities/vehicleSpoilerMath.js`。** `VehicleSpoiler.js` 顶部若直接 import `MeshDefaultMaterial` 会经 `Game.js` 拉起整包浏览器依赖，Node 测试无法加载（`seedrandom` ESM 命名导出在 Node 下直接报错）。因此把纯函数拆到无依赖模块，再由 `VehicleSpoiler.js` re-export；测试导入该模块。`npm test` 因此无需任何 mock。
-4. **证据截图强制入库。** `.gitignore` 含 `docs/**/evidence/**/*.png`（过程截图不入库）。本次 9 张 png 是有意保留的交付证据，提交时使用 `git add -f docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png`。
+4. **证据截图强制入库。** `.gitignore` 含 `docs/**/evidence/**/*.png`（过程截图不入库）。本次 9 张 png 是有意保留的交付证据，提交时使用 `git add -f docs/plans/2027-01-01-vehicle-spoiler/evidence/*.png`（该批截图已于 2027-01-02 清理）。
 5. **`git add` 清单外补充了 `sources/Game/utilities/vehicleSpoilerMath.js`**：任务书给定的 add 命令未包含该文件，但它是 `VehicleSpoiler.js` 与测试的共同依赖，必须一并提交，否则提交内容不可运行。
 
 ## 六、验证结果
@@ -86,18 +86,12 @@ roofY   = max.y
 
 车尾追拍机位（任务要求）：
 
-- `evidence/t1-variant-0.png`（无尾翼）
-- `evidence/t1-variant-1.png`（Ducktail）
-- `evidence/t1-variant-2.png`（GT wing）
-- `evidence/t1-variant-3.png`（Rally wing）
-- `evidence/t1-old-school-gt.png`（oldSchool + GT wing）
+- 车尾追拍四款（无尾翼 / Ducktail / GT wing / Rally wing）：截图已从仓库清理
+- oldSchool + GT wing：截图已从仓库清理
 
 默认机位补充（任务书成功标准第 5 条）：
 
-- `evidence/t1-default-variant-0.png`
-- `evidence/t1-default-variant-1.png`
-- `evidence/t1-default-variant-2.png`
-- `evidence/t1-default-variant-3.png`
+- 默认机位四款：截图已从仓库清理
 
 ## 八、结论
 
@@ -144,7 +138,7 @@ roofY   = max.y
 
 偏离：连续第二次真实 Konami 换车会命中 `ResourcesLoader` 缓存冲突——`Game.js` 初始以 `vehicle/default.glb?cb=1` 加载默认车，而 `KonamiCode` 第二次激活恰好请求同一 URL，缓存返回的是已被首个 `VisualVehicle` 取走 chassis 的旧场景，导致换车失败（这是既有测试环境坑，与本次修复无关，也正是 T2 第二次换车超时的原因）。实测时在换车前删除该缓存键即可让真实按键换车正常完成。
 
-命令与结果：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。证据截图：`evidence/t-fix-listeners.png`。
+命令与结果：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。证据截图已从仓库清理。
 
 ### 7. 鸭尾换色滞后根因修复（2027-01-01，材质同步时序）
 
@@ -173,5 +167,5 @@ roofY   = max.y
 
 **偏离说明（与任务书预期值）**：任务书写「`rewardActiveChange` 监听总数保持 2（车身涂装 1；尾翼不应再挂监听）」，二者口径自相矛盾——尾翼不再挂监听后，健康基线必然由 2 降为 **1**。实测初始 1、Konami 后 1，验证的不变量是「不随换车增长」；若按字面要求保持 2，则必须保留尾翼监听，与「少一处事件源」的修法冲突。本修复按后者执行，实测基线为 1。
 
-**命令与结果**：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。环境：`VITE_GAME_PUBLIC=1 npm run dev -- --open false --port 5194`，页面 `http://127.0.0.1:5194/#skip`，Chromium `--enable-unsafe-swiftshader --use-angle=swiftshader --no-sandbox`。证据截图：`evidence/t-fix2-paint-sync.png`（换黑色后的车尾追拍，截图会话内 `body === duck` uuid 亦相等）。
+**命令与结果**：`npm test` 50 passed / 0 failed；`npm run build` 成功（仅既存 chunk 体积 / eval 警告）。环境：`VITE_GAME_PUBLIC=1 npm run dev -- --open false --port 5194`，页面 `http://127.0.0.1:5194/#skip`，Chromium `--enable-unsafe-swiftshader --use-angle=swiftshader --no-sandbox`。证据截图已从仓库清理（原为换黑色后的车尾追拍，截图会话内 `body === duck` uuid 亦相等）。
 

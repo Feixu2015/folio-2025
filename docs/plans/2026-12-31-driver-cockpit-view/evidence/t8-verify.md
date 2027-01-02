@@ -27,7 +27,7 @@
 - 过渡采样：一次切换共记录 19 个渲染帧，其中 17 帧 `transition.active=true`，fov/near 从 25/0.1 单调插值到目标值，结束帧精确命中（非近似）。
 - 行驶中稳定性：座舱内按住 W 行驶约 14 秒，8 次采样 `pm5` 在 12 位小数下完全一致（唯一值 1.303225372841），同期车辆位移 Δx=+2.111 m、Δz=+0.495 m（确实在动）。
 - 渲染链路：`Rendering.js` 的 scene pass 使用 `game.view.camera`；同车位下追尾与座舱截图像素均值绝对差 63.3，画面构图明显不同，证明投影参数作用于真实渲染画面而非仅存在于未引用的 `driverCamera`（后者自身保持 75/0.05 未被污染）。
-- 截图：`t8v-default-chase.png`、`t8v-bvc01-cockpit.png`、`t8v-bvc01-cockpit-drive.png`、`t8v-chase-back.png`。
+- 截图证据已从仓库清理。
 
 ### BVC-02　手柄切视角改为长按 L3，不再误触重生/互动　PASS（桩级；真实硬件不可验）
 
@@ -55,32 +55,32 @@
 | gamepad (2) | Hold L3 | `Cockpit view / Hold L3 to go back to the chase camera` ✓ |
 | touch (3) | Tap the Camera button | `Cockpit view / Tap the Camera button to go back to the chase camera` ✓ |
 
-`view.viewTogglePhrase()` 返回值与 DOM 一致；截图 `t8v-bvc03-hint-keyboard.png`、`t8v-bvc03-hint-gamepad.png`、`t8v-bvc03-hint-touch.png`。
+`view.viewTogglePhrase()` 返回值与 DOM 一致；截图证据已从仓库清理。
 
 ### BVC-04　提示不再遮挡导航，真实鼠标点击可进 Controls　PASS
 
 - 提示可见时（DOM 标题为 `Cockpit view / Press V…`）打开菜单，几何实测：提示矩形 `[x465, y70, w350, h228.5]`（底边 298.5），Controls 导航图标矩形 `[x756, y16, w50, h44]`（底边 60）→ **不相交**；`document.elementFromPoint(781,38)` 返回 `button-inner | data-name=controls`。
 - Playwright 真实 `page.mouse.click(781, 38)` 后：`game.menu.current.name === 'controls'`、`.controls-content.is-visible === true`、座舱投影 `pm5=1.3032253728412058` 保持。
-- 截图：`t8v-bvc04-hint-over-menu.png`（提示在下、导航在上，无重叠）、`t8v-bvc04-after-click-controls.png`（成功进入 Controls 页，游戏pad 图标高亮）。
+- 截图证据已从仓库清理；原记录结论：提示在下、导航在上无重叠；真实点击成功进入 Controls 页，游戏 pad 图标高亮。
 
 ### BVC-05　首次 wandering 一次性引导　PASS
 
 - 新会话首入 wandering（约 61s）出现引导，DOM：`Camera view / Press V to switch between the chase and cockpit cameras`；触发时刻过滤器快照为 `["wandering"]`（intro 期间过滤器为 `intro`，未触发——触发条件由代码门控 + 实测过滤器快照双重证明）。
 - 去重：等待后连续手动调用 `updateWanderingGuide()` 5 次 + 真实打开/关闭菜单，`viewToggleGuide` 日志与 DOM 均保持 **1 次**；`view.guideShown === true`。
 - 菜单打开不会二次触发（过滤器切为 `menu` 时该方法直接早退）。
-- 截图：`t8v-bvc05-guide.png`。
+- 截图证据已从仓库清理。
 
 ### BVC-06　触屏 Camera 按钮清晰可辨　PASS
 
 - 触屏模式 + wandering 下 `.viewToggle` 可见（`is-visible`），计算样式：`font-size 40px`、`background radial-gradient(rgba(37,31,43,.94), rgba(29,23,33,.94))`、`border 1px solid rgba(255,255,255,.8)`、`border-radius 8px`、`color rgb(255,255,255)`，rect 128×80，底部居中。
-- 元素级截图 `t8v-bvc06-button-element.png`：白字深底圆角框，在实景中一眼可辨；全屏图 `t8v-bvc06-touch-button.png` 中底部布局正常（该状态下仅 viewToggle 一个触屏按钮可见，无重叠/错位）。
+- 元素级截图（已清理）：白字深底圆角框，在实景中一眼可辨；全屏图（已清理）中底部布局正常（该状态下仅 viewToggle 一个触屏按钮可见，无重叠/错位）。
 - 真实鼠标点击按钮中心：mode 1→3，落稳后 `pm5=1.3032253728412058`，可同时作为触屏入口回归。
 
 ### 回归　PASS
 
 | 项 | 结果 |
 |---|---|
-| 默认追尾画面 | `t8v-default-chase.png` 与 T7 基线 `bvc-04-chase-idle.png` 构图一致（同为出生点高位追尾），无回归 |
+| 默认追尾画面 | 对比截图已从仓库清理；与 T7 基线构图一致（同为出生点高位追尾），无回归 |
 | V 键往返 | 追尾 ⇄ 座舱数值精确往返（4.510708503662058 ⇄ 1.3032253728412058） |
 | 连按冻结 | 250ms 内连按两次：模式序列 `[1, 3]`（只切一次），第二次被忽略；结束后单按正常切回 1 |
 | `npm test` | 30/30 pass，0 fail（本轮实测输出） |
@@ -98,13 +98,13 @@
 
 | 文件 | 内容 |
 |---|---|
-| `t8v-default-chase.png` | 默认追尾（25°） |
-| `t8v-bvc01-cockpit.png` / `t8v-bvc01-cockpit-drive.png` | 座舱 75° 静止 / 行驶 |
-| `t8v-chase-back.png` | 切回追尾 |
-| `t8v-bvc03-hint-keyboard/gamepad/touch.png` | 三平台提示文案 |
-| `t8v-bvc04-hint-over-menu.png` / `t8v-bvc04-after-click-controls.png` | 提示与导航无重叠 / 真实点击进 Controls |
-| `t8v-bvc05-guide.png` | 首次 wandering 引导 |
-| `t8v-bvc06-touch-button.png` / `t8v-bvc06-button-element.png` | 触屏按钮全景 / 元素特写 |
+| 【截图已清理】 | 默认追尾（25°） |
+| 【截图已清理】 | 座舱 75° 静止 / 行驶 |
+| 【截图已清理】 | 切回追尾 |
+| 【截图已清理】 | 三平台提示文案 |
+| 【截图已清理】 | 提示与导航无重叠 / 真实点击进 Controls |
+| 【截图已清理】 | 首次 wandering 引导 |
+| 【截图已清理】 | 触屏按钮全景 / 元素特写 |
 
 原始逐帧数据：`/tmp/t8v/results2.json`（含全部采样与判定依据；临时文件，未入库）。
 

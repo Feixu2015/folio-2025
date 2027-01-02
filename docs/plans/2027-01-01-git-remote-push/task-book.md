@@ -13,7 +13,7 @@
 1. 本地成为 git 仓库，`origin` 指向上述 URL，本地 `main` 以 `origin/main`（`70764a9`）为基线。
 2. 上游 `resources/`（约 152MB 源素材）在仓库中**完整保留**，不被本次推送删除。
 3. 本次改动全部进入一个提交：5 个修改文件 + 新增 `docs/`、`tests/chase-camera-math.test.mjs`、`sources/Game/utilities/chaseCameraMath.js`、`快速开始.txt`。
-4. `docs/**/evidence/**/*.png|jpg`（41 张，约 28.9MB）**不进入提交**（写入 `.gitignore`，本地文件保留）。
+4. `docs/**/evidence/**/*.png|jpg`（41 张，约 28.9MB）**不进入提交**（写入 `.gitignore`，本地文件保留；该批证据截图已于 2027-01-02 全部清理，见 docs-image-cleanup.md）。
 5. `.env`、`dist/`、`node_modules/` 均不进入提交。
 6. `npm test` 全绿；推送后远端 `main` 指向新提交。
 
